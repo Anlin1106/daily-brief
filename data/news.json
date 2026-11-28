@@ -2,12 +2,568 @@
  "meta": {
   "site_zh": "英文财经早报",
   "site_en": "The Daily Brief",
-  "updated_at": "2026-11-28 07:42",
-  "latest": "2026-11-28",
+  "updated_at": "2026-11-29 07:29",
+  "latest": "2026-11-29",
   "count": 18,
-  "mt_calls": 36
+  "mt_calls": 29
  },
  "editions": [
+  {
+   "date": "2026-11-29",
+   "weekday_en": "Sunday",
+   "weekday_zh": "周日",
+   "generated_at": "2026-11-29 07:29",
+   "lead_en": "",
+   "lead_zh": "",
+   "indices": [
+    {
+     "name_zh": "上证指数",
+     "name_en": "SSE Composite",
+     "market": "CN",
+     "value": 3606.49,
+     "chg_pct": 3.73
+    },
+    {
+     "name_zh": "深证成指",
+     "name_en": "SZSE Component",
+     "market": "CN",
+     "value": 10814.02,
+     "chg_pct": 7.24
+    },
+    {
+     "name_zh": "创业板指",
+     "name_en": "ChiNext",
+     "market": "CN",
+     "value": 2443.96,
+     "chg_pct": 11.61
+    },
+    {
+     "name_zh": "科创50",
+     "name_en": "STAR 50",
+     "market": "CN",
+     "value": 1346.25,
+     "chg_pct": 15.07
+    },
+    {
+     "name_zh": "恒生指数",
+     "name_en": "Hang Seng",
+     "market": "HK",
+     "value": 22694.77,
+     "chg_pct": 2.11
+    },
+    {
+     "name_zh": "道琼斯",
+     "name_en": "Dow Jones",
+     "market": "US",
+     "value": 50774.94,
+     "chg_pct": 1.18
+    },
+    {
+     "name_zh": "纳斯达克",
+     "name_en": "Nasdaq",
+     "market": "US",
+     "value": 24129.5,
+     "chg_pct": 2.31
+    },
+    {
+     "name_zh": "标普500",
+     "name_en": "S&P 500",
+     "market": "US",
+     "value": 7297.49,
+     "chg_pct": 1.6
+    }
+   ],
+   "items": [
+    {
+     "ts": 1795878592,
+     "source": "新浪财经",
+     "title_zh": "美国就业报告公布前，市场对美联储加息的预期依然高涨",
+     "body_zh": "市场预计11月美国非农就业人数将增加9万人，较10月超出预期的16.5万人增幅有所放缓。11月非农就业人数预测：增加9万人。10月非农就业人数：增加16.5万人。",
+     "url": "https://finance.sina.com.cn/7x24/2026-11-28/doc-inkaifyt0347209.shtml",
+     "category": "macro",
+     "category_zh": "宏观",
+     "category_en": "Macro",
+     "time": "23:09",
+     "title_en": "Market expectations for a Federal Reserve rate hike remain high ahead of the U.S. jobs report release.",
+     "body_en": "The market expects U.S. non-farm payrolls to increase by 90,000 in November, a slowdown from the October figure of 165,000, which exceeded expectations. November non-farm payrolls forecast: an increase of 90,000. October non-farm payrolls: an increase of 165,000.",
+     "id": "sina-comos:nkaifyt0347209"
+    },
+    {
+     "ts": 1795872672,
+     "source": "华尔街见闻",
+     "title_zh": "日本多家食品企业拟涨价 最高涨20%",
+     "body_zh": "日本多家食品企业计划明年第一季度上调产品价格，最大涨幅达到20%。涨价时间恰逢日本政府计划明年4月开始下调食品消费税税率。据共同社28日报道，计划涨价的企业包括明治控股有限公司。这家日本主要食品生产商计划上调34种奶酪、黄油和油脂产品价格，涨幅从大约3%至9%。另外，24款冰激凌的价格将上涨大约5%至12%。可果美公司计划提高409种产品的价格，包括番茄酱等酱料类，最大涨幅为13.1%。",
+     "url": "https://wallstreetcn.com/livenews/3207376",
+     "category": "macro",
+     "category_zh": "宏观",
+     "category_en": "Macro",
+     "time": "21:31",
+     "title_en": "Several Japanese food companies plan to raise prices by up to 20%.",
+     "body_en": "Several Japanese food companies plan to raise their product prices in the first quarter of next year, with the largest increase reaching 20%. The timing of the price increase coincides with the Japanese government's plan to lower the food consumption tax rate starting in April next year. According to a report by Kyodo News on the 28th, companies planning to raise prices include Meiji Holdings Co., Ltd. This major Japanese food manufacturer plans to raise the prices of 34 types of cheese, butter, and oil products, with increases ranging from approximately 3% to 9%. In addition, the prices of 24 ice cream products will increase by approximately 5% to 12%. Kagome Co., Ltd. plans to raise the prices of 409 products, including sauces such as ketchup, with the largest increase being 13.1%.",
+     "id": "wscn-3207376"
+    },
+    {
+     "ts": 1795850339,
+     "source": "华尔街见闻",
+     "title_zh": "光伏“退役潮”近在咫尺，回收利用站上爆发风口",
+     "body_zh": "面对近在咫尺的光伏“退役潮”，组件退役回收正从隐性课题变成产业焦点。商务部等9部门日前印发《关于深入推进再生资源回收体系建设促进回收行业高质量发展的意见》明确，将光伏组件与动力电池、风机叶片纳入“新三样”固废回收拆解重点工作范围。受访业内专家认为，《意见》发布意味着近一年来从技术规范、产业指导到循环回收利用，光伏组件退役政策链条逐渐完善，产业正站在爆发风口。（中国能源报）",
+     "url": "https://wallstreetcn.com/livenews/3207335",
+     "category": "commodity",
+     "category_zh": "商品",
+     "category_en": "Commodities",
+     "time": "15:18",
+     "title_en": "The \"decommissioning wave\" of photovoltaic panels is just around the corner, and recycling stations are at the forefront.",
+     "body_en": "Faced with the imminent \"wave of decommissioning\" in the photovoltaic sector, the decommissioning and recycling of modules are shifting from a hidden issue to an industry focal point. The Ministry of Commerce and eight other departments recently issued the \"Opinions on Further Advancing the Construction of a Recycling System for Recyclable Resources and Promoting High-Quality Development of the Recycling Industry,\" clearly stating that photovoltaic modules, along with power batteries and wind turbine blades, will be included in the \"new three categories\" of solid waste recycling and dismantling as key areas of focus. According to industry experts interviewed, the issuance of the \"Opinions\" signifies that over the past year, the policy framework for the decommissioning of photovoltaic modules has been gradually refined, encompassing technical standards, industry guidance, and recycling practices. The industry is now poised for significant growth. (China Energy News).",
+     "id": "wscn-3207335"
+    },
+    {
+     "ts": 1795798953,
+     "source": "华尔街见闻",
+     "title_zh": "智利国家铜业公司（Codelco）表示，前九个月自有铜产量为85.3万吨，税",
+     "body_zh": "智利国家铜业公司（Codelco）表示，前九个月自有铜产量为85.3万吨，税前亏损14亿美元。 三季度营收59.3亿美元，同比增长33%。 三季度净亏损10.5亿美元，去年同期盈利3450万美元。 三季度推断产量为28.9万吨。 公司已计提48.2亿美元的资产减值，这并不意味着现金流出，同时还进行了1.23亿美元的库存调整。",
+     "url": "https://wallstreetcn.com/livenews/3207217",
+     "category": "commodity",
+     "category_zh": "商品",
+     "category_en": "Commodities",
+     "time": "01:02",
+     "title_en": "Codelco, the Chilean state-owned copper company, reported that its own copper production for the first nine months was 853,000 tons, with taxes.",
+     "body_en": "Chile's state-owned copper company, Codelco, reported that its own copper production for the first nine months of the year amounted to 853,000 tons, with a pre-tax loss of $1.4 billion. Revenue in the third quarter was $5.93 billion, up 33% year-on-year. The company reported a net loss of $1.05 billion in the third quarter, compared to a profit of $34.5 million in the same period last year. The estimated production for the third quarter was 289,000 tons. The company has recognized $4.82 billion in asset impairment, which does not imply a cash outflow, and has also made an inventory adjustment of $123 million.",
+     "id": "wscn-3207217"
+    },
+    {
+     "ts": 1795881188,
+     "source": "新浪财经",
+     "title_zh": "伊朗驻德国大使与伊朗外长举行会晤",
+     "body_zh": "伊朗驻德国大使周六与外交部长阿拉格齐举行会晤。会晤期间，大使就其负责领域的最新进展、双边关系发展情况以及双边关系议程上最重要的计划作了汇报。",
+     "url": "https://finance.sina.com.cn/7x24/2026-11-28/doc-inkaifyy9151333.shtml",
+     "category": "macro",
+     "category_zh": "宏观",
+     "category_en": "Macro",
+     "time": "23:53",
+     "title_en": "Iranian Ambassador to Germany Meets with Iranian Foreign Minister.",
+     "body_en": "The Iranian Ambassador to Germany met with Foreign Minister Araghchi on Saturday. During the meeting, the Ambassador provided an update on the latest developments in his areas of responsibility, the progress of bilateral relations, and the most important plans on the bilateral agenda.",
+     "id": "sina-comos:nkaifyy9151333"
+    },
+    {
+     "ts": 1795826780,
+     "source": "华尔街见闻",
+     "title_zh": "展望2027年中国股市，外资机构关注盈利改善与估值修复机会",
+     "body_zh": "临近年末，高盛、摩根大通、瑞银等外资机构陆续发布2027年股票市场策略展望。多家机构认为，随着上市公司盈利增速回升、部分板块估值回落至历史低位，中国股票市场的配置吸引力有所提升。在行业配置方面，外资机构继续关注AI产业发展带来的投资机会，其中国产算力、半导体等领域受到较多关注。与此同时，银行、互联网、医药及出海企业也成为外资机构研判明年市场机会的重要方向。（中国证券报）",
+     "url": "https://wallstreetcn.com/livenews/3207292",
+     "category": "bond",
+     "category_zh": "债券",
+     "category_en": "Bonds",
+     "time": "08:46",
+     "title_en": "Looking ahead to China's stock market in 2027, foreign institutions are focusing on opportunities for earnings improvement and valuation recovery.",
+     "body_en": "As the end of the year approaches, foreign institutions such as Goldman Sachs, JPMorgan Chase, and UBS have successively released their 2027 stock market strategy outlooks. Several institutions believe that the appeal of allocating to the Chinese stock market has increased as the earnings growth of listed companies has picked up and the valuations of some sectors have fallen to historical lows. In terms of sector allocation, foreign institutions continue to focus on the investment opportunities arising from the development of the AI industry, with particular attention being paid to areas such as domestic computing power and semiconductors. At the same time, banks, internet companies, pharmaceutical companies, and companies expanding overseas have also become key areas of focus for foreign institutions as they assess market opportunities for next year. (China Securities Journal).",
+     "id": "wscn-3207292"
+    },
+    {
+     "ts": 1795798465,
+     "source": "华尔街见闻",
+     "title_zh": "美国10年期国债收益率涨至4.93%，刷新日高；标普涨1.5%，刷新日高",
+     "body_zh": "费城半导体指数涨4%，英伟达涨0.11%，博通涨3.89%，美光涨7.46%，英特尔涨4.01%，AMD涨3.77%，高通涨6.83%，台积电涨3.29%，阿斯麦涨0.87%。",
+     "url": "https://wallstreetcn.com/livenews/3207214",
+     "category": "bond",
+     "category_zh": "债券",
+     "category_en": "Bonds",
+     "time": "00:54",
+     "title_en": "U.S. 10-year Treasury yields rise to 4.93%, hitting a new intraday high; S&P rises 1.5%, reaching a new intraday high.",
+     "body_en": "The Philadelphia Semiconductor Index rose by 4%, Nvidia rose by 0.11%, Broadcom rose by 3.89%, Micron rose by 7.46%, Intel rose by 4.01%, AMD rose by 3.77%, Qualcomm rose by 6.83%, TSMC rose by 3.29%, and ASML rose by 0.87%.",
+     "id": "wscn-3207214"
+    },
+    {
+     "ts": 1795804026,
+     "source": "华尔街见闻",
+     "title_zh": "新兴市场ETF收涨3%，与纳指ETF、黄金ETF领跑美股大类资产类ETF",
+     "body_zh": "周五（11月27日），新兴市场ETF收涨3.01%，纳斯达克100 ETF涨2.69%，黄金ETF涨2.12%，大豆基金涨2.08%，罗素2000指数ETF涨1.83%，标普500 ETF涨1.62%，农产品基金涨1.56%，道指ETF涨1.26%，巴克莱美国可转债ETF、美国房地产ETF、做多美元指数至多涨0.74%；",
+     "url": "https://wallstreetcn.com/livenews/3207244",
+     "category": "commodity",
+     "category_zh": "商品",
+     "category_en": "Commodities",
+     "time": "02:27",
+     "title_en": "Emerging market ETFs closed up 3%, leading U.S. stock broad asset class ETFs along with Nasdaq ETFs and gold ETFs.",
+     "body_en": "On Friday (November 27), the Emerging Markets ETF closed up 3.01%, the Nasdaq 100 ETF rose 2.69%, the Gold ETF rose 2.12%, the Soybean Fund rose 2.08%, the Russell 2000 Index ETF rose 1.83%, the S&P 500 ETF rose 1.62%, the Agricultural Products Fund rose 1.56%, the Dow Jones ETF rose 1.26%, and the Barclays U.S. Convertible Bond ETF, the U.S. Real Estate ETF, and the Long U.S. Dollar Index ETF all rose by up to 0.74%.",
+     "id": "wscn-3207244"
+    },
+    {
+     "ts": 1795874223,
+     "source": "华尔街见闻",
+     "title_zh": "南非欢迎标普上调其信用评级",
+     "body_zh": "南非财政部27日发布声明，对国际信用评级机构标准普尔上调南非信用评级表示欢迎，认为此举反映南非财政状况持续改善及结构性改革取得进展。标普27日将南非长期外币主权信用评级从BB上调至BB+，长期本币主权信用评级从BB+上调至BBB-，短期本币评级从B上调至A-3，评级展望为稳定。标普还预计，南非2026年实际经济增长率为1.3%，2027年升至1.4%。（新华社）",
+     "url": "https://wallstreetcn.com/livenews/3207379",
+     "category": "macro",
+     "category_zh": "宏观",
+     "category_en": "Macro",
+     "time": "21:57",
+     "title_en": "South Africa welcomes S&P's upgrade of its credit rating.",
+     "body_en": "On the 27th, South Africa's Ministry of Finance issued a statement welcoming the upgrade of South Africa's credit rating by the international credit rating agency Standard & Poor's, stating that this move reflects the continued improvement of South Africa's fiscal situation and progress in structural reforms. On the 27th, S&P upgraded South Africa's long-term foreign currency sovereign credit rating from BB to BB+, its long-term local currency sovereign credit rating from BB+ to BBB-, and its short-term local currency rating from B to A-3, with a stable outlook. S&P also forecasts that South Africa's real economic growth rate will be 1.3% in 2026 and will rise to 1.4% in 2027. (Xinhua News Agency).",
+     "id": "wscn-3207379"
+    },
+    {
+     "ts": 1795861428,
+     "source": "华尔街见闻",
+     "title_zh": "开源鸿蒙发布具身智能操作系统RoboOH 2.0",
+     "body_zh": "2026开源鸿蒙技术大会在南京举行，会上发布开源鸿蒙具身智能操作系统RoboOH 2.0。该系统兼容多种具身智能技术路线，支持多模型推理、数据采集及机器人运动控制等能力，覆盖双足、四足、轮式及旋翼等不同形态。此外，大会还发布了开源鸿蒙设备平台1.0 Release及开源鸿蒙统一互联3.0 Release。前者支持AI辅助应用开发及芯片适配，可面向两轮车、家电等设备；后者拓展了跨厂商设备互联等能力。（界面）",
+     "url": "https://wallstreetcn.com/livenews/3207352",
+     "category": "a_share",
+     "category_zh": "A股",
+     "category_en": "A-Shares",
+     "time": "18:23",
+     "title_en": "OpenHarmony Releases Embodied Intelligence Operating System RoboOS 2.0.",
+     "body_en": "The 2026 OpenHarmony Technology Conference was held in Nanjing, where the OpenHarmony embodied intelligent operating system RoboOH 2.0 was unveiled. The system is compatible with various embodied intelligence technology approaches, supporting capabilities such as multi-model inference, data collection, and robot motion control, and covering different forms including bipedal, quadrupedal, wheeled, and rotor-based robots. In addition, the conference also unveiled the OpenHarmony Device Platform 1.0 Release and the OpenHarmony Unified Interconnection 3.0 Release. The former supports AI-assisted application development and chip adaptation, and can be used for devices such as two-wheeled vehicles and household appliances; the latter expands capabilities such as cross-vendor device interconnection. (Jiemian News).",
+     "id": "wscn-3207352"
+    },
+    {
+     "ts": 1795808614,
+     "source": "华尔街见闻",
+     "title_zh": "AI股票遭抛售之际，彭博美元指数有望创2024年以来最长月度连涨纪录",
+     "body_zh": "人工智能（AI）交易遭遇动荡，加之利率上升刺激避险资产需求，美元势将创下两年来最长的月度连涨纪录。 周五（11月27日）纽约尾盘，ICE美元指数涨0.25%，报104.035点，亚太尾盘以来持续走高，本周累计上涨0.22%，11月份迄今累计上涨2.12%，11月2-10日大致持平，之后持续走高、23日纽约中午达到104.530点。",
+     "url": "https://wallstreetcn.com/livenews/3207255",
+     "category": "hk_market",
+     "category_zh": "港股",
+     "category_en": "HK Markets",
+     "time": "03:43",
+     "title_en": "As AI stocks are being sold off, the Bloomberg Dollar Index is expected to record its longest streak of monthly gains since 2024.",
+     "body_en": "The U.S. dollar is poised to record its longest streak of monthly gains in two years, driven by turbulence in artificial intelligence (AI) trading and rising interest rates that have spurred demand for safe-haven assets. On Friday (November 27), at the close of trading in New York, the ICE U.S. Dollar Index rose by 0.25% to 104.035 points. It has been steadily rising since the close of trading in the Asia-Pacific region, with a cumulative increase of 0.22% this week and 2.12% so far in November. It remained largely flat from November 2 to 10, after which it continued to rise, reaching 104.530 points at midday on November 23 in New York.",
+     "id": "wscn-3207255"
+    },
+    {
+     "ts": 1795860304,
+     "source": "华尔街见闻",
+     "title_zh": "《黑神话：悟空》制作人冯骥发长文谈“后AI时代”",
+     "body_zh": "11月27日，游戏科学创始人、CEO，《黑神话：悟空》制作人冯骥发布约8000字长文，追问当AI在生产端大规模取代人类劳动后，社会应该如何看待人的价值。他认为，这将成为“一道决定财富与尊严如何分配的政经必答题”。 冯骥认为，AI会给文娱内容行业带来空前的撕裂与两极分化。一面是旧时代的超级IP将拥有更强的马太效应，一面是腰部从业者的利润微薄化乃至消失。",
+     "url": "https://wallstreetcn.com/livenews/3207348",
+     "category": "a_share",
+     "category_zh": "A股",
+     "category_en": "A-Shares",
+     "time": "18:05",
+     "title_en": "\"Black Myth: Wukong\" Producer Feng Jifa Publishes Lengthy Article on the \"Post-AI Era\"",
+     "body_en": "On November 27, Feng Ji, founder and CEO of Game Science and producer of \"Black Myth: Wukong,\" published an article of approximately 8,000 words, questioning how society should view the value of human beings once AI largely replaces human labor in production. He believes that this will become \"a crucial political and economic question that determines how wealth and dignity are distributed.\" Feng Ji believes that AI will bring unprecedented disruption and polarization to the entertainment content industry. On the one hand, the super IPs of the old era will experience an even stronger Matthew effect, while on the other hand, the profits of mid-tier practitioners will become razor-thin or even disappear.",
+     "id": "wscn-3207348"
+    },
+    {
+     "ts": 1795871982,
+     "source": "华尔街见闻",
+     "title_zh": "银价较年内高点暴跌近70%，瑞银：2027年白银反弹幅度或超黄金",
+     "body_zh": "27日，部分投资者赶在贵金属价格震荡回调之际逢低买入，推动国际金价和银价上涨。截至当天收盘，纽商所明年2月交割的黄金期货价格报每盎司3668.50美元，涨幅为2.91%；明年3月交割的白银期价报每盎司43.702美元，涨幅为7.81%。 瑞银的最新报告指出，当前的白银价格较今年高点已暴跌近70%，这是数十年来最剧烈的抛售行情之一。 瑞银策略师认为，白银经历大规模抛售后已处于超卖状态，当前价格具备较好的中期配置价值。",
+     "url": "https://wallstreetcn.com/livenews/3207375",
+     "category": "a_share",
+     "category_zh": "A股",
+     "category_en": "A-Shares",
+     "time": "21:19",
+     "title_en": "Silver prices have plummeted nearly 70% from their annual high. UBS: Silver could rebound more than gold in 2027.",
+     "body_en": "On the 27th, some investors took advantage of the pullback in precious metal prices to buy at low prices, driving up international gold and silver prices. As of the close of trading that day, the price of gold futures for February 2025 delivery on the New York Mercantile Exchange was $3,668.50 per ounce, up 2.91%; the price of silver futures for March 2025 delivery was $43.702 per ounce, up 7.81%. UBS's latest report points out that the current silver price has plummeted by nearly 70% from this year's high, marking one of the most severe sell-offs in decades. UBS strategists believe that silver is oversold after experiencing a massive sell-off, and its current price offers good value for medium-term allocation.",
+     "id": "wscn-3207375"
+    },
+    {
+     "ts": 1795816973,
+     "source": "华尔街见闻",
+     "title_zh": "国际金价周五涨超2.4%，本周现货白银涨6.3%",
+     "body_zh": "周五（11月27日）纽约尾盘，现货黄金涨2.43%，报3653.53美元/盎司，本周累计上涨3.25%，整体呈现出V形反转行情，11月25日美股早盘曾跌至3426.77美元。 COMEX黄金期货累涨3.87%，报3681.10美元/盎司。 现货白银涨5.32%，报43.7545美元/盎司，本周累涨6.30%，11月25日美股早盘曾跌至38.2115美元。 COMEX白银期货累涨5.84%，报43.985美元/盎司。",
+     "url": "https://wallstreetcn.com/livenews/3207280",
+     "category": "us_market",
+     "category_zh": "美股",
+     "category_en": "US Markets",
+     "time": "06:02",
+     "title_en": "International gold prices rose by over 2.4% on Friday, and spot silver rose by 6.3% this week.",
+     "body_en": "At the close of trading in New York on Friday (November 27), spot gold rose by 2.43% to $3,653.53/oz, up 3.25% for the week. Overall, it showed a V-shaped reversal, having fallen to $3,426.77 during the early trading session of the U.S. stock market on November 25. COMEX gold futures rose 3.87% to $3,681.10/oz. Spot silver rose 5.32% to $43.7545/oz, up 6.30% for the week, having fallen to $38.2115 during the U.S. morning session on November 25. COMEX silver futures rose by 5.84% to $43.985/oz.",
+     "id": "wscn-3207280"
+    },
+    {
+     "ts": 1795849828,
+     "source": "华尔街见闻",
+     "title_zh": "马斯克称谷歌有意从SpaceX租用更多算力",
+     "body_zh": "埃隆·马斯克周六在社交平台X上发帖称，Alphabet旗下谷歌公司有意从太空探索技术公司（SpaceX）租用更多计算能力，但他未提供更多细节。",
+     "url": "https://wallstreetcn.com/livenews/3207332",
+     "category": "us_market",
+     "category_zh": "美股",
+     "category_en": "US Markets",
+     "time": "15:10",
+     "title_en": "Musk says Google is interested in leasing more computing power from SpaceX.",
+     "body_en": "Elon Musk posted on the social media platform X on Saturday that Alphabet's Google is interested in leasing more computing power from SpaceX, but he did not provide further details.",
+     "id": "wscn-3207332"
+    },
+    {
+     "ts": 1795807852,
+     "source": "华尔街见闻",
+     "title_zh": "WTI 1月原油期货收跌0.60美元，跌幅0.72%，报83.08美元/桶",
+     "body_zh": "布伦特1月原油期货收跌1.13美元，跌幅1.17%，报95.44美元/桶。 NYMEX 1月天然气期货收报3.4910美元/百万英热单位。 NYMEX 12月汽油期货收报3.7145美元/加仑，NYMEX 12月取暖油期货收报2.4439美元/加仑。",
+     "url": "https://wallstreetcn.com/livenews/3207254",
+     "category": "hk_market",
+     "category_zh": "港股",
+     "category_en": "HK Markets",
+     "time": "03:30",
+     "title_en": "WTI January crude oil futures closed down $0.60, a drop of 0.72%, at $83.08/barrel.",
+     "body_en": "Brent January crude oil futures closed down $1.13, or 1.17%, at $95.44/barrel. NYMEX January natural gas futures closed at $3.4910/MMBtu. NYMEX December gasoline futures closed at $3.7145/gallon, and NYMEX December heating oil futures closed at $2.4439/gallon.",
+     "id": "wscn-3207254"
+    },
+    {
+     "ts": 1795827581,
+     "source": "华尔街见闻",
+     "title_zh": "我国加快构建汽车行业智能制造标准体系",
+     "body_zh": "27日，汽车行业智能制造标准体系建设指南（2026版）征求意见稿向行业正式公开。这将有力支撑我国汽车产业迈向新一代智能制造。新指南以汽车智能制造基础共性、关键技术、应用场景、新模式创新、细分行业适配五层架构为骨架，聚焦智能装备互联、工艺管理智能化、高质量数据集、工业大模型与具身智能、物流与供应链协同等重点方向。（央视新闻）",
+     "url": "https://wallstreetcn.com/livenews/3207297",
+     "category": "us_market",
+     "category_zh": "美股",
+     "category_en": "US Markets",
+     "time": "08:59",
+     "title_en": "China Accelerates the Development of a Smart Manufacturing Standards System for the Automotive Industry.",
+     "body_en": "On the 27th, the draft of the Guidelines for the Development of an Intelligent Manufacturing Standards System for the Automotive Industry (2026 Edition) was officially released to the industry for public comment. This will strongly support China's automotive industry in its transition to the next generation of intelligent manufacturing. The new guidelines are structured around a five-layer framework comprising the fundamental commonalities of intelligent manufacturing in the automotive industry, key technologies, application scenarios, innovation in new models, and adaptation to industry sub-sectors. They focus on key areas such as the interconnection of intelligent equipment, intelligent process management, high-quality datasets, industrial large models and embodied intelligence, and logistics and supply chain collaboration. (CCTV News).",
+     "id": "wscn-3207297"
+    },
+    {
+     "ts": 1795862205,
+     "source": "华尔街见闻",
+     "title_zh": "太空数据中心在轨技术试验平台上线",
+     "body_zh": "据北京发布，11月27日，2026太空数据中心建设工作推进大会举行，大会公布了北京太空算力工作进展，发布了太空数据中心在轨技术试验平台、地球大模型引擎V0.1版两项核心成果。太空数据中心在轨技术试验平台正式上线 ，平台依托超大功率太空数据中心首发技术试验星——辰光一号01星构建，标志着辰光一号01星在圆满完成既定在轨测试任务后，转入在轨试验服务阶段。",
+     "url": "https://wallstreetcn.com/livenews/3207353",
+     "category": "a_share",
+     "category_zh": "A股",
+     "category_en": "A-Shares",
+     "time": "18:36",
+     "title_en": "The Space Data Center's In-Orbit Technology Test Platform Goes Online.",
+     "body_en": "According to Beijing Release, on November 27, the 2026 Space Data Center Construction Advancement Conference was held. The conference announced the progress of Beijing's space computing power work and unveiled two core achievements: the Space Data Center In-Orbit Technology Test Platform and the Earth Large Model Engine V0.1. The Space Data Center's On-Orbit Technology Test Platform has officially launched. The platform is built on the first technology test satellite of the ultra-high-power Space Data Center – the Chenguang-1 01 satellite. This marks the transition of the Chenguang-1 01 satellite to the on-orbit test service phase after successfully completing its designated on-orbit test mission.",
+     "id": "wscn-3207353"
+    }
+   ],
+   "story": {
+    "id": "dalio-1982",
+    "name_zh": "瑞·达利欧",
+    "name_en": "Ray Dalio",
+    "era": "1982 · 桥水基金初创",
+    "title_zh": "最自信的一年，他差点赔光一切",
+    "title_en": "The Year of Total Confidence Nearly Ruined Him",
+    "body_zh": "一九八二年，达利欧公开判断美国经济将走向萧条并重仓押注。结果墨西哥违约后市场不跌反涨，公司只剩他一个人。他从此写下每笔决策的依据，把痛苦变成算法，后来的桥水成了全球最大对冲基金。",
+    "body_en": "In nineteen eighty-two, Ray Dalio predicted a depression, loudly and publicly. Then Mexico defaulted, and markets rose instead of falling. His company shrank to one person: himself. From then on, he logged every decision. Pain became an algorithm. That log built Bridgewater, the largest hedge fund in the world.",
+    "lines": [
+     {
+      "k": "narr",
+      "who": "Narrator",
+      "g": "N",
+      "en": "Nineteen eighty-two. A young trader goes on television, and says the word everyone fears. Depression.",
+      "zh": "1982 年。一个年轻交易员上电视，说出了所有人害怕的那个词：萧条。"
+     },
+     {
+      "k": "dial",
+      "who": "Dalio",
+      "g": "M",
+      "en": "I am completely certain. The economy is going down. I have bet everything on it.",
+      "zh": "我非常确定，经济要往下走。我把全部身家都押上了。"
+     },
+     {
+      "k": "narr",
+      "who": "Narrator",
+      "g": "N",
+      "en": "Then Mexico defaulted. And the market did the one thing he did not expect. It rose.",
+      "zh": "然后，墨西哥违约了。市场做了他唯一没料到的事：上涨。"
+     },
+     {
+      "k": "dial",
+      "who": "Friend",
+      "g": "F",
+      "en": "Ray, you have to close the company. You have lost everything.",
+      "zh": "瑞，你得把公司关了，你什么都赔光了。"
+     },
+     {
+      "k": "dial",
+      "who": "Dalio",
+      "g": "M",
+      "en": "I have four thousand dollars left, borrowed from my father. And one employee. Me.",
+      "zh": "我还剩向我爸借的四千美元，和一个员工——我自己。"
+     },
+     {
+      "k": "narr",
+      "who": "Narrator",
+      "g": "N",
+      "en": "He later called it the most valuable event of his life. From then on, he wrote down the reason behind every decision. Every mistake was logged and studied. Pain became an algorithm.",
+      "zh": "他后来称这次经历是一生中最宝贵的。从那以后，他把每个决策的依据都写下来，每个错误都记录归档。痛苦，变成了算法。"
+     }
+    ]
+   },
+   "joke": {
+    "id": "truman-recession",
+    "tag_zh": "总统的定义",
+    "tag_en": "A President's Definition",
+    "title_zh": "邻居失业叫衰退，自己失业叫萧条",
+    "title_en": "A Recession Is When Your Neighbor Loses His Job",
+    "body_zh": "据说杜鲁门总统这样区分经济术语：邻居失业，叫衰退；自己失业，才叫萧条。一句话戳破了宏大叙事——经济数据再漂亮，落到每个具体的人身上，感受是完全不同的。这也提醒我们读新闻时留个心眼：报表上的百分比，都是别人的人生。理解经济，要从理解一个具体的人开始。",
+    "body_en": "President Truman supposedly explained economic terms this way. A recession is when your neighbor loses his job. A depression is when you lose yours. One sentence, and all the big words collapse. Growth rates look beautiful on paper. But every percentage point is somebody's real life. It is a good habit when reading the news. Behind every statistic, there is a person. Economics starts with people, not charts."
+   },
+   "story_audio": {
+    "file": "story.mp3",
+    "segments": [
+     {
+      "start": 0.25,
+      "dur": 9.91,
+      "k": "narr",
+      "who": "Narrator",
+      "g": "N"
+     },
+     {
+      "start": 10.71,
+      "dur": 5.765,
+      "k": "dial",
+      "who": "Dalio",
+      "g": "M"
+     },
+     {
+      "start": 17.025,
+      "dur": 7.834,
+      "k": "narr",
+      "who": "Narrator",
+      "g": "N"
+     },
+     {
+      "start": 25.409,
+      "dur": 4.105,
+      "k": "dial",
+      "who": "Friend",
+      "g": "F"
+     },
+     {
+      "start": 30.064,
+      "dur": 6.262,
+      "k": "dial",
+      "who": "Dalio",
+      "g": "M"
+     },
+     {
+      "start": 36.876,
+      "dur": 15.181,
+      "k": "narr",
+      "who": "Narrator",
+      "g": "N"
+     }
+    ]
+   },
+   "audio_ready": true,
+   "voice_plan": "intro-michael+items-michael-heart-alt-v2",
+   "audio_hashes": {
+    "intro.mp3": "9927fead14b2",
+    "item-00.mp3": "c6e5f5bc34ad",
+    "item-01.mp3": "a99567081353",
+    "item-02.mp3": "3626a7cd4561",
+    "item-03.mp3": "2f89b6428bb0",
+    "item-04.mp3": "ffb5c9a46c3c",
+    "item-05.mp3": "ddf37e5111a3",
+    "item-06.mp3": "108fe0259ef4",
+    "item-07.mp3": "6d44ae315366",
+    "item-08.mp3": "31573784b3fe",
+    "item-09.mp3": "a8c82b69b397",
+    "item-10.mp3": "9d9f5b355dd3",
+    "item-11.mp3": "5f2d834a719b",
+    "item-12.mp3": "c6be8af0426f",
+    "item-13.mp3": "50e9cdfc0186",
+    "item-14.mp3": "2eb6b137c9e8",
+    "item-15.mp3": "5f803862e95c",
+    "item-16.mp3": "bc07f1dbe2ca",
+    "item-17.mp3": "02e3a93af8f3",
+    "story.mp3": "14b36e81799b",
+    "joke.mp3": "2cc05a0246f5"
+   },
+   "story_plan": "storycast-v1(N-fable,M-adam,M2-michael,F-bella,F2-nicole,F3-heart)",
+   "broadcast": {
+    "file": "broadcast.mp3",
+    "segments": [
+     {
+      "file": "intro.mp3",
+      "start": 0.0,
+      "dur": 8.417
+     },
+     {
+      "file": "item-00.mp3",
+      "start": 9.317,
+      "dur": 38.827
+     },
+     {
+      "file": "item-01.mp3",
+      "start": 49.043,
+      "dur": 64.465
+     },
+     {
+      "file": "item-02.mp3",
+      "start": 114.409,
+      "dur": 76.277
+     },
+     {
+      "file": "item-03.mp3",
+      "start": 191.585,
+      "dur": 62.327
+     },
+     {
+      "file": "item-04.mp3",
+      "start": 254.812,
+      "dur": 24.601
+     },
+     {
+      "file": "item-05.mp3",
+      "start": 280.313,
+      "dur": 69.399
+     },
+     {
+      "file": "item-06.mp3",
+      "start": 350.612,
+      "dur": 42.638
+     },
+     {
+      "file": "item-07.mp3",
+      "start": 394.15,
+      "dur": 59.02
+     },
+     {
+      "file": "item-08.mp3",
+      "start": 454.07,
+      "dur": 66.889
+     },
+     {
+      "file": "item-09.mp3",
+      "start": 521.859,
+      "dur": 64.955
+     },
+     {
+      "file": "item-10.mp3",
+      "start": 587.715,
+      "dur": 69.099
+     },
+     {
+      "file": "item-11.mp3",
+      "start": 657.714,
+      "dur": 55.669
+     },
+     {
+      "file": "item-12.mp3",
+      "start": 714.283,
+      "dur": 73.165
+     },
+     {
+      "file": "item-13.mp3",
+      "start": 788.348,
+      "dur": 67.245
+     },
+     {
+      "file": "item-14.mp3",
+      "start": 856.493,
+      "dur": 18.911
+     },
+     {
+      "file": "item-15.mp3",
+      "start": 876.304,
+      "dur": 41.213
+     },
+     {
+      "file": "item-16.mp3",
+      "start": 918.417,
+      "dur": 70.254
+     },
+     {
+      "file": "item-17.mp3",
+      "start": 989.571,
+      "dur": 51.72
+     }
+    ]
+   }
+  },
   {
    "date": "2026-11-28",
    "weekday_en": "Saturday",
@@ -3319,562 +3875,6 @@
       "file": "item-17.mp3",
       "start": 900.309,
       "dur": 34.587
-     }
-    ]
-   }
-  },
-  {
-   "date": "2026-11-22",
-   "weekday_en": "Sunday",
-   "weekday_zh": "周日",
-   "generated_at": "2026-11-22 07:27",
-   "lead_en": "",
-   "lead_zh": "",
-   "indices": [
-    {
-     "name_zh": "上证指数",
-     "name_en": "SSE Composite",
-     "market": "CN",
-     "value": 3533.79,
-     "chg_pct": -1.23
-    },
-    {
-     "name_zh": "深证成指",
-     "name_en": "SZSE Component",
-     "market": "CN",
-     "value": 10256.39,
-     "chg_pct": -3.09
-    },
-    {
-     "name_zh": "创业板指",
-     "name_en": "ChiNext",
-     "market": "CN",
-     "value": 2212.13,
-     "chg_pct": -3.54
-    },
-    {
-     "name_zh": "科创50",
-     "name_en": "STAR 50",
-     "market": "CN",
-     "value": 1231.09,
-     "chg_pct": -3.12
-    },
-    {
-     "name_zh": "恒生指数",
-     "name_en": "Hang Seng",
-     "market": "HK",
-     "value": 22410.8,
-     "chg_pct": -1.89
-    },
-    {
-     "name_zh": "道琼斯",
-     "name_en": "Dow Jones",
-     "market": "US",
-     "value": 48147.33,
-     "chg_pct": -1.93
-    },
-    {
-     "name_zh": "纳斯达克",
-     "name_en": "Nasdaq",
-     "market": "US",
-     "value": 22617.73,
-     "chg_pct": -5.28
-    },
-    {
-     "name_zh": "标普500",
-     "name_en": "S&P 500",
-     "market": "US",
-     "value": 6910.39,
-     "chg_pct": -3.7
-    }
-   ],
-   "items": [
-    {
-     "ts": 1795203171,
-     "source": "华尔街见闻",
-     "title_zh": "交易员不再充分消化美联储12月加息的情景",
-     "body_zh": "标普500指数跌3.1%，纳斯达克100指数跌4.9%，纳指跌4.6%，半导体指数跌10%，Anthropic维持大约10%的跌幅。 英伟达跌11.79%，闪迪跌16%，博通跌12.58%，美光跌13.22%，英特尔跌6.13%，AMD跌13.59%，高通跌5.29%，台积电跌9.30%，阿斯麦跌6.70%。 VIX波动率日内涨幅达22.5%，报34.85。 美国2-7年期国债收益率至少跌15个基点。",
-     "url": "https://wallstreetcn.com/livenews/3203552",
-     "category": "commodity",
-     "category_zh": "商品",
-     "category_en": "Commodities",
-     "time": "03:32",
-     "title_en": "Traders are no longer fully factoring in the scenario of a Federal Reserve rate hike in December.",
-     "body_en": "The S&P 500 Index fell by 3.1%, the Nasdaq 100 Index fell by 4.9%, the Nasdaq Composite Index fell by 4.6%, the Semiconductor Index fell by 10%, and Anthropic maintained a decline of approximately 10%. Nvidia fell 11.79%, SanDisk fell 16%, Broadcom fell 12.58%, Micron fell 13.22%, Intel fell 6.13%, AMD fell 13.59%, Qualcomm fell 5.29%, TSMC fell 9.30%, and ASML fell 6.70%. The VIX volatility index rose by 22.5% intraday, closing at 34.85. U.S. Treasury yields for 2- to 7-year maturities fell by at least 15 basis points.",
-     "id": "wscn-3203552"
-    },
-    {
-     "ts": 1795280753,
-     "source": "新浪财经",
-     "title_zh": "美国财长贝森特：调查将确定英伟达是否有“滥售”行为",
-     "body_zh": "美国财政部长贝森特表示：“随着（英伟达）临时管理层调查究竟发生了什么，我们将看看该公司是否在某种程度上滥售。” 贝森特表示，另一点需要关注的是...",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-22/doc-inizpqmw9384620.shtml",
-     "category": "macro",
-     "category_zh": "宏观",
-     "category_en": "Macro",
-     "time": "01:05",
-     "title_en": "U.S. Treasury Secretary Besant: Investigation will determine whether Nvidia has engaged in \"overselling\"",
-     "body_en": "U.S. Treasury Secretary Janet Yellen stated, \"As the (Nvidia) interim management investigates what exactly happened, we will see whether the company engaged in some form of overselling.\" Bessent said another point of concern is...",
-     "id": "sina-comos:nizpqmw9384620"
-    },
-    {
-     "ts": 1795195347,
-     "source": "华尔街见闻",
-     "title_zh": "欧洲股市创2025年以来最大周跌幅，科技股重挫",
-     "body_zh": "随着市场对人工智能（AI）热潮能否持续的疑虑再度升温，从股票到铜等全球资产均受到冲击，欧洲股市录得2025年4月以来最大单周跌幅。 斯托克欧洲600指数收盘下跌2%，本周累计跌幅扩大至5.8%。科技分类指数本周重挫11%，创2020年3月以来最大单周跌幅。随着铜和黄金价格下跌，矿业股也走低。 投资者转而买入个人护理、食品和医疗保健等更具防御性的板块。",
-     "url": "https://wallstreetcn.com/livenews/3203498",
-     "category": "commodity",
-     "category_zh": "商品",
-     "category_en": "Commodities",
-     "time": "01:22",
-     "title_en": "European stock markets experience their largest weekly decline since 2025, with tech stocks taking a significant hit.",
-     "body_en": "As market doubts about the sustainability of the artificial intelligence (AI) boom resurface, global assets ranging from stocks to copper have been impacted, with European stock markets recording their largest weekly decline since April 2025. The STOXX Europe 600 Index closed down 2%, bringing its cumulative decline for the week to 5.8%. The technology sector index plummeted by 11% this week, marking its largest weekly decline since March 2020. As copper and gold prices fell, mining stocks also declined. Investors have shifted to buying more defensive sectors such as personal care, food, and healthcare.",
-     "id": "wscn-3203498"
-    },
-    {
-     "ts": 1795269032,
-     "source": "华尔街见闻",
-     "title_zh": "普兰特莫兰金融顾问公司（Plante Moran Financial Adv",
-     "body_zh": "普兰特莫兰金融顾问公司（Plante Moran Financial Advisors）首席投资官Jim Baird：市场原本希望Anthropic的IPO能带来持续提振，但其股价走势反映出外界对AI领域更广泛的担忧。 Anthropic上市之际，正值市场对该行业普遍持怀疑态度之时，人们对其能否在短期内兑现日益高企的预期存在诸多疑问。",
-     "url": "https://wallstreetcn.com/livenews/3203689",
-     "category": "us_market",
-     "category_zh": "美股",
-     "category_en": "US Markets",
-     "time": "21:50",
-     "title_en": "Plante Moran Financial Advisors.",
-     "body_en": "Jim Baird, Chief Investment Officer at Plante Moran Financial Advisors: The market had hoped that Anthropic's IPO would provide a sustained boost, but its share price performance reflects broader concerns about the AI sector. Anthropic's IPO comes at a time when the market is generally skeptical of the industry, with many questions about whether it can meet increasingly high expectations in the short term.",
-     "id": "wscn-3203689"
-    },
-    {
-     "ts": 1795268969,
-     "source": "华尔街见闻",
-     "title_zh": "彭博经济研究（Bloomberg Economics）经济学家Anna Wong",
-     "body_zh": "Anthropic的这笔（美国IPO）交易可能标志着AI交易热潮的终结。 该公司的财务数据显示前沿智能领域的定价能力正在减弱，这意味着即便市场对AI服务存在巨大需求，领先的提供商也很难让客户支付足够高的费用，以证明其巨额支出的合理性。",
-     "url": "https://wallstreetcn.com/livenews/3203688",
-     "category": "us_market",
-     "category_zh": "美股",
-     "category_en": "US Markets",
-     "time": "21:49",
-     "title_en": "Anna Wong, Economist at Bloomberg Economics.",
-     "body_en": "Anthropic's (U.S. IPO) deal may mark the end of the AI dealmaking boom. The company's financial data shows that pricing power in the cutting-edge AI sector is weakening, meaning that even with strong market demand for AI services, leading providers are struggling to charge customers enough to justify their substantial expenditures.",
-     "id": "wscn-3203688"
-    },
-    {
-     "ts": 1795262784,
-     "source": "华尔街见闻",
-     "title_zh": "欧盟与印尼签署贸易和投资协定",
-     "body_zh": "欧盟委员会主席冯德莱恩称，欧盟与印度尼西亚（印尼）签署了综合性经济合作伙伴协议与投资保护协议，以期促进贸易与投资。 欧盟委员会在一份新闻稿中表示，协议取消了欧盟商品出口到印尼的98.5%税目项下的进口关税。这两项协议现在都需要欧洲议会的批准。 印尼当局也在进行其内部的批准程序。",
-     "url": "https://wallstreetcn.com/livenews/3203673",
-     "category": "macro",
-     "category_zh": "宏观",
-     "category_en": "Macro",
-     "time": "20:06",
-     "title_en": "EU and Indonesia Sign Trade and Investment Agreement.",
-     "body_en": "European Commission President Ursula von der Leyen stated that the European Union (EU) and Indonesia have signed a Comprehensive Economic Partnership Agreement and an Investment Protection Agreement with the aim of promoting trade and investment. In a press release, the European Commission stated that the agreement eliminates import tariffs on 98.5% of tariff lines for EU goods exported to Indonesia. Both agreements now require approval from the European Parliament. The Indonesian authorities are also undergoing their internal approval process.",
-     "id": "wscn-3203673"
-    },
-    {
-     "ts": 1795208483,
-     "source": "华尔街见闻",
-     "title_zh": "美股七巨头收盘播报｜周五（11月20日），美国科技股七巨头（Magnific",
-     "body_zh": "美股七巨头收盘播报｜周五（11月20日），美国科技股七巨头（Magnificent 7）指数跌5.01%，报194.71点，本周累计下跌10.28%，11月16-18日维持小幅下跌，19日（Anthropic美国IPO首日）以来持续扩大跌幅。 英伟达收盘重挫14%，创2025年1月份以来最大单日跌幅；本周重挫23%，创2008年10月份以来最大单周跌幅。",
-     "url": "https://wallstreetcn.com/livenews/3203579",
-     "category": "bond",
-     "category_zh": "债券",
-     "category_en": "Bonds",
-     "time": "05:01",
-     "title_en": "Closing Report on the U.S. Magnificent Seven Stocks | On Friday (November 20), the U.S. Magnificent Seven tech stocks.",
-     "body_en": "U.S. Magnificent 7 Closing Report｜On Friday (November 20), the U.S. Magnificent 7 tech stocks index fell 5.01% to 194.71 points, with a cumulative decline of 10.28% this week. It remained slightly down from November 16–18 and has continued to widen its decline since November 19 (the first day of Anthropic's U.S. IPO). Nvidia closed down 14%, marking its largest single-day decline since January 2025. It fell 23% this week, its biggest weekly drop since October 2008.",
-     "id": "wscn-3203579"
-    },
-    {
-     "ts": 1795274970,
-     "source": "新浪财经",
-     "title_zh": "泽连斯基提名乌克兰下一任驻美大使人选",
-     "body_zh": "乌克兰总统泽连斯基已提名多名潜在人选，角逐乌克兰下一任驻美国大使一职，该职位自今年8月起空缺。 泽连斯基周六在记者问答中，点名现任外交部长安德烈·瑟比加...",
-     "url": "https://finance.sina.com.cn/7x24/2026-11-21/doc-inizpkcw3256543.shtml",
-     "category": "macro",
-     "category_zh": "宏观",
-     "category_en": "Macro",
-     "time": "23:29",
-     "title_en": "Zelenskyy Nominates Ukraine's Next Ambassador to the United States.",
-     "body_en": "Ukrainian President Volodymyr Zelensky has nominated several potential candidates to compete for the position of Ukraine's next ambassador to the United States, which has been vacant since August of this year. During a Q&A session with reporters on Saturday, Zelensky named current Foreign Minister Andrii Sybiha...",
-     "id": "sina-comos:nizpkcw3256543"
-    },
-    {
-     "ts": 1795210176,
-     "source": "华尔街见闻",
-     "title_zh": "MSCI新兴市场股票指数跌入熊市，AI引发全球抛售",
-     "body_zh": "11月20日，MSCI新兴市场股票指数跌入熊市，七连跌创2024年以来最长连跌纪录，全球科技股遭遇抛售。明晟公司MSCI新兴市场股票指数跌3.1%，较6月峰值累计回撤21%；单周跌幅创2020年3月以来最大，随着Anthropic PBC上市不久下跌，加上英伟达再曝丑闻，对人工智能（AI）交易的疑虑演变成全面抛售。 MSCI发展中国家外汇指数跌0.05%。",
-     "url": "https://wallstreetcn.com/livenews/3203591",
-     "category": "hk_market",
-     "category_zh": "港股",
-     "category_en": "HK Markets",
-     "time": "05:29",
-     "title_en": "MSCI Emerging Markets Equity Index enters bear market, AI triggers global sell-off.",
-     "body_en": "On November 20, the MSCI Emerging Markets Equity Index entered a bear market, with seven consecutive declines marking the longest streak of declines since 2024, as global tech stocks faced a sell-off. The MSCI Emerging Markets Equity Index fell by 3.1%, representing a cumulative drawdown of 21% from its June peak. This marked the largest weekly decline since March 2020. As Anthropic PBC experienced a decline shortly after its IPO, coupled with another scandal involving Nvidia, concerns about artificial intelligence (AI) trades escalated into a widespread sell-off. The MSCI Emerging Markets Currency Index fell by 0.05%.",
-     "id": "wscn-3203591"
-    },
-    {
-     "ts": 1795189559,
-     "source": "华尔街见闻",
-     "title_zh": "科技股抛售搅动市场，AI信用风险指标恶化，谷歌CDS创历史新高",
-     "body_zh": "由于人工智能（AI）交易的动摇引发全球市场波动，周五，部分最大规模超大规模云厂商（hyperscalers）和芯片制造商的信用风险指标攀升，同时其债券价格走弱。 根据ICE数据服务（ICE Data Services）的数据，为甲骨文公司债务提供五年期违约保护的成本最多攀升4.2个基点，达到327.9个基点，创10月20日以来最高水平。",
-     "url": "https://wallstreetcn.com/livenews/3203463",
-     "category": "bond",
-     "category_zh": "债券",
-     "category_en": "Bonds",
-     "time": "23:45",
-     "title_en": "Tech stock sell-off shakes up the market, AI credit risk indicators worsen, and Google CDS hits an all-time high.",
-     "body_en": "On Friday, credit risk indicators for some of the largest hyperscalers and chip manufacturers rose, while their bond prices weakened, as fluctuations in artificial intelligence (AI) trading triggered volatility in global markets. According to ICE Data Services, the cost of five-year default protection on Oracle's debt rose by up to 4.2 basis points to 327.9 basis points, the highest level since October 20.",
-     "id": "wscn-3203463"
-    },
-    {
-     "ts": 1795270982,
-     "source": "新浪财经",
-     "title_zh": "Anthropic创纪录IPO撞上华尔街科技股自2020年以来最糟糕的一周",
-     "body_zh": "初创企业投资人本·纳拉辛对Anthropic的重磅IPO兴奋不已，他计划本月晚些时候在硅谷的家中举办派对。届时将供应清酒、伏特加和库克香槟。每位出席者将获得两罐鱼子酱。",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-21/doc-inizpkcu6455439.shtml",
-     "category": "macro",
-     "category_zh": "宏观",
-     "category_en": "Macro",
-     "time": "22:23",
-     "title_en": "Anthropic's record-breaking IPO coincides with Wall Street tech stocks' worst week since 2020.",
-     "body_en": "Startup investor Ben Narasin is thrilled about Anthropic's major IPO and plans to host a party at his Silicon Valley home later this month. Sake, vodka, and Krug champagne will be served. Each attendee will receive two tins of caviar.",
-     "id": "sina-comos:nizpkcu6455439"
-    },
-    {
-     "ts": 1795264601,
-     "source": "华尔街见闻",
-     "title_zh": "2家A股公司下周“摘帽”",
-     "body_zh": "下周将有两家A股公司将摘“帽”！ 11月19日，ST汇洲公告称，公司股票交易将于2026年11月20日开市起停牌一天，并于11月23日开市起复牌。复牌后，公司股票交易撤销其他风险警示，股票简称由“ST汇洲”变更为“汇洲智能”，证券代码不变，日涨跌幅限制仍为10%。 11月20日，ST天圣公告称，公司撤销其他风险警示的申请已获深交所审核同意。",
-     "url": "https://wallstreetcn.com/livenews/3203675",
-     "category": "a_share",
-     "category_zh": "A股",
-     "category_en": "A-Shares",
-     "time": "20:36",
-     "title_en": "Two A-share companies to be \"delisted\" next week.",
-     "body_en": "Next week, two A-share companies will have their \"hats\" removed! On November 19, ST Huizhou announced that trading of the company's shares will be suspended for one day from the opening of the market on November 20, 2026, and will resume from the opening of the market on November 23. After trading resumes, the other risk warnings for the company's stock trading will be lifted, and the stock ticker symbol will be changed from \"ST Huizhou\" to \"Huizhou Intelligent.\" The stock code will remain unchanged, and the daily price limit will still be 10%. On November 20, ST Tiansheng announced that the company's application to lift the other risk warning had been approved by the Shenzhen Stock Exchange.",
-     "id": "wscn-3203675"
-    },
-    {
-     "ts": 1795249194,
-     "source": "华尔街见闻",
-     "title_zh": "蓝佛安出席亚洲基础设施投资银行香港办公室协定签署仪式",
-     "body_zh": "11月21日，亚洲基础设施投资银行香港办公室协定签署仪式在香港举行。财政部部长蓝佛安出席并代表中国政府与亚投行行长邹加怡共同签署协定。 蓝佛安指出，亚投行开业十年来，坚持国际性、规范性、高标准运营，成为国际多边开发体系中一支新的重要力量。",
-     "url": "https://wallstreetcn.com/livenews/3203652",
-     "category": "a_share",
-     "category_zh": "A股",
-     "category_en": "A-Shares",
-     "time": "16:19",
-     "title_en": "Lan Fo'an Attends the Signing Ceremony for the Agreement on the Asian Infrastructure Investment Bank Hong Kong Office.",
-     "body_en": "On November 21, the signing ceremony for the agreement establishing the Hong Kong office of the Asian Infrastructure Investment Bank (AIIB) was held in Hong Kong. Minister of Finance Lan Fo'an attended the ceremony and, on behalf of the Chinese government, co-signed the agreement with AIIB President Jin Liqun. Lan Fo'an pointed out that in the ten years since its establishment, the AIIB has adhered to international, standardized, and high-standard operations, becoming a new and important force in the international multilateral development system.",
-     "id": "wscn-3203652"
-    },
-    {
-     "ts": 1795213989,
-     "source": "华尔街见闻",
-     "title_zh": "两年期美债收益率周五跌超10个基点，本周累跌超19个基点",
-     "body_zh": "周五（11月20日）纽约尾盘，美国10年期基准国债收益率下跌10.24个基点，报4.9438%，连续五个交易日回撤，本周累计下跌19.14个基点，交投于5.1494%-4.9039%区间，11月16-19日平缓地持续走低、19日（Anthropic美国IPO首日）美股开盘以来加速下跌。",
-     "url": "https://wallstreetcn.com/livenews/3203611",
-     "category": "hk_market",
-     "category_zh": "港股",
-     "category_en": "HK Markets",
-     "time": "06:33",
-     "title_en": "The yield on two-year U.S. Treasury bonds fell by more than 10 basis points on Friday, with a cumulative decline of over 19 basis points this week.",
-     "body_en": "At the close of trading in New York on Friday (November 20), the U.S. 10-year benchmark Treasury yields fell by 10.24 basis points to 4.9438%, marking a decline for five consecutive trading days. Over the week, they fell by a cumulative 19.14 basis points, trading within the range of 5.1494%–4.9039%. They steadily declined from November 16–19 and accelerated their decline since the opening of U.S. equities on November 19 (the first day of Anthropic's U.S. IPO).",
-     "id": "wscn-3203611"
-    },
-    {
-     "ts": 1795195932,
-     "source": "华尔街见闻",
-     "title_zh": "随着AI市场持续暴跌，铜价或将录得19个月来最大单周跌幅",
-     "body_zh": "受人工智能（AI）领域投资热情持续减弱影响，周五铜价暴跌至3月以来最低点，并有望创下逾19个月来最大单周跌幅。截至17:01 GMT， 伦敦金属交易所（LME）基准三个月期铜价格下跌3%，报每公吨12,150美元。 此前，该价格一度 触及12,020美元，创下自3月24日以来的新低。这种被认为将在人工智能基础设施建设中发挥巨大作用的金属，本周已下跌约9.3%，恐将创2025年4月4日当周以来最大的单周跌幅。",
-     "url": "https://wallstreetcn.com/livenews/3203504",
-     "category": "commodity",
-     "category_zh": "商品",
-     "category_en": "Commodities",
-     "time": "01:32",
-     "title_en": "As the AI market continues to plummet, copper prices may record their largest weekly decline in 19 months.",
-     "body_en": "Due to the continued waning of investment enthusiasm in the field of artificial intelligence (AI), copper prices plummeted to their lowest level since March on Friday and are expected to record their largest weekly decline in over 19 months. As of 17:01 GMT, the London Metal Exchange (LME) benchmark three-month copper price fell by 3% to $12,150 per metric ton. Earlier, the price had briefly touched $12,020, marking its lowest level since March 24. This metal, which is expected to play a significant role in the construction of AI infrastructure, has fallen by about 9.3% this week and is likely to record its largest weekly decline since the week of April 4, 2024.",
-     "id": "wscn-3203504"
-    },
-    {
-     "ts": 1795269273,
-     "source": "华尔街见闻",
-     "title_zh": "Empower首席投资策略师Marta Norton",
-     "body_zh": "过去一直很难真正摸清AI需求的底细，而Anthropic正是这个问题的答案。 我们将更清楚地了解AI在需求和回报方面的上行空间，与此同时，我们也将更加深刻地认识到这项业务烧钱有多么疯狂、成本有多么高昂。",
-     "url": "https://wallstreetcn.com/livenews/3203692",
-     "category": "us_market",
-     "category_zh": "美股",
-     "category_en": "US Markets",
-     "time": "21:54",
-     "title_en": "Marta Norton, Chief Investment Strategist at Empower.",
-     "body_en": "In the past, it has always been difficult to truly understand the details of AI demand, and Anthropic is the answer to this question. We will gain a clearer understanding of the upside potential of AI in terms of demand and returns. At the same time, we will also develop a deeper appreciation of just how wildly cash-intensive and costly this business is.",
-     "id": "wscn-3203692"
-    },
-    {
-     "ts": 1795253696,
-     "source": "华尔街见闻",
-     "title_zh": "中国铜业100亿元小公募债申报获上交所受理",
-     "body_zh": "上交所公司债券项目信息平台显示，中国铜业有限公司100亿元小公募债项目状态更新为“已受理”，受理日期为2026年11月20日。募集说明书申报稿显示，本次公司债券募集资金扣除发行费用后，拟用于生产性支出，具体包括偿还到期债务、补充流动资金、项目建设及运营、股权收购以及相关适用法律法规及/或监管机构允许的用途，具体用途根据公司资金需求情况确定。",
-     "url": "https://wallstreetcn.com/livenews/3203656",
-     "category": "a_share",
-     "category_zh": "A股",
-     "category_en": "A-Shares",
-     "time": "17:34",
-     "title_en": "China Copper's application for a RMB 10 billion small public offering bond has been accepted by the Shanghai Stock Exchange.",
-     "body_en": "The Shanghai Stock Exchange's corporate bond project information platform shows that the status of China Copper Co., Ltd.'s RMB 10 billion small public offering bond project has been updated to \"accepted,\" with the acceptance date being November 20, 2026. The draft prospectus shows that, after deducting issuance expenses, the funds raised from this corporate bond offering are intended for productive expenditures, specifically including the repayment of maturing debts, replenishment of working capital, project construction and operation, equity acquisitions, and other uses permitted by applicable laws, regulations, and/or regulatory authorities. The specific uses will be determined based on the company's capital requirements.",
-     "id": "wscn-3203656"
-    },
-    {
-     "ts": 1795262826,
-     "source": "华尔街见闻",
-     "title_zh": "知网升级AIGC检测算法后，AI疑似检出率出现大幅波动",
-     "body_zh": "记者梳理发现，目前，各个提供AIGC检测功能的平台，收费模式各不相同，有的按篇收费，有的按字数计费，以知网个人版为例，AIGC检测按字符计费，单价2元每千字符，不足千字符按千字符计算，检测给学生们带来经济负担的同时，还有检测结果差异所带来的困扰。 可查公开报道显示，知网近期完成模型升级之后，不少使用者反馈，文稿内容没有改动，复测的AI疑似率却大幅上涨，部分人工撰写的文本，甚至项目名称、作者姓名都出现被误标红的情况。",
-     "url": "https://wallstreetcn.com/livenews/3203674",
-     "category": "a_share",
-     "category_zh": "A股",
-     "category_en": "A-Shares",
-     "time": "20:07",
-     "title_en": "After CNKI upgraded its AIGC detection algorithm, the suspected AI detection rate fluctuated significantly.",
-     "body_en": "Upon investigation, the reporter found that currently, platforms offering AIGC detection services have varying fee structures. Some charge per article, while others charge based on word count. For instance, CNKI's personal version charges for AIGC detection on a per-character basis, with a unit price of 2 yuan per thousand characters. If the text is less than a thousand characters, it is still charged as a thousand characters. This not only places a financial burden on students but also causes confusion due to discrepancies in detection results. According to publicly available reports, after CNKI recently completed a model upgrade, many users reported that although the content of their manuscripts had not changed, the AI suspicion rate from re-testing had increased significantly. In some cases, text written by humans, and even project names and authors' names, were incorrectly highlighted in red.",
-     "id": "wscn-3203674"
-    }
-   ],
-   "story": {
-    "id": "lynch-lipstick",
-    "name_zh": "彼得·林奇",
-    "name_en": "Peter Lynch",
-    "era": "1980s · 富达麦哲伦基金",
-    "title_zh": "口红卖得越好，经济可能越差",
-    "title_en": "When Lipstick Sells, Watch Out",
-    "body_zh": "林奇管麦哲伦基金时发现：经济越不景气，口红反而卖得越好。钱紧的时候，女人买不起新衣服，就买支口红让自己开心一下。机会藏在生活里，超市里什么卖得好，往往比研报更早告诉你答案。",
-    "body_en": "Peter Lynch noticed something strange at Fidelity. The worse the economy felt, the better lipstick sold. When money is tight, lipstick is the cheapest happiness. Great ideas hide in daily life. He beat the market for thirteen years.",
-    "lines": [
-     {
-      "k": "narr",
-      "who": "Narrator",
-      "g": "N",
-      "en": "Boston, nineteen eighty. The star manager of the Magellan Fund is walking through a department store, not a trading floor.",
-      "zh": "波士顿，1980 年。麦哲伦基金的明星经理逛的不是交易厅，是百货商场。"
-     },
-     {
-      "k": "dial",
-      "who": "Analyst",
-      "g": "M",
-      "en": "Peter, why are you looking at the cosmetics counter? We invest in companies, not makeup.",
-      "zh": "彼得，你看化妆品柜台干什么？我们投的是公司，不是口红。"
-     },
-     {
-      "k": "dial",
-      "who": "Lynch",
-      "g": "M2",
-      "en": "Look at the sales data. The worse the economy feels, the better lipstick sells.",
-      "zh": "你看看销售数据。经济越差，口红反而卖得越好。"
-     },
-     {
-      "k": "dial",
-      "who": "Analyst",
-      "g": "M",
-      "en": "That makes no sense. Why would anyone buy lipstick in a recession?",
-      "zh": "这不合理啊。经济衰退谁还买口红？"
-     },
-     {
-      "k": "dial",
-      "who": "Lynch",
-      "g": "M2",
-      "en": "When money is tight, she skips the new dress. But a lipstick is the cheapest happiness she can still afford.",
-      "zh": "钱紧的时候，新衣服不买了。但口红，是她还买得起的、最便宜的开心。"
-     },
-     {
-      "k": "narr",
-      "who": "Narrator",
-      "g": "N",
-      "en": "People later called it the lipstick effect. Lynch's real lesson was this. Great ideas hide in daily life, and he beat the market for thirteen years by paying attention.",
-      "zh": "后来人们把这叫作口红效应。林奇真正的心得是：机会藏在生活里。他靠这份留心，跑赢市场十三年。"
-     }
-    ]
-   },
-   "joke": {
-    "id": "efficient-hundred",
-    "tag_zh": "街头十美元",
-    "tag_en": "The Ten Dollar Bill",
-    "title_zh": "地上有一张十美元，经济学家为什么不捡",
-    "title_en": "Why Economists Never Pick Up Money",
-    "body_zh": "两个经济学家走在街上，看见地上躺着一张十美元。年轻的说，快去捡。老的说，不可能，如果是真的，早就被人捡走了。这是对有效市场理论最经典的调侃：所有信息都已经反映在价格里，天上不会掉馅饼。玩笑归玩笑，它也留了个真实的尾巴——市场大多数时候确实很有效，但偶尔，地上的钱是真的。",
-    "body_en": "Two economists walk down the street. They spot a ten dollar bill on the ground. The young one says, pick it up. The old one says, it cannot be real. If it were real, someone would have picked it up already. This is the classic joke about efficient markets. All information is already in the price. Free money does not lie on the street. But here is the twist. Markets are efficient most of the time. Only most. Once in a while, the money on the ground is real."
-   },
-   "story_audio": {
-    "file": "story.mp3",
-    "segments": [
-     {
-      "start": 0.25,
-      "dur": 10.382,
-      "k": "narr",
-      "who": "Narrator",
-      "g": "N"
-     },
-     {
-      "start": 11.182,
-      "dur": 6.16,
-      "k": "dial",
-      "who": "Analyst",
-      "g": "M"
-     },
-     {
-      "start": 17.892,
-      "dur": 5.727,
-      "k": "dial",
-      "who": "Lynch",
-      "g": "M2"
-     },
-     {
-      "start": 24.169,
-      "dur": 4.056,
-      "k": "dial",
-      "who": "Analyst",
-      "g": "M"
-     },
-     {
-      "start": 28.775,
-      "dur": 7.348,
-      "k": "dial",
-      "who": "Lynch",
-      "g": "M2"
-     },
-     {
-      "start": 36.673,
-      "dur": 13.601,
-      "k": "narr",
-      "who": "Narrator",
-      "g": "N"
-     }
-    ]
-   },
-   "audio_ready": true,
-   "voice_plan": "intro-michael+items-michael-heart-alt-v2",
-   "audio_hashes": {
-    "intro.mp3": "c80e14fc5878",
-    "item-00.mp3": "5cc6ee47302b",
-    "item-01.mp3": "85f6959ea808",
-    "item-02.mp3": "1f40095e9cf5",
-    "item-03.mp3": "7af8bf2b9a11",
-    "item-04.mp3": "87d40b3f2ce0",
-    "item-05.mp3": "80f4f3bc420c",
-    "item-06.mp3": "bae79553858a",
-    "item-07.mp3": "954313fd8514",
-    "item-08.mp3": "7ac4af7556ca",
-    "item-09.mp3": "7c93a8cf7356",
-    "item-10.mp3": "2979daefdb33",
-    "item-11.mp3": "44c83d7a4f8d",
-    "item-12.mp3": "8d4a760c23e0",
-    "item-13.mp3": "f39ec9b9fd7f",
-    "item-14.mp3": "29ec384121c4",
-    "item-15.mp3": "17607cfda467",
-    "item-16.mp3": "207a138b01ce",
-    "item-17.mp3": "7c3e4de868a3",
-    "story.mp3": "064bf7650a72",
-    "joke.mp3": "d9ba3d383609"
-   },
-   "story_plan": "storycast-v1(N-fable,M-adam,M2-michael,F-bella,F2-nicole,F3-heart)",
-   "broadcast": {
-    "file": "broadcast.mp3",
-    "segments": [
-     {
-      "file": "intro.mp3",
-      "start": 0.0,
-      "dur": 8.246
-     },
-     {
-      "file": "item-00.mp3",
-      "start": 9.146,
-      "dur": 68.492
-     },
-     {
-      "file": "item-01.mp3",
-      "start": 78.538,
-      "dur": 23.935
-     },
-     {
-      "file": "item-02.mp3",
-      "start": 103.373,
-      "dur": 58.872
-     },
-     {
-      "file": "item-03.mp3",
-      "start": 163.145,
-      "dur": 28.682
-     },
-     {
-      "file": "item-04.mp3",
-      "start": 192.727,
-      "dur": 28.968
-     },
-     {
-      "file": "item-05.mp3",
-      "start": 222.595,
-      "dur": 41.621
-     },
-     {
-      "file": "item-06.mp3",
-      "start": 265.116,
-      "dur": 58.831
-     },
-     {
-      "file": "item-07.mp3",
-      "start": 324.847,
-      "dur": 24.829
-     },
-     {
-      "file": "item-08.mp3",
-      "start": 350.575,
-      "dur": 60.38
-     },
-     {
-      "file": "item-09.mp3",
-      "start": 411.855,
-      "dur": 38.109
-     },
-     {
-      "file": "item-10.mp3",
-      "start": 450.864,
-      "dur": 26.203
-     },
-     {
-      "file": "item-11.mp3",
-      "start": 477.967,
-      "dur": 48.491
-     },
-     {
-      "file": "item-12.mp3",
-      "start": 527.357,
-      "dur": 48.365
-     },
-     {
-      "file": "item-13.mp3",
-      "start": 576.623,
-      "dur": 51.189
-     },
-     {
-      "file": "item-14.mp3",
-      "start": 628.712,
-      "dur": 65.623
-     },
-     {
-      "file": "item-15.mp3",
-      "start": 695.235,
-      "dur": 27.609
-     },
-     {
-      "file": "item-16.mp3",
-      "start": 723.745,
-      "dur": 64.151
-     },
-     {
-      "file": "item-17.mp3",
-      "start": 788.795,
-      "dur": 67.415
      }
     ]
    }
