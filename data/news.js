@@ -3,12 +3,568 @@ window.__BRIEF__ = {
  "meta": {
   "site_zh": "英文财经早报",
   "site_en": "The Daily Brief",
-  "updated_at": "2026-11-30 07:33",
-  "latest": "2026-11-30",
+  "updated_at": "2026-12-01 19:22",
+  "latest": "2026-12-01",
   "count": 18,
-  "mt_calls": 24
+  "mt_calls": 36
  },
  "editions": [
+  {
+   "date": "2026-12-01",
+   "weekday_en": "Tuesday",
+   "weekday_zh": "周二",
+   "generated_at": "2026-12-01 19:22",
+   "lead_en": "",
+   "lead_zh": "",
+   "indices": [
+    {
+     "name_zh": "上证指数",
+     "name_en": "SSE Composite",
+     "market": "CN",
+     "value": 3653.22,
+     "chg_pct": -0.58
+    },
+    {
+     "name_zh": "深证成指",
+     "name_en": "SZSE Component",
+     "market": "CN",
+     "value": 11001.46,
+     "chg_pct": -1.37
+    },
+    {
+     "name_zh": "创业板指",
+     "name_en": "ChiNext",
+     "market": "CN",
+     "value": 2469.09,
+     "chg_pct": -2.88
+    },
+    {
+     "name_zh": "科创50",
+     "name_en": "STAR 50",
+     "market": "CN",
+     "value": 1371.68,
+     "chg_pct": -3.54
+    },
+    {
+     "name_zh": "恒生指数",
+     "name_en": "Hang Seng",
+     "market": "HK",
+     "value": 22800.89,
+     "chg_pct": -0.44
+    },
+    {
+     "name_zh": "道琼斯",
+     "name_en": "Dow Jones",
+     "market": "US",
+     "value": 50823.73,
+     "chg_pct": 0.1
+    },
+    {
+     "name_zh": "纳斯达克",
+     "name_en": "Nasdaq",
+     "market": "US",
+     "value": 24479.21,
+     "chg_pct": 1.45
+    },
+    {
+     "name_zh": "标普500",
+     "name_en": "S&P 500",
+     "market": "US",
+     "value": 7344.73,
+     "chg_pct": 0.65
+    }
+   ],
+   "items": [
+    {
+     "ts": 1796081409,
+     "source": "华尔街见闻",
+     "title_zh": "华尔街见闻早餐 | 2026年12月1日",
+     "body_zh": "AI股月末连涨两日，美股存储与光通信股继续领涨，标普500指数11月仍累跌3%；黄金冲高转跌，11月大宗商品全线下挫；油价6月以来首次月度下跌；铜价创十五年最差月度。 中国11月官方制造业PMI升至49.4，高技术制造业PMI连续22个月扩张，综合PMI产出指数升至50。 中国商务部：对部分腿式机器人相关物项实施出口管制。",
+     "url": "https://wallstreetcn.com/livenews/3208232",
+     "category": "commodity",
+     "category_zh": "商品",
+     "category_en": "Commodities",
+     "time": "07:30",
+     "title_en": "Wall Street Journal Breakfast | December 1, 2026.",
+     "body_en": "AI stocks rose for two consecutive days at the end of the month, with U.S. storage and optical communication stocks continuing to lead the gains. The S&P 500 Index still fell by 3% cumulatively in November. Gold surged and then fell, and commodities fell across the board in November. Oil prices fell for the first time since June, and copper prices recorded their worst month in fifteen years. China's official Manufacturing PMI rose to 49.4 in November, with the High-Tech Manufacturing PMI expanding for 22 consecutive months, and the Composite PMI Output Index rising to 50. China's Ministry of Commerce: Export controls will be imposed on certain items related to legged robots.",
+     "id": "wscn-3208232"
+    },
+    {
+     "ts": 1796123843,
+     "source": "新浪财经",
+     "title_zh": "科蓝软件（300663）收到处罚事先告知书，索赔已提交法院立案",
+     "body_zh": "2026年11月30日晚，科蓝软件（300663）公告收到证监会下发的《行政处罚事先告知书》，上海久诚律师事务所股票索赔律师许峰律师提示，该案目前已可发起索赔。",
+     "url": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-01/doc-inkarswc2936622.shtml",
+     "category": "a_share",
+     "category_zh": "A股",
+     "category_en": "A-Shares",
+     "time": "19:17",
+     "title_en": "KylinSoft (300663) has received an advance notice of penalty, and the claim has been submitted to the court for filing.",
+     "body_en": "On the evening of November 30, 2026, Kelaun Technology (300663) announced that it had received an \"Advance Notice of Administrative Penalty\" issued by the CSRC. Xu Feng, a stock claim lawyer from Shanghai Jiucheng Law Firm, indicated that claims can now be filed for this case.",
+     "id": "sina-comos:nkarswc2936622"
+    },
+    {
+     "ts": 1796121363,
+     "source": "华尔街见闻",
+     "title_zh": "欧元区通胀率五个月来首次放缓 但料无碍欧洲央行加息",
+     "body_zh": "欧元区通胀五个月来首次放缓，但可能仍不足以阻止欧洲央行进一步加息。欧盟统计局周二公布的数据显示，11月消费者价格同比上涨3.7%，低于10月的4%。这一增幅低于预估中值3.8%，但仍接近欧洲央行2%目标的两倍。能源价格涨幅虽略有回落，但仍是推动通胀的主要因素。而剔除燃料和食品等项目的核心通胀意外降至2.4%，进一步显示伊朗战争带来的冲击目前尚未扩散至能源以外的领域。",
+     "url": "https://wallstreetcn.com/livenews/3208600",
+     "category": "macro",
+     "category_zh": "宏观",
+     "category_en": "Macro",
+     "time": "18:36",
+     "title_en": "Inflation in the eurozone has slowed for the first time in five months, but this is not expected to prevent the ECB from raising interest rates.",
+     "body_en": "Inflation in the eurozone has slowed for the first time in five months, but it may still not be enough to prevent the ECB from raising interest rates further. Data released by Eurostat on Tuesday showed that consumer prices rose by 3.7% year-on-year in November, down from 4% in October. This increase is lower than the median estimate of 3.8%, but still nearly twice the ECB's 2% target. Although the rise in energy prices has slowed slightly, it remains a major driver of inflation. Meanwhile, core inflation, which excludes items such as fuel and food, unexpectedly fell to 2.4%, further indicating that the impact of the Iran war has not yet spread beyond the energy sector.",
+     "id": "wscn-3208600"
+    },
+    {
+     "ts": 1796123342,
+     "source": "新浪财经",
+     "title_zh": "瑞茂通被立案！瑞茂通涉嫌信披违法违规被中国证监会立案，受损股民可进行预登记索赔",
+     "body_zh": "根据最新消息，瑞茂通供应链管理股份有限公司（以下简称“瑞茂通”）涉嫌信披违法违规被立案。上海市信本律师事务所赵敬国律师（执业证号：13101200410820485）提示...",
+     "url": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-01/doc-inkarswc2935162.shtml",
+     "category": "macro",
+     "category_zh": "宏观",
+     "category_en": "Macro",
+     "time": "19:09",
+     "title_en": "A case has been filed against RMT! The CSRC of China has filed a case against Rayson for suspected violations of information disclosure regulations. Affected shareholders can pre-register to file a claim.",
+     "body_en": "According to the latest news, a case has been filed against Runtong Supply Chain Management Co., Ltd. (hereinafter referred to as \"Runtong\") for suspected violations of information disclosure regulations. Attorney Jingguo Zhao from Shanghai Xinben Law Firm (Practice Certificate No.: 13101200410820485) advises...",
+     "id": "sina-comos:nkarswc2935162"
+    },
+    {
+     "ts": 1796120793,
+     "source": "华尔街见闻",
+     "title_zh": "英伟达：AI基础设施建设预计2026年为美国GDP贡献4850亿美元 支持超10万个就业岗位",
+     "body_zh": "英伟达表示，预计2026年由英伟达带动的AI需求将为美国国内生产总值（GDP）贡献4850亿美元，英伟达芯片支持的AI基础设施将支撑超过10万个就业岗位。相关岗位包括电工、管道工、暖通空调技术人员、建筑工人及供应链从业人员。",
+     "url": "https://wallstreetcn.com/livenews/3208586",
+     "category": "us_market",
+     "category_zh": "美股",
+     "category_en": "US Markets",
+     "time": "18:26",
+     "title_en": "Nvidia: AI infrastructure construction is expected to contribute $485 billion to U.S. GDP in 2026, supporting over 100,000 jobs.",
+     "body_en": "Nvidia stated that AI demand driven by Nvidia is expected to contribute $485 billion to the U.S. gross domestic product (GDP) in 2026, and AI infrastructure supported by Nvidia chips will sustain over 100,000 jobs. Related positions include electricians, plumbers, HVAC technicians, construction workers, and supply chain professionals.",
+     "id": "wscn-3208586"
+    },
+    {
+     "ts": 1796099454,
+     "source": "华尔街见闻",
+     "title_zh": "早间要闻汇总：创业板指半日跌超2%，MLCC、地产股逆势走强",
+     "body_zh": "创业板指半日跌超2%，MLCC、地产股逆势走强。 恒指半日跌0.8%，恒生科技指数跌2.5%，商汤跌5.9%，美团、小米等跌超3%。 中国11月RatingDog制造业PMI为51.6，连续12个月站上荣枯线，企业信心创七个月新高。 部分腿式机器人实施出口管制，宇树科技：正在评估影响，视情况披露。 康方生物港股盘中一度大涨逾60%，公司抗肿瘤药物披露临床数据好于预期。",
+     "url": "https://wallstreetcn.com/livenews/3208363",
+     "category": "hk_market",
+     "category_zh": "港股",
+     "category_en": "HK Markets",
+     "time": "12:30",
+     "title_en": "Morning News Roundup: The ChiNext Index fell by more than 2% in half a day, while MLCC and real estate stocks bucked the trend and strengthened.",
+     "body_en": "The ChiNext Index fell by more than 2% in the morning session, while MLCC and real estate stocks bucked the trend and strengthened. The Hang Seng Index fell by 0.8% in the morning session, the Hang Seng Tech Index fell by 2.5%, SenseTime fell by 5.9%, and Meituan, Xiaomi, and others fell by more than 3%. China's RatingDog Manufacturing PMI for November was 51.6, marking 12 consecutive months above the boom-bust line, and business confidence reached a seven-month high. Export controls have been imposed on certain legged robots. Unitree Robotics: We are currently assessing the impact and will disclose information as appropriate. The Hong Kong-listed shares of Conba Bio-Pharmaceutical Co., Ltd. surged by over 60% at one point during intraday trading, as the company's disclosed clinical data for its anti-tumor drugs exceeded expectations.",
+     "id": "wscn-3208363"
+    },
+    {
+     "ts": 1796120021,
+     "source": "华尔街见闻",
+     "title_zh": "英伟达与Cerebras合作加速AI智能体推理 采用双阶段计算架构",
+     "body_zh": "英伟达与人工智能芯片公司Cerebras宣布合作，通过整合英伟达加速计算技术与Cerebras晶圆级引擎（Wafer Scale Engines），加速AI智能体推理，并为不同计算负载提供差异化服务。双方将围绕推理软件及机架级系统开展联合工程合作。",
+     "url": "https://wallstreetcn.com/livenews/3208571",
+     "category": "us_market",
+     "category_zh": "美股",
+     "category_en": "US Markets",
+     "time": "18:13",
+     "title_en": "Nvidia partners with Cerebras to accelerate AI agent inference using a two-stage computing architecture.",
+     "body_en": "Nvidia and AI chip company Cerebras have announced a partnership to accelerate AI agent inference by integrating Nvidia's accelerated computing technology with Cerebras' Wafer Scale Engines, and to provide differentiated services for different computing workloads. The two parties will engage in joint engineering collaboration focused on inference software and rack-level systems.",
+     "id": "wscn-3208571"
+    },
+    {
+     "ts": 1796105215,
+     "source": "华尔街见闻",
+     "title_zh": "集邦咨询：北美CSP追加订单驱动，3Q26 DRAM产业营收季增24.5%",
+     "body_zh": "根据TrendForce集邦咨询最新存储器产业研究，2026年第三季受到Conventional DRAM合约价格上涨带动，整体DRAM产业营收季增24.5%，逾1,926亿美元。其中，北美云端服务供应商（CSP）完成多年期长期协议（LTA）商谈后，普遍积极追加RDIMM订单，成为该季度合约价上涨的主要驱动力。",
+     "url": "https://wallstreetcn.com/livenews/3208394",
+     "category": "a_share",
+     "category_zh": "A股",
+     "category_en": "A-Shares",
+     "time": "14:06",
+     "title_en": "TrendForce: Driven by Additional Orders from North American CSPs, 3Q26 DRAM Industry Revenue to Increase by 24.5% QoQ.",
+     "body_en": "According to TrendForce's latest research on the memory industry, in the third quarter of 2026, driven by the rise in Conventional DRAM contract prices, the overall DRAM industry's revenue increased by 24.5% quarter-on-quarter, exceeding US$192.6 billion. Among them, North American cloud service providers (CSPs) generally actively placed additional RDIMM orders after completing negotiations for multi-year long-term agreements (LTAs), which became the main driver of the increase in contract prices for the quarter.",
+     "id": "wscn-3208394"
+    },
+    {
+     "ts": 1796123984,
+     "source": "华尔街见闻",
+     "title_zh": "美股股指期货持续拉升，纳指期货涨幅扩大至1%，标普500指数期货涨近0.7%",
+     "body_zh": "美股股指期货持续拉升，纳指期货涨幅扩大至1%，标普500指数期货涨近0.7%，英伟达盘前涨超4%，报道称特朗普考虑让美国政府入股英伟达，英伟达连发15篇公告，加码AI推理、太空算力与美国本土制造。",
+     "url": "https://wallstreetcn.com/livenews/3208635",
+     "category": "macro",
+     "category_zh": "宏观",
+     "category_en": "Macro",
+     "time": "19:19",
+     "title_en": "U.S. stock index futures continued to rise, with Nasdaq futures gaining 1% and S&P 500 futures rising nearly 0.7%.",
+     "body_en": "U.S. stock index futures continued to rise, with Nasdaq futures gaining over 1% and S&P 500 futures rising nearly 0.7%. Nvidia rose over 4% in premarket trading. Reports indicate that Trump is considering U.S. government investment in Nvidia. Nvidia issued 15 announcements in succession, doubling down on AI inference, space computing power, and U.S. domestic manufacturing.",
+     "id": "wscn-3208635"
+    },
+    {
+     "ts": 1796123915,
+     "source": "新浪财经",
+     "title_zh": "英伟达推动机器人规模化落地，从工厂、农田走向建筑工地及医院",
+     "body_zh": "12月1日，英伟达在华盛顿GTC大会上公布多项机器人领域的合作进展，涉及工业制造、仓储物流、农业、建筑及医疗等行业。随着物理AI技术逐步成熟...",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkarswe9713646.shtml",
+     "category": "macro",
+     "category_zh": "宏观",
+     "category_en": "Macro",
+     "time": "19:18",
+     "title_en": "Nvidia is driving the large-scale deployment of robots, from factories and farmlands to construction sites and hospitals.",
+     "body_en": "On December 1, Nvidia announced several collaborative advancements in the field of robotics at the GTC Conference in Washington, covering industries such as industrial manufacturing, warehousing and logistics, agriculture, construction, and healthcare. As physical AI technology gradually matures...",
+     "id": "sina-comos:nkarswe9713646"
+    },
+    {
+     "ts": 1796120770,
+     "source": "华尔街见闻",
+     "title_zh": "英伟达推出Model Risk Bench 联合微软构建AI模型风险评估体系",
+     "body_zh": "英伟达推出Model Risk Bench模型风险评估工具套件。该工具基于英伟达与微软共同开展的风险管理和评估工作，并结合行业生态伙伴的贡献，帮助开发者和企业评估AI模型风险及潜在缓解措施。",
+     "url": "https://wallstreetcn.com/livenews/3208585",
+     "category": "us_market",
+     "category_zh": "美股",
+     "category_en": "US Markets",
+     "time": "18:26",
+     "title_en": "Nvidia Launches Model Risk Bench in Collaboration with Microsoft to Build an AI Model Risk Assessment System.",
+     "body_en": "Nvidia has launched the Model Risk Bench model risk assessment tool suite. Based on risk management and assessment work jointly conducted by Nvidia and Microsoft, and incorporating contributions from industry ecosystem partners, this tool helps developers and companies assess AI model risks and potential mitigation measures.",
+     "id": "wscn-3208585"
+    },
+    {
+     "ts": 1796122415,
+     "source": "华尔街见闻",
+     "title_zh": "双杰电气：国家电网恢复公司全部品类投标资格，山东省内箱式变电站品类除外",
+     "body_zh": "双杰电气公告，国家电网自2026年12月1日起恢复公司在其系统内全部品类投标资格，山东省内箱式变电站品类除外。公司重新具备参与国家电网相关项目招标的准入资格。此前公司于2026年5月1日被国家电网山东公司全部品类暂停中标一年，2026年6月1日起扩大至国家电网系统内全部采购品类，处理结束日期为2027年5月31日。",
+     "url": "https://wallstreetcn.com/livenews/3208627",
+     "category": "a_share",
+     "category_zh": "A股",
+     "category_en": "A-Shares",
+     "time": "18:53",
+     "title_en": "Shuangjie Electric: State Grid restores the company's bidding qualifications for all categories, except for the category of box-type substations within Shandong Province.",
+     "body_en": "Shuangjie Electric announced that, effective December 1, 2026, State Grid will reinstate the company's eligibility to bid for all product categories within its system, with the exception of the package substation category in Shandong Province. The company has regained eligibility to participate in tenders for projects related to the State Grid. Previously, the company was suspended from bidding for all categories by State Grid Shandong Company on May 1, 2026, for one year. This suspension was extended to all procurement categories within the State Grid system starting from June 1, 2026, with the end date of the suspension being May 31, 2027.",
+     "id": "wscn-3208627"
+    },
+    {
+     "ts": 1796123892,
+     "source": "新浪财经",
+     "title_zh": "一批宜通世纪（300310）投资者索赔案再获得法院立案，已有获赔案例",
+     "body_zh": "2026年12月1日，上海久诚律师事务所股票索赔律师许峰律师代理的一批宜通世纪（300310）虚假陈述投资者索赔案再次获得法院立案。（许峰律师专栏）",
+     "url": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-01/doc-inkarswe9713534.shtml",
+     "category": "a_share",
+     "category_zh": "A股",
+     "category_en": "A-Shares",
+     "time": "19:18",
+     "title_en": "A group of investors in Yitong Century (300310) have had their claims accepted by the court, and there have already been cases where compensation has been awarded.",
+     "body_en": "On December 1, 2026, a group of investor claims cases against Yitong Century (300310) for misrepresentation, represented by Xu Feng, a securities litigation lawyer from Shanghai Jiucheng Law Firm, were once again accepted by the court. (Attorney Xu Feng's Column).",
+     "id": "sina-comos:nkarswe9713534"
+    },
+    {
+     "ts": 1796112588,
+     "source": "华尔街见闻",
+     "title_zh": "港股收盘",
+     "body_zh": "恒生指数收跌0.44%，恒生科技指数收跌2.31%。地产股走高，龙湖集团涨超7%，华润置地涨超4%；半导体板块下挫，中芯国际跌超4%，华虹宏力跌超3%。",
+     "url": "https://wallstreetcn.com/livenews/3208468",
+     "category": "hk_market",
+     "category_zh": "港股",
+     "category_en": "HK Markets",
+     "time": "16:09",
+     "title_en": "Hong Kong Stocks Close.",
+     "body_en": "The Hang Seng Index closed down 0.44%, and the Hang Seng Tech Index closed down 2.31%. Real estate stocks rose, with Longfor Group rising by over 7% and China Resources Land rising by over 4%. The semiconductor sector declined, with Semiconductor Manufacturing International Corporation falling by over 4% and Huahong Group falling by over 3%.",
+     "id": "wscn-3208468"
+    },
+    {
+     "ts": 1796095988,
+     "source": "华尔街见闻",
+     "title_zh": "银行间市场回购定盘利率",
+     "body_zh": "FR001报1.3700%，较上日涨2.00个基点； FR007报1.4000%，较上日涨3.00个基点； FR014报1.4100%，较上日涨1.00个基点。",
+     "url": "https://wallstreetcn.com/livenews/3208344",
+     "category": "bond",
+     "category_zh": "债券",
+     "category_en": "Bonds",
+     "time": "11:33",
+     "title_en": "Interbank Market Share Buyback Fixing Rate.",
+     "body_en": "FR001 closed at 1.3700%, up 2.00 basis points from the previous day; FR007 closed at 1.4000%, up 3.00 basis points from the previous day; FR014 closed at 1.4100%, up 1.00 basis points from the previous day.",
+     "id": "wscn-3208344"
+    },
+    {
+     "ts": 1796095951,
+     "source": "华尔街见闻",
+     "title_zh": "银银间市场回购定盘利率",
+     "body_zh": "FDR001报1.2900%，持平上日； FDR007报1.3800%，较上日涨4.00个基点； FDR014报1.3600%，较上日涨6.00个基点。",
+     "url": "https://wallstreetcn.com/livenews/3208343",
+     "category": "bond",
+     "category_zh": "债券",
+     "category_en": "Bonds",
+     "time": "11:32",
+     "title_en": "Interbank market share buyback fixed rate.",
+     "body_en": "FDR001 was at 1.2900%, unchanged from the previous day; FDR007 was at 1.3800%, up 4.00 basis points from the previous day; FDR014 was at 1.3600%, up 6.00 basis points from the previous day.",
+     "id": "wscn-3208343"
+    },
+    {
+     "ts": 1796074225,
+     "source": "华尔街见闻",
+     "title_zh": "美股大类资产类ETF涨跌各异，新兴市场ETF收涨超2.8%",
+     "body_zh": "周一（11月30日），新兴市场ETF收涨2.86%，巴克莱美国可转债ETF涨1.56%，纳斯达克100 ETF涨1.1%，美国布伦特油价基金涨0.81%，标普500 ETF、做多美元指数、美国国债20+年ETF至多涨0.63%。 日元做多收平，道指ETF跌0.03%，罗素2000指数ETF至多跌0.07%，欧元做多跌0.47%，大豆基金跌0.64%，黄金ETF跌0.67%，农产品基金跌1.05%，美国房地产ETF跌1…",
+     "url": "https://wallstreetcn.com/livenews/3208201",
+     "category": "commodity",
+     "category_zh": "商品",
+     "category_en": "Commodities",
+     "time": "05:30",
+     "title_en": "US stock broad asset class ETFs showed mixed performance, with emerging market ETFs rising by over 2.8%.",
+     "body_en": "On Monday (November 30), the Emerging Markets ETF closed up 2.86%, the Barclays U.S. Convertible Bond ETF rose 1.56%, the Nasdaq 100 ETF rose 1.1%, the U.S. Brent Oil Fund rose 0.81%, and the S&P 500 ETF, the long U.S. Dollar Index, and the U.S. Treasury 20+ Year ETF all rose by up to 0.63%. The long position on the Japanese yen closed flat, the Dow Jones ETF fell by 0.03%, the Russell 2000 Index ETF fell by up to 0.07%, the long position on the euro fell by 0.47%, the soybean fund fell by 0.64%, the gold ETF fell by 0.67%, the agricultural products fund fell by 1.05%, and the U.S. real estate ETF fell by 1….",
+     "id": "wscn-3208201"
+    },
+    {
+     "ts": 1796075629,
+     "source": "华尔街见闻",
+     "title_zh": "国际金价在11月份跌超6.5%，纽约期银跌超12%",
+     "body_zh": "周一（11月30日）纽约尾盘，现货黄金跌0.65%，报3627.73美元/盎司，11月份累计下跌6.52%，11月9日涨至4148.50美元之后持续下挫，25日美股盘初跌至3426.77美元。 COMEX黄金期货累跌7.1%，报3651.80美元/盎司。 现货白银跌1.69%，报43.0195美元/盎司，11月份累跌12.35%。 COMEX白银期货累跌13.14%，报43.185美元/盎司。",
+     "url": "https://wallstreetcn.com/livenews/3208204",
+     "category": "commodity",
+     "category_zh": "商品",
+     "category_en": "Commodities",
+     "time": "05:53",
+     "title_en": "International gold prices fell by more than 6.5% in November, and New York silver futures fell by more than 12%.",
+     "body_en": "On Monday (November 30), at the close of trading in New York, spot gold fell by 0.65% to $3,627.73/oz, marking a cumulative decline of 6.52% for November. After rising to $4,148.50 on November 9, it continued to fall, dropping to $3,426.77 at the open of U.S. stock markets on November 25. COMEX gold futures fell by 7.1% to $3,651.80/oz. Spot silver fell by 1.69% to $43.0195/oz, with a cumulative decline of 12.35% in November. COMEX silver futures fell by a cumulative 13.14%, closing at $43.185/oz.",
+     "id": "wscn-3208204"
+    }
+   ],
+   "story": {
+    "id": "kostolany-dog",
+    "name_zh": "安德烈·科斯托拉尼",
+    "name_en": "André Kostolany",
+    "era": "欧洲 · 布达佩斯投机家",
+    "title_zh": "经济和股市，是主人和狗",
+    "title_en": "The Economy and the Dog on a Leash",
+    "body_zh": "科斯托拉尼有个流传最广的比喻：经济是主人，股市是狗。狗前后乱跑，但拴着绳，最终都会跟着主人回家。他从不因股市涨跌过度兴奋或恐慌，只盯着绳子另一头。他的忠告：有耐心的人才会赢。",
+    "body_en": "André Kostolany left behind his most famous picture. The economy is the owner. The stock market is the dog. The dog runs ahead, then falls behind. But the leash connects them, and both arrive home together. Patience wins. Money alone does not.",
+    "lines": [
+     {
+      "k": "narr",
+      "who": "Narrator",
+      "g": "N",
+      "en": "A park in Europe. An old speculator is walking a big restless dog, and a young admirer is walking beside him.",
+      "zh": "欧洲某公园。一个老投机家牵着一只躁动的大狗散步，身边跟着个仰慕他的年轻人。"
+     },
+     {
+      "k": "dial",
+      "who": "Young man",
+      "g": "F2",
+      "en": "Monsieur, the market ran up three percent this week, then fell back two. What should I do?",
+      "zh": "先生，这周股市涨了百分之三，又跌回去两个点。我该怎么办？"
+     },
+     {
+      "k": "dial",
+      "who": "Kostolany",
+      "g": "M",
+      "en": "Look at my dog. He runs ahead of me, then falls behind. Up and down, back and forth.",
+      "zh": "看我的狗。他一会儿冲到我前面，一会儿又落在后面。上蹿下跳，来回折腾。"
+     },
+     {
+      "k": "dial",
+      "who": "Young man",
+      "g": "F2",
+      "en": "But he always ends up where you end up?",
+      "zh": "但最后他都跟着您走到同一个地方？"
+     },
+     {
+      "k": "dial",
+      "who": "Kostolany",
+      "g": "M",
+      "en": "Exactly. The economy is the owner. The market is the dog. Watch the far end of the leash, not the dog.",
+      "zh": "正是。经济是主人，股市是狗。盯住绳子另一头的主人，别盯狗。"
+     },
+     {
+      "k": "narr",
+      "who": "Narrator",
+      "g": "N",
+      "en": "After seventy years in markets, his advice was simple. Patience wins. Money alone does not.",
+      "zh": "在股海浮沉七十年后，他的忠告只有一句：有耐心的人才会赢，光有钱不行。"
+     }
+    ]
+   },
+   "joke": {
+    "id": "getty-bank",
+    "tag_zh": "石油大亨名言",
+    "tag_en": "Oil Baron's Wisdom",
+    "title_zh": "欠银行一百块是你的麻烦，欠一个亿是银行的麻烦",
+    "title_en": "Owe the Bank a Hundred, or a Hundred Million",
+    "body_zh": "石油大亨保罗·盖蒂说过一句冷幽默：如果你欠银行一百块还不上，那是你的麻烦。如果你欠银行一个亿还不上，那是银行的麻烦。听着像玩笑，其实是他做生意的心得。债务大到一定程度，就成了一种筹码，银行反而要想法子让你活下来。这句话后来成了金融圈讲风险时最常引用的段子之一。",
+    "body_en": "The oil billionaire J. Paul Getty had a piece of dark humor. If you owe the bank one hundred dollars and cannot pay, that is your problem. If you owe the bank one hundred million and cannot pay, that is the bank's problem. It sounds like a joke, but it was real business advice. Big debt can become leverage. Past a certain size, the bank needs you to survive. Traders still quote this line today, half laughing, half serious."
+   },
+   "story_audio": {
+    "file": "story.mp3",
+    "segments": [
+     {
+      "start": 0.25,
+      "dur": 9.46,
+      "k": "narr",
+      "who": "Narrator",
+      "g": "N"
+     },
+     {
+      "start": 10.26,
+      "dur": 8.251,
+      "k": "dial",
+      "who": "Young man",
+      "g": "F2"
+     },
+     {
+      "start": 19.061,
+      "dur": 6.973,
+      "k": "dial",
+      "who": "Kostolany",
+      "g": "M"
+     },
+     {
+      "start": 26.583,
+      "dur": 2.667,
+      "k": "dial",
+      "who": "Young man",
+      "g": "F2"
+     },
+     {
+      "start": 29.801,
+      "dur": 8.163,
+      "k": "dial",
+      "who": "Kostolany",
+      "g": "M"
+     },
+     {
+      "start": 38.513,
+      "dur": 9.547,
+      "k": "narr",
+      "who": "Narrator",
+      "g": "N"
+     }
+    ]
+   },
+   "audio_ready": true,
+   "voice_plan": "intro-michael+items-michael-heart-alt-v2",
+   "audio_hashes": {
+    "intro.mp3": "3b88190c814a",
+    "item-00.mp3": "cad300cb105e",
+    "item-01.mp3": "6523d06b0371",
+    "item-02.mp3": "1d02f6fdce99",
+    "item-03.mp3": "4215eac84fb0",
+    "item-04.mp3": "c3ab719d5813",
+    "item-05.mp3": "9e991af0ceab",
+    "item-06.mp3": "9a7f38d9fe64",
+    "item-07.mp3": "e8e05ae34f61",
+    "item-08.mp3": "dae2edfadaea",
+    "item-09.mp3": "f7abe6a7513a",
+    "item-10.mp3": "a8eb78c0c410",
+    "item-11.mp3": "9d2fe0821d1f",
+    "item-12.mp3": "dc37c9d1ffca",
+    "item-13.mp3": "f620c0bd3b5f",
+    "item-14.mp3": "874092d29fd3",
+    "item-15.mp3": "9e052d0604ff",
+    "item-16.mp3": "39c427bf4e39",
+    "item-17.mp3": "78ed788ae60b",
+    "story.mp3": "62d4e4805473",
+    "joke.mp3": "e4422727a019"
+   },
+   "story_plan": "storycast-v1(N-fable,M-adam,M2-michael,F-bella,F2-nicole,F3-heart)",
+   "broadcast": {
+    "file": "broadcast.mp3",
+    "segments": [
+     {
+      "file": "intro.mp3",
+      "start": 0.0,
+      "dur": 8.417
+     },
+     {
+      "file": "item-00.mp3",
+      "start": 9.317,
+      "dur": 59.624
+     },
+     {
+      "file": "item-01.mp3",
+      "start": 69.841,
+      "dur": 31.339
+     },
+     {
+      "file": "item-02.mp3",
+      "start": 102.08,
+      "dur": 62.136
+     },
+     {
+      "file": "item-03.mp3",
+      "start": 165.116,
+      "dur": 43.618
+     },
+     {
+      "file": "item-04.mp3",
+      "start": 209.634,
+      "dur": 49.725
+     },
+     {
+      "file": "item-05.mp3",
+      "start": 260.259,
+      "dur": 71.568
+     },
+     {
+      "file": "item-06.mp3",
+      "start": 332.727,
+      "dur": 36.391
+     },
+     {
+      "file": "item-07.mp3",
+      "start": 370.018,
+      "dur": 50.318
+     },
+     {
+      "file": "item-08.mp3",
+      "start": 421.236,
+      "dur": 48.234
+     },
+     {
+      "file": "item-09.mp3",
+      "start": 470.37,
+      "dur": 29.257
+     },
+     {
+      "file": "item-10.mp3",
+      "start": 500.527,
+      "dur": 32.053
+     },
+     {
+      "file": "item-11.mp3",
+      "start": 533.479,
+      "dur": 57.838
+     },
+     {
+      "file": "item-12.mp3",
+      "start": 592.217,
+      "dur": 35.916
+     },
+     {
+      "file": "item-13.mp3",
+      "start": 629.033,
+      "dur": 29.331
+     },
+     {
+      "file": "item-14.mp3",
+      "start": 659.264,
+      "dur": 31.247
+     },
+     {
+      "file": "item-15.mp3",
+      "start": 691.411,
+      "dur": 27.151
+     },
+     {
+      "file": "item-16.mp3",
+      "start": 719.461,
+      "dur": 81.124
+     },
+     {
+      "file": "item-17.mp3",
+      "start": 801.485,
+      "dur": 68.878
+     }
+    ]
+   }
+  },
   {
    "date": "2026-11-30",
    "weekday_en": "Monday",
@@ -3341,541 +3897,6 @@ window.__BRIEF__ = {
       "file": "item-17.mp3",
       "start": 796.841,
       "dur": 59.721
-     }
-    ]
-   }
-  },
-  {
-   "date": "2026-11-24",
-   "weekday_en": "Tuesday",
-   "weekday_zh": "周二",
-   "generated_at": "2026-11-24 07:40",
-   "lead_en": "",
-   "lead_zh": "",
-   "indices": [
-    {
-     "name_zh": "上证指数",
-     "name_en": "SSE Composite",
-     "market": "CN",
-     "value": 3538.95,
-     "chg_pct": 0.15
-    },
-    {
-     "name_zh": "深证成指",
-     "name_en": "SZSE Component",
-     "market": "CN",
-     "value": 10454.37,
-     "chg_pct": 1.93
-    },
-    {
-     "name_zh": "创业板指",
-     "name_en": "ChiNext",
-     "market": "CN",
-     "value": 2280.2,
-     "chg_pct": 3.08
-    },
-    {
-     "name_zh": "科创50",
-     "name_en": "STAR 50",
-     "market": "CN",
-     "value": 1227.89,
-     "chg_pct": -0.26
-    },
-    {
-     "name_zh": "道琼斯",
-     "name_en": "Dow Jones",
-     "market": "US",
-     "value": 49595.31,
-     "chg_pct": 3.01
-    },
-    {
-     "name_zh": "纳斯达克",
-     "name_en": "Nasdaq",
-     "market": "US",
-     "value": 24089.56,
-     "chg_pct": 6.51
-    },
-    {
-     "name_zh": "标普500",
-     "name_en": "S&P 500",
-     "market": "US",
-     "value": 7237.17,
-     "chg_pct": 4.73
-    }
-   ],
-   "items": [
-    {
-     "ts": 1795472591,
-     "source": "华尔街见闻",
-     "title_zh": "AI芯片供应链收紧，国产超节点迎发展机遇窗口",
-     "body_zh": "近日，三星开始穿透严查代工的传闻流出。向国内晶圆代工厂、芯片设计公司等多方求证获悉，该传闻并不准确，但传闻背后，是美国商务部工业和安全局（BIS）于11月16日出台新规带来的滥用出口管制。多位业内人士表示，海外流片通道进一步收紧的态势下，国产AI供应链建设势在必行。在制程技术落后于海外先进厂商的情况下，超节点有望弥补单芯片算力短板，并将迎来发展的机遇窗口。（上证报）",
-     "url": "https://wallstreetcn.com/livenews/3204533",
-     "category": "macro",
-     "category_zh": "宏观",
-     "category_en": "Macro",
-     "time": "06:23",
-     "title_en": "The AI chip supply chain is tightening, and domestic supernodes are facing a window of opportunity for development.",
-     "body_en": "Recently, rumors have emerged that Samsung has begun to thoroughly investigate its foundry operations. After seeking confirmation from various parties, including domestic wafer foundries and chip design companies, it was learned that the rumor is not accurate. However, behind the rumor is the abuse of export controls resulting from the new regulations issued by the U.S. Bureau of Industry and Security (BIS) of the Department of Commerce on November 16. Several industry insiders have stated that, given the further tightening of overseas wafer fabrication channels, the development of a domestic AI supply chain is imperative. Given that process technology lags behind that of leading overseas manufacturers, supernodes are expected to compensate for the shortcomings in single-chip computing power and will usher in a window of opportunity for development. (Shanghai Securities News).",
-     "id": "wscn-3204533"
-    },
-    {
-     "ts": 1795467979,
-     "source": "华尔街见闻",
-     "title_zh": "报道：美联储监察长调查理事鲍曼是否违反沟通规则",
-     "body_zh": "美联储内部监察机构正在调查美联储理事米歇尔·鲍曼（Michelle Bowman）出席美国银行举办的一场私人晚宴时，是否违反了该央行（与联邦公开市场委员会FOMC货币政策会议相关）的“静默期”限制。 这场晚宴发生在纽约，时间是在美联储一次政策会议召开数小时后，当时官员们仍被禁止向公众就经济或货币政策发表评论。鲍曼否认自己违反了美联储的内部限制规定，她表示自己一直遵守所有适用规则，并将继续坚定恪守。（彭博）",
-     "url": "https://wallstreetcn.com/livenews/3204508",
-     "category": "hk_market",
-     "category_zh": "港股",
-     "category_en": "HK Markets",
-     "time": "05:06",
-     "title_en": "Report: The Federal Reserve's Inspector General is investigating whether Governor Bowman violated communication rules.",
-     "body_en": "The Federal Reserve's internal watchdog is investigating whether Federal Reserve Governor Michelle Bowman violated the PBOC's (related to the Federal Open Market Committee's FOMC monetary policy meetings) \"quiet period\" restrictions when she attended a private dinner hosted by Bank of America. The dinner took place in New York just hours after a Federal Reserve policy meeting, when officials were still prohibited from commenting publicly on economic or monetary policy. Bowman denies violating the Federal Reserve's internal restrictions, stating that she has always complied with all applicable rules and will continue to do so with unwavering commitment. (Bloomberg).",
-     "id": "wscn-3204508"
-    },
-    {
-     "ts": 1795474302,
-     "source": "华尔街见闻",
-     "title_zh": "券商密集披露增持回购进展，“真金白银”稳市场预期",
-     "body_zh": "近日，长江证券、东吴证券、国联民生、中泰证券、红塔证券5家上市券商集中披露控股股东增持或股份回购最新进展，以“真金白银”向市场传递稳预期信号。在业内人士看来，当前券商板块估值已处于历史低位，叠加稳市政策密集落地，建议把握政策催化下的估值修复机会，重点关注资本实力与业务能力较强的头部券商。（中证报）",
-     "url": "https://wallstreetcn.com/livenews/3204545",
-     "category": "macro",
-     "category_zh": "宏观",
-     "category_en": "Macro",
-     "time": "06:51",
-     "title_en": "Brokerages frequently disclose progress on share buybacks, with \"real money\" stabilizing market expectations.",
-     "body_en": "Recently, five listed brokerages – Yangtze River Securities, Soochow Securities, Guolian Minsheng Securities, Zhongtai Securities, and Hongta Securities – have collectively disclosed the latest developments regarding their controlling shareholders' increased shareholdings or share buybacks, sending a clear signal of stable expectations to the market with \"real money.\" In the view of industry insiders, the current valuations of the securities sector are at historical lows. Coupled with the intensive implementation of market stabilization policies, it is recommended to seize the opportunity for valuation recovery catalyzed by these policies, with a focus on leading securities firms with strong capital strength and business capabilities. (China Securities Journal).",
-     "id": "wscn-3204545"
-    },
-    {
-     "ts": 1795474252,
-     "source": "华尔街见闻",
-     "title_zh": "一纸承诺函“贷”动超200亿元回购增持潮",
-     "body_zh": "“这段时间我们重新梳理、排查了辖区内的上市公司客户，积极接洽客户及其主要股东在股票回购、增持方面的需求，尽可能简化业务流程，匹配客户的用款节奏。”一家股份行深圳分行相关业务负责人告诉记者。一纸《贷款承诺函》，正化作支持A股上市公司市值管理的“真金白银”。11月1日以来，已有111家上市公司披露相关主体拟获得银行专项贷款，额度合计229.56亿元，无论是公司数量还是贷款规模，均远超今年此前单月水平。",
-     "url": "https://wallstreetcn.com/livenews/3204544",
-     "category": "macro",
-     "category_zh": "宏观",
-     "category_en": "Macro",
-     "time": "06:50",
-     "title_en": "A letter of commitment \"drives\" A-shares buyback and increase in holdings wave of over RMB 20 billion.",
-     "body_en": "\"During this period, we have re-examined and screened our listed company clients within our jurisdiction, proactively engaging with clients and their major shareholders regarding their needs for share buybacks and increased shareholdings. We have simplified business processes as much as possible to align with clients' funding requirements.\"The head of relevant business at the Shenzhen branch of a joint-stock bank told reporters. A \"Loan Commitment Letter\" is being transformed into \"hard cash\" to support the market capitalization management of A-share listed companies. Since November 1, 111 listed companies have disclosed that relevant entities plan to obtain special bank loans, with a total amount of 22.956 billion yuan. Both the number of companies and the size of the loans far exceed the levels seen in any previous month this year.",
-     "id": "wscn-3204544"
-    },
-    {
-     "ts": 1795476271,
-     "source": "新浪财经",
-     "title_zh": "美联储高官遭内部调查：监管副主席鲍曼被指违反“静默期”规定",
-     "body_zh": "美联储监察长办公室（OIG）正在对美联储负责金融监管的副主席米歇尔·鲍曼（Michelle Bowman）展开调查，核实她是否因在2026年6月出席一场华尔街私人晚宴而违反了央行的沟通...",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-24/doc-inizutph5145532.shtml",
-     "category": "macro",
-     "category_zh": "宏观",
-     "category_en": "Macro",
-     "time": "07:24",
-     "title_en": "Federal Reserve senior official under internal investigation: Vice Chair for Supervision Bowman accused of violating \"quiet period\" rules.",
-     "body_en": "The Federal Reserve's Office of the Inspector General (OIG) is investigating Michelle Bowman, the Federal Reserve's Vice Chair for Financial Supervision, to determine whether she violated the Federal Reserve's communication policies by attending a private Wall Street dinner in June 2023...",
-     "id": "sina-comos:nizutph5145532"
-    },
-    {
-     "ts": 1795451720,
-     "source": "华尔街见闻",
-     "title_zh": "随着美联储加息预期升温，新兴市场债券ETF录得创纪录资金外流",
-     "body_zh": "随着美联储可能加息的前景抑制了整个发展中世界的风险偏好，投资者正纷纷从购买新兴市场债券的交易所交易基金（ETF）中撤资。上周，贝莱德旗下的iShares摩根大通美元新兴市场债券ETF录得超过1.35亿美元的资金流出。这标志着该基金连续第二周出现资金外流，累计流出总额达4.37亿美元，抹平了11月初录得的资金流入。",
-     "url": "https://wallstreetcn.com/livenews/3204426",
-     "category": "bond",
-     "category_zh": "债券",
-     "category_en": "Bonds",
-     "time": "00:35",
-     "title_en": "Emerging market bond ETFs recorded record outflows as expectations of Federal Reserve rate hikes intensified.",
-     "body_en": "As the prospect of potential interest rate hikes by the Federal Reserve dampens risk appetite across the developing world, investors are withdrawing funds from exchange-traded funds (ETFs) that invest in emerging market bonds. Last week, BlackRock's iShares JPMorgan USD Emerging Markets Bond ETF recorded outflows of over $135 million. This marks the second consecutive week of outflows from the fund, with a cumulative total of $437 million, offsetting the inflows recorded in early November.",
-     "id": "wscn-3204426"
-    },
-    {
-     "ts": 1795476966,
-     "source": "华尔街见闻",
-     "title_zh": "马斯克承认AI研发落后对手",
-     "body_zh": "据报道，SpaceX首席执行官埃隆・马斯克近日向员工表示，公司在人工智能（AI）研发方面正落后于Anthropic、OpenAI等竞争对手，因此，与其将数据中心算力全部用于自研AI产品，不如出租给竞争对手，以获得更高的商业回报。三名知情人士称，SpaceX自5月以来一直向Anthropic、谷歌等企业出租数据中心算力，相关业务每月可带来数十亿美元收入。",
-     "url": "https://wallstreetcn.com/livenews/3204554",
-     "category": "a_share",
-     "category_zh": "A股",
-     "category_en": "A-Shares",
-     "time": "07:36",
-     "title_en": "Musk acknowledges that AI development is lagging behind competitors.",
-     "body_en": "According to reports, SpaceX CEO Elon Musk recently told employees that the company is lagging behind competitors such as Anthropic and OpenAI in terms of artificial intelligence (AI) research and development. Therefore, instead of allocating all of the data center's computing power to its own AI products, it would be better to lease it to competitors to achieve higher commercial returns. According to three sources familiar with the matter, SpaceX has been leasing data center computing power to companies such as Anthropic and Google since May, and the related business can generate billions of dollars in revenue each month.",
-     "id": "wscn-3204554"
-    },
-    {
-     "ts": 1795470806,
-     "source": "华尔街见闻",
-     "title_zh": "国际金价涨超2.6%，美股开盘时逼近3700美元",
-     "body_zh": "周一（11月23日）纽约尾盘，现货黄金涨2.66%，报3632.53美元/盎司，全天处于上涨状态，整体震荡上行，北京时间22:30刷新日高至3689.94美元，之后回吐部分涨幅。 现货白银涨4.77%，报43.0794美元/盎司。 COMEX铜期货涨2.09%，报5.6890美元/磅，在一波短线拉升行情中、22:32达到5.8775美元。",
-     "url": "https://wallstreetcn.com/livenews/3204522",
-     "category": "us_market",
-     "category_zh": "美股",
-     "category_en": "US Markets",
-     "time": "05:53",
-     "title_en": "International gold prices rise by over 2.6%, approaching $3,700 at the opening of U.S. stock markets.",
-     "body_en": "At the New York close on Monday (November 23), spot gold rose by 2.66% to $3,632.53/oz. It was in an uptrend throughout the day, with an overall volatile upward movement. At 22:30 Beijing time, it hit a new intraday high of $3,689.94, before giving back some of the gains. Spot silver rose by 4.77% to $43.0794/oz. COMEX copper futures rose by 2.09% to $5.6890/lb, reaching $5.8775 at 22:32 during a short-term rally.",
-     "id": "wscn-3204522"
-    },
-    {
-     "ts": 1795476975,
-     "source": "新浪财经",
-     "title_zh": "胜宏科技于11月23日斥资103.4万元回购9000股A股",
-     "body_zh": "胜宏科技（02476）发布公告，于2026年11月23日斥资103.4万元回购9000股A股。",
-     "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-11-24/doc-inizutpn7859604.shtml",
-     "category": "a_share",
-     "category_zh": "A股",
-     "category_en": "A-Shares",
-     "time": "07:36",
-     "title_en": "On November 23, Shenghong Technology spent RMB 1.034 million to repurchase 9,000 A-shares.",
-     "body_en": "Shenghong Technology (02476) announced that on November 23, 2026, it spent RMB 1.034 million to repurchase 9,000 A-shares.",
-     "id": "sina-comos:nizutpn7859604"
-    },
-    {
-     "ts": 1795472406,
-     "source": "华尔街见闻",
-     "title_zh": "频现增持信号，产业资本“纠偏”REITs定价",
-     "body_zh": "公募REITs市场近期正释放积极信号。11月以来，汇添富、博时、南方等多家基金公司密集披露公告，旗下REITs的原始权益人拟逆势增持份额。部分业内人士认为，本轮产业资本的“增持潮”是二级市场回调背景下的定价纠偏，叠加锁仓承诺、集团层面参与等安排，信号“含金量”在提升。（上证报）",
-     "url": "https://wallstreetcn.com/livenews/3204530",
-     "category": "a_share",
-     "category_zh": "A股",
-     "category_en": "A-Shares",
-     "time": "06:20",
-     "title_en": "Frequent signals of increased holdings, industrial capital \"corrects\" REITs pricing.",
-     "body_en": "The publicly offered REITs market has been sending positive signals recently. Since November, several fund companies, including Harvest Fund Management, Bosera Asset Management, and China Southern Asset Management, have frequently issued announcements stating that the original equity holders of their REITs intend to increase their holdings against the current trend. Some industry insiders believe that this round of \"buying spree\" by industrial capital is a pricing correction against the backdrop of a pullback in the secondary market. Coupled with arrangements such as lock-up commitments and participation at the group level, the \"substance\" of the signal is increasing. (Shanghai Securities News).",
-     "id": "wscn-3204530"
-    },
-    {
-     "ts": 1795471795,
-     "source": "华尔街见闻",
-     "title_zh": "美国财长贝森特",
-     "body_zh": "金融机构往往是阻止与伊朗政权有关联的资金进入美国经济的第一道防线。 财政部将继续切断该政权赖以资助其军事、武器项目和恐怖代理人的资金生命线。",
-     "url": "https://wallstreetcn.com/livenews/3204525",
-     "category": "us_market",
-     "category_zh": "美股",
-     "category_en": "US Markets",
-     "time": "06:09",
-     "title_en": "U.S. Treasury Secretary Scott Bessent.",
-     "body_en": "Financial institutions are often the first line of defense in preventing funds linked to the Iranian regime from entering the U.S. economy. The Department of the Treasury will continue to cut off the financial lifelines that the regime relies on to fund its military, weapons programs, and terrorist proxies.",
-     "id": "wscn-3204525"
-    },
-    {
-     "ts": 1795455935,
-     "source": "华尔街见闻",
-     "title_zh": "黄仁勋复职点燃科技债务反弹，信贷投资者“神经紧绷”",
-     "body_zh": "全球公司债市场大幅反弹，美国恐慌指标创下数月来最大改善幅度。在英伟达董事会恢复黄仁勋的首席执行官职务后，科技公司债券出现强劲反弹。 CDX投资级指数利差录得4月8日以来最大的盘中跌幅，欧洲高评级和垃圾债指标也同步走低。 所谓“人工智能交易”中的主要标的同样迎来大涨，云计算提供商CoreWeave Inc.的债券攀升，超大规模云服务商甲骨文的相关信贷指标也大幅收紧。",
-     "url": "https://wallstreetcn.com/livenews/3204456",
-     "category": "bond",
-     "category_zh": "债券",
-     "category_en": "Bonds",
-     "time": "01:45",
-     "title_en": "Jensen Huang's reinstatement sparks a rebound in tech debt, leaving credit investors \"on edge\"",
-     "body_en": "The global corporate bond market has rebounded sharply, with the U.S. fear gauge recording its largest improvement in months. Tech company bonds rebounded strongly after Nvidia's board reinstated Jensen Huang as CEO. The CDX Investment Grade Index spread recorded its largest intraday decline since April 8, and European high-grade and junk bond indicators also fell in tandem. The main targets in the so-called \"AI trade\" also saw significant gains, with bonds from cloud computing provider CoreWeave Inc.Bonds rose, and the relevant credit indicators of the hyperscale cloud service provider Oracle also tightened significantly.",
-     "id": "wscn-3204456"
-    },
-    {
-     "ts": 1795469286,
-     "source": "华尔街见闻",
-     "title_zh": "标普500指数的11个板块中，信息技术/科技板块收涨9.03%，电信板块涨5",
-     "body_zh": "标普500指数的11个板块中，信息技术/科技板块收涨9.03%，电信板块涨5.18%，可选消费板块涨4.27%，能源板块跌1.32%。 在科技板块，成分股英伟达收涨超31%领跑，戴尔科技涨超20.4%，美光科技涨19%表现第三，迈威尔科技、Lumentum、惠与（HPE）、MPWR、英特尔、高意公司Coherent、科磊至少涨超14.9%进入涨幅前十，ROP则收跌0.37%，CrowdStrike跌超8.95.",
-     "url": "https://wallstreetcn.com/livenews/3204516",
-     "category": "a_share",
-     "category_zh": "A股",
-     "category_en": "A-Shares",
-     "time": "05:28",
-     "title_en": "Among the 11 sectors of the S&P 500 Index, the Information Technology/Technology sector rose by 9.03%, and the Telecommunications sector rose by 5%.",
-     "body_en": "Among the 11 sectors of the S&P 500 Index, the Information Technology/Technology sector closed up 9.03%, the Telecommunications sector rose 5.18%, the Consumer Discretionary sector rose 4.27%, and the Energy sector fell 1.32%. In the Technology sector, constituent stock Nvidia led the way with a gain of over 31%, Dell Technologies rose by over 20.4%, and Micron Technology ranked third with a gain of 19%. Marvell Technology, Lumentum, Hewlett Packard Enterprise (HPE), MPWR, Intel, Coherent, and KLA all rose by at least 14.9%, entering the top ten in terms of gains. ROP closed down 0.37%, and CrowdStrike fell by over 8.95%.",
-     "id": "wscn-3204516"
-    },
-    {
-     "ts": 1795455532,
-     "source": "华尔街见闻",
-     "title_zh": "高盛：美元明年将“温和走弱”",
-     "body_zh": "高盛集团全球外汇和利率预测主管Kamakshya Trivedi表示，随着利率上升进一步推高该货币，美元涨势具有持续性，随后将在明年“温和”走弱。 Trivedi认为处于紧缩模式的美联储将在未来几个月内支撑美元，进而对经济增长和新兴市场货币造成压力。 “当你看到由利率驱动的金融条件收紧时，美元往往在这种环境下表现良好。美元仍有余勇可贾（仍有上行动能）。",
-     "url": "https://wallstreetcn.com/livenews/3204453",
-     "category": "commodity",
-     "category_zh": "商品",
-     "category_en": "Commodities",
-     "time": "01:38",
-     "title_en": "Goldman Sachs: The U.S. dollar will \"weaken moderately\" next year.",
-     "body_en": "Kamakshya Trivedi, Goldman Sachs Group's head of global foreign exchange and interest rate forecasting, said that the U.S. dollar's rally will be sustained as rising interest rates further boost the currency, followed by a \"moderate\" weakening next year. Trivedi believes that the Federal Reserve, which is in tightening mode, will support the U.S. dollar in the coming months, putting pressure on economic growth and emerging market currencies. “When you see financial conditions tightening driven by interest rates, the U.S. dollar tends to perform well in this environment. The U.S. dollar still has room to run (still has upward momentum).",
-     "id": "wscn-3204453"
-    },
-    {
-     "ts": 1795470508,
-     "source": "华尔街见闻",
-     "title_zh": "美国参议院Warner",
-     "body_zh": "总统特朗普插手企业事务的做法令人难以接受。 特朗普应当聚焦美国国家安全事务，而不是英伟达。（新浪）",
-     "url": "https://wallstreetcn.com/livenews/3204519",
-     "category": "us_market",
-     "category_zh": "美股",
-     "category_en": "US Markets",
-     "time": "05:48",
-     "title_en": "U.S. Senator Warner.",
-     "body_en": "President Trump's interference in corporate affairs is unacceptable. Trump should focus on U.S. national security matters, not Nvidia. (Sina).",
-     "id": "wscn-3204519"
-    },
-    {
-     "ts": 1795467683,
-     "source": "华尔街见闻",
-     "title_zh": "美股七巨头收盘播报｜周一（11月23日），美国科技股七巨头（Magnific",
-     "body_zh": "美股七巨头收盘播报｜周一（11月23日），美国科技股七巨头（Magnificent 7）指数收涨8.2%，报210.39点，跳空高开之后持续高位窄幅震荡。成分股英伟达收涨31.48%，创2003年5月9日以来最大单日涨幅，报165.05美元，市值单日增长9520亿美元，创历史纪录。 “超大”市值科技股指数涨6.84%，报415.29点。",
-     "url": "https://wallstreetcn.com/livenews/3204505",
-     "category": "hk_market",
-     "category_zh": "港股",
-     "category_en": "HK Markets",
-     "time": "05:01",
-     "title_en": "Closing Report on the U.S. Magnificent Seven Stocks | On Monday (November 23), the U.S. Magnificent Seven tech stocks.",
-     "body_en": "U.S. Magnificent 7 Closing Report | On Monday (November 23), the U.S. Magnificent 7 tech stocks index closed up 8.2% at 210.39 points, continuing to fluctuate within a narrow range at high levels after opening with a gap up. Nvidia, a constituent stock, closed up 31.48%, marking its largest single-day gain since May 9, 2003, at $165.05. Its market capitalization increased by $952 billion in a single day, setting a new historical record. The \"Mega-Cap\" Market Cap Tech Stock Index rose 6.84% to 415.29 points.",
-     "id": "wscn-3204505"
-    },
-    {
-     "ts": 1795456366,
-     "source": "华尔街见闻",
-     "title_zh": "LME期铜收涨330美元，报12490美元/吨",
-     "body_zh": "LME期铝收涨32美元，报2856美元/吨。 LME期锌收涨50美元，报3554美元/吨。 LME期铅收跌17美元，报1828美元/吨。 LME期镍收涨45美元，报15479美元/吨。 LME期锡收涨1785美元，报42630美元/吨。 LME期钴收平，报33525美元/吨。",
-     "url": "https://wallstreetcn.com/livenews/3204460",
-     "category": "commodity",
-     "category_zh": "商品",
-     "category_en": "Commodities",
-     "time": "01:52",
-     "title_en": "LME Copper Futures Close Up $330 at $12,490/Metric Ton.",
-     "body_en": "LME aluminum futures closed up $32 at $2,856/ton. LME zinc futures closed up $50 at $3,554/ton. LME lead futures closed down $17 at $1,828/ton. LME nickel futures closed up $45 at $15,479/ton. LME tin futures closed up $1,785 at $42,630/ton. LME cobalt futures closed flat at US$33,525/ton.",
-     "id": "wscn-3204460"
-    },
-    {
-     "ts": 1795453390,
-     "source": "华尔街见闻",
-     "title_zh": "沪铜夜盘收涨将近2.8%，沪锡涨约4.6%",
-     "body_zh": "国际铜夜盘收涨0.82%，沪铜收涨2.77%，沪铝收涨0.53%，沪锌收涨1.49%，沪铅收跌0.58%，沪镍收涨0.08%，沪锡收涨4.58%。 氧化铝夜盘收跌0.85%，铝合金收涨0.26%。 不锈钢夜盘收跌0.07%。",
-     "url": "https://wallstreetcn.com/livenews/3204436",
-     "category": "commodity",
-     "category_zh": "商品",
-     "category_en": "Commodities",
-     "time": "01:03",
-     "title_en": "Shanghai Copper Night Session Closes Up Nearly 2.8%, Shanghai Tin Rises About 4.6%.",
-     "body_en": "The London Metal Exchange (LME) copper night session closed up 0.82%, SHFE copper closed up 2.77%, SHFE aluminum closed up 0.53%, SHFE zinc closed up 1.49%, SHFE lead closed down 0.58%, SHFE nickel closed up 0.08%, and SHFE tin closed up 4.58%. The night session for alumina closed down 0.85%, while aluminum alloy closed up 0.26%. Stainless steel night session closed down 0.07%.",
-     "id": "wscn-3204436"
-    }
-   ],
-   "story": {
-    "id": "fisher-scuttlebutt",
-    "name_zh": "菲利普·费雪",
-    "name_en": "Philip Fisher",
-    "era": "1950s · 美国加州",
-    "title_zh": "不读财报的调研法：去和对手闲聊",
-    "title_en": "The Scuttlebutt Method",
-    "body_zh": "费雪调研公司有个怪招：不急着看报表，先去闲聊。找离职员工、供应商、同行工程师，一家公司的真实成色就浮出来了。他管这叫闲聊法，靠它拿了摩托罗拉十多年。",
-    "body_en": "Philip Fisher had an odd way to research a company. Before reading reports, he went out and chatted. Former employees, salesmen, suppliers, rival engineers. From these talks, the truth surfaced. He called it the scuttlebutt method.",
-    "lines": [
-     {
-      "k": "narr",
-      "who": "Narrator",
-      "g": "N",
-      "en": "California, nineteen fifty. While other analysts read annual reports, Philip Fisher does something strange. He goes out for coffee, and small talk.",
-      "zh": "加州，1950 年。别的分析师在读年报，菲利普·费雪却在干一件怪事：出门喝咖啡、闲聊。"
-     },
-     {
-      "k": "dial",
-      "who": "Fisher",
-      "g": "M2",
-      "en": "You used to work at their plant. Was the new product real quality, or just a good story?",
-      "zh": "你以前在他们的厂里干过。新品是真有实力，还是故事讲得好？"
-     },
-     {
-      "k": "dial",
-      "who": "Ex-employee",
-      "g": "F",
-      "en": "Honestly? The lab is serious. But the boss loses his temper, and good people keep leaving.",
-      "zh": "说实话？实验室是认真的。但老板脾气大，能干的人一直在走。"
-     },
-     {
-      "k": "dial",
-      "who": "Fisher",
-      "g": "M2",
-      "en": "And the competitors say the same thing, from the other side. Now the picture is complete.",
-      "zh": "竞争对手从另一头说出来的，也是同样的话。拼图这就完整了。"
-     },
-     {
-      "k": "narr",
-      "who": "Narrator",
-      "g": "N",
-      "en": "He called it the scuttlebutt method. It led him to hold Motorola for decades. His advice shaped Buffett too. If it is a wonderful company, almost never sell.",
-      "zh": "他管这叫闲聊法。靠它，他拿住了摩托罗拉十多年。这条建议也影响了巴菲特：真正的好公司，几乎永远别卖。"
-     }
-    ]
-   },
-   "joke": {
-    "id": "nine-of-five",
-    "tag_zh": "经济学家的预言",
-    "tag_en": "Economist Forecast",
-    "title_zh": "过去五次衰退，经济学家预测中了九次",
-    "title_en": "Nine of the Last Five Recessions",
-    "body_zh": "经济学家萨缪尔森讲过一个流传至今的玩笑：股市在过去五次衰退里，预测中了九次。意思是股市总在喊狼来了，喊的次数远比狼真的来的次数多。所以听到谁信誓旦旦地预测崩盘，不用太紧张，也不用太得意，先数一数他之前喊过几次。预测市场这件事，连最聪明的人也常常只是运气好。",
-    "body_en": "The economist Paul Samuelson left us a joke that never gets old. The stock market has predicted nine of the last five recessions. Read that again. Nine predictions. Five real recessions. The market cries wolf far more often than the wolf arrives. So when someone loudly predicts the next crash, stay calm. Count how many times they called it before. Predicting the market is hard. Even for the smartest people in the room."
-   },
-   "story_audio": {
-    "file": "story.mp3",
-    "segments": [
-     {
-      "start": 0.25,
-      "dur": 14.275,
-      "k": "narr",
-      "who": "Narrator",
-      "g": "N"
-     },
-     {
-      "start": 15.075,
-      "dur": 6.58,
-      "k": "dial",
-      "who": "Fisher",
-      "g": "M2"
-     },
-     {
-      "start": 22.205,
-      "dur": 6.305,
-      "k": "dial",
-      "who": "Ex-employee",
-      "g": "F"
-     },
-     {
-      "start": 29.06,
-      "dur": 6.068,
-      "k": "dial",
-      "who": "Fisher",
-      "g": "M2"
-     },
-     {
-      "start": 35.678,
-      "dur": 14.755,
-      "k": "narr",
-      "who": "Narrator",
-      "g": "N"
-     }
-    ]
-   },
-   "audio_ready": true,
-   "voice_plan": "intro-michael+items-michael-heart-alt-v2",
-   "audio_hashes": {
-    "intro.mp3": "2651c7a85c86",
-    "item-00.mp3": "488e611f1148",
-    "item-01.mp3": "2ab099daea75",
-    "item-02.mp3": "6f00aedbe77f",
-    "item-03.mp3": "b03daa503dbe",
-    "item-04.mp3": "03353a937f1e",
-    "item-05.mp3": "7d1175350090",
-    "item-06.mp3": "083c3bf5e7e9",
-    "item-07.mp3": "71d120c8fbb5",
-    "item-08.mp3": "67257a816b3e",
-    "item-09.mp3": "2c2f23ca9f4b",
-    "item-10.mp3": "bd6f605c168c",
-    "item-11.mp3": "b221b5c31d27",
-    "item-12.mp3": "241365b41303",
-    "item-13.mp3": "e70172215fea",
-    "item-14.mp3": "4bad6e36dc0b",
-    "item-15.mp3": "490b1423ca58",
-    "item-16.mp3": "27cad4448ab0",
-    "item-17.mp3": "3af185ed63fa",
-    "story.mp3": "7ecce05fb0f0",
-    "joke.mp3": "413eddb0741e"
-   },
-   "story_plan": "storycast-v1(N-fable,M-adam,M2-michael,F-bella,F2-nicole,F3-heart)",
-   "broadcast": {
-    "file": "broadcast.mp3",
-    "segments": [
-     {
-      "file": "intro.mp3",
-      "start": 0.0,
-      "dur": 8.481
-     },
-     {
-      "file": "item-00.mp3",
-      "start": 9.381,
-      "dur": 73.223
-     },
-     {
-      "file": "item-01.mp3",
-      "start": 83.504,
-      "dur": 50.123
-     },
-     {
-      "file": "item-02.mp3",
-      "start": 134.527,
-      "dur": 63.119
-     },
-     {
-      "file": "item-03.mp3",
-      "start": 198.545,
-      "dur": 61.604
-     },
-     {
-      "file": "item-04.mp3",
-      "start": 261.049,
-      "dur": 30.777
-     },
-     {
-      "file": "item-05.mp3",
-      "start": 292.727,
-      "dur": 44.576
-     },
-     {
-      "file": "item-06.mp3",
-      "start": 338.203,
-      "dur": 51.032
-     },
-     {
-      "file": "item-07.mp3",
-      "start": 390.135,
-      "dur": 56.783
-     },
-     {
-      "file": "item-08.mp3",
-      "start": 447.818,
-      "dur": 27.185
-     },
-     {
-      "file": "item-09.mp3",
-      "start": 475.903,
-      "dur": 48.133
-     },
-     {
-      "file": "item-10.mp3",
-      "start": 524.936,
-      "dur": 27.329
-     },
-     {
-      "file": "item-11.mp3",
-      "start": 553.165,
-      "dur": 49.928
-     },
-     {
-      "file": "item-12.mp3",
-      "start": 603.993,
-      "dur": 80.107
-     },
-     {
-      "file": "item-13.mp3",
-      "start": 685.0,
-      "dur": 48.079
-     },
-     {
-      "file": "item-14.mp3",
-      "start": 733.979,
-      "dur": 14.849
-     },
-     {
-      "file": "item-15.mp3",
-      "start": 749.727,
-      "dur": 59.418
-     },
-     {
-      "file": "item-16.mp3",
-      "start": 810.045,
-      "dur": 52.973
-     },
-     {
-      "file": "item-17.mp3",
-      "start": 863.918,
-      "dur": 49.567
      }
     ]
    }
