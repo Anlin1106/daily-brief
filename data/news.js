@@ -3,12 +3,554 @@ window.__BRIEF__ = {
  "meta": {
   "site_zh": "英文财经早报",
   "site_en": "The Daily Brief",
-  "updated_at": "2026-12-01 19:22",
-  "latest": "2026-12-01",
+  "updated_at": "2026-12-03 01:57",
+  "latest": "2026-12-03",
   "count": 18,
-  "mt_calls": 36
+  "mt_calls": 34
  },
  "editions": [
+  {
+   "date": "2026-12-03",
+   "weekday_en": "Thursday",
+   "weekday_zh": "周四",
+   "generated_at": "2026-12-03 01:57",
+   "lead_en": "",
+   "lead_zh": "",
+   "indices": [
+    {
+     "name_zh": "上证指数",
+     "name_en": "SSE Composite",
+     "market": "CN",
+     "value": 3667.76,
+     "chg_pct": 0.4
+    },
+    {
+     "name_zh": "深证成指",
+     "name_en": "SZSE Component",
+     "market": "CN",
+     "value": 11062.43,
+     "chg_pct": 0.55
+    },
+    {
+     "name_zh": "创业板指",
+     "name_en": "ChiNext",
+     "market": "CN",
+     "value": 2484.3,
+     "chg_pct": 0.62
+    },
+    {
+     "name_zh": "科创50",
+     "name_en": "STAR 50",
+     "market": "CN",
+     "value": 1397.74,
+     "chg_pct": 1.9
+    },
+    {
+     "name_zh": "恒生指数",
+     "name_en": "Hang Seng",
+     "market": "HK",
+     "value": 22663.35,
+     "chg_pct": -0.6
+    },
+    {
+     "name_zh": "道琼斯",
+     "name_en": "Dow Jones",
+     "market": "US",
+     "value": 51363.97,
+     "chg_pct": 0.84
+    },
+    {
+     "name_zh": "纳斯达克",
+     "name_en": "Nasdaq",
+     "market": "US",
+     "value": 24753.13,
+     "chg_pct": -0.19
+    },
+    {
+     "name_zh": "标普500",
+     "name_en": "S&P 500",
+     "market": "US",
+     "value": 7423.08,
+     "chg_pct": 0.25
+    }
+   ],
+   "items": [
+    {
+     "ts": 1796205879,
+     "source": "华尔街见闻",
+     "title_zh": "中国央行11月公开市场国债买卖净投放1500亿元",
+     "body_zh": "中国人民银行公布2026年11月中央银行各项工具流动性投放情况。中央银行贷款方面，常备借贷便利（SLF）净投放2亿元；中期借贷便利（MLF）净回笼2000亿元，抵押补充贷款（PSL）净投放1045亿元；公开市场业务方面，隔夜逆回购净投放835亿元，公开市场国债买卖净投放1500亿元。",
+     "url": "https://wallstreetcn.com/livenews/3209316",
+     "category": "bond",
+     "category_zh": "债券",
+     "category_en": "Bonds",
+     "time": "18:04",
+     "title_en": "China: The PBOC injected a net 150 billion yuan into the market through open market government bond trading in November.",
+     "body_en": "The People's Bank of China has announced the liquidity injection figures for various the central bank (PBOC) tools in November 2026. In terms of the central bank (PBOC) lending, there was a net injection of RMB 200 million through the Standing Lending Facility (SLF); a net withdrawal of RMB 200 billion through the medium-term lending facility (MLF) (MLF), and a net injection of RMB 104.5 billion through the Pledged Supplementary Lending (PSL). Regarding open market operations, there was a net injection of RMB 83.5 billion through overnight reverse share buybacks, and a net injection of RMB 150 billion through open market government bond trading.",
+     "id": "wscn-3209316"
+    },
+    {
+     "ts": 1796223647,
+     "source": "新浪财经",
+     "title_zh": "花旗预计美联储将连续两次加息 明年1月再加25个基点",
+     "body_zh": "花旗经济学家调整了对美联储利率路径的预测，除预计联邦公开市场委员会（FOMC）在12月9日会议上加息外，还增加了明年1月加息25个基点的预测。",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkauhmc0829727.shtml",
+     "category": "macro",
+     "category_zh": "宏观",
+     "category_en": "Macro",
+     "time": "23:00",
+     "title_en": "Citi expects the Federal Reserve to raise interest rates twice in a row, with another 25 basis points in January next year.",
+     "body_en": "Citi economists have revised their forecast for the Federal Reserve's interest rate trajectory. In addition to anticipating a rate hike at the Federal Open Market Committee (FOMC) meeting on December 9th, they have also added a forecast for a 25-basis-point rate hike in January of next year.",
+     "id": "sina-comos:nkauhmc0829727"
+    },
+    {
+     "ts": 1796226476,
+     "source": "新浪财经",
+     "title_zh": "特斯拉与英特尔洽谈生产AI芯片 曾与阿斯麦会谈",
+     "body_zh": "知情人士表示，特斯拉最近与英特尔举行了会谈，讨论在英特尔的晶圆代工厂生产特斯拉人工智能（AI）芯片的可能性。 Terafab团队已开始从英特尔获取有关其最新一代芯片制造工...",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkauhky9326244.shtml",
+     "category": "macro",
+     "category_zh": "宏观",
+     "category_en": "Macro",
+     "time": "23:47",
+     "title_en": "Tesla has been in talks with Intel about producing AI chips and has also held discussions with ASML.",
+     "body_en": "According to sources, Tesla recently held talks with Intel to discuss the possibility of producing Tesla's artificial intelligence (AI) chips at Intel's wafer foundry. The Terafab team has started obtaining information from Intel regarding its latest generation of chip manufacturing processes...",
+     "id": "sina-comos:nkauhky9326244"
+    },
+    {
+     "ts": 1796218511,
+     "source": "华尔街见闻",
+     "title_zh": "周三美股盘前你需要了解的全球要闻",
+     "body_zh": "美国11月ADP就业人数增长 7.6万人，不及市场预期。 美国司法部向英伟达发出传票，要求其协助配合相关调查。 黄仁勋12小时马拉松听证会：承认婚外情但否认泄密，频称“记不清”，被指“蓄意无视”。 铠侠CEO：NAND“从商品化到定制化”，长协“设置价格下限”，追求利润而非市场份额。 OpenAI拟在软银系数据中心部署300兆瓦自研芯片，为降低对英伟达GPU的依赖。",
+     "url": "https://wallstreetcn.com/livenews/3209445",
+     "category": "hk_market",
+     "category_zh": "港股",
+     "category_en": "HK Markets",
+     "time": "21:35",
+     "title_en": "What you need to know about global news in U.S. premarket trading on Wednesday.",
+     "body_en": "U.S. ADP employment rose by 76,000 in November, falling short of market expectations. The U.S. Department of Justice has issued a subpoena to Nvidia, requesting its cooperation in a related investigation. Jensen Huang's 12-hour marathon hearing: He admitted to an extramarital affair but denied leaking information. He frequently claimed \"not to remember\" and was accused of \"deliberate disregard.\" Kioxia CEO: NAND is shifting \"from commoditization to customization,\" long-term agreements \"set a price floor,\" and the focus is on profit rather than market share. OpenAI plans to deploy 300 megawatts of self-developed chips in SoftBank Group's data centers to reduce its reliance on Nvidia GPUs.",
+     "id": "wscn-3209445"
+    },
+    {
+     "ts": 1796229438,
+     "source": "新浪财经",
+     "title_zh": "美国铜进口量骤降近半",
+     "body_zh": "美国11月铜进口量骤降近一半，因关税预期推动的大规模铜进口交易热潮逐渐降温，南美生产商越来越多地将铜运往亚洲等其他市场。",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkaunsz0738466.shtml",
+     "category": "macro",
+     "category_zh": "宏观",
+     "category_en": "Macro",
+     "time": "00:37",
+     "title_en": "U.S. copper imports plummet by nearly half.",
+     "body_en": "U.S. copper imports plummeted by nearly half in November, as the surge in large-scale copper import deals driven by anticipated tariffs gradually subsided, and South American producers increasingly shipped copper to other markets, such as Asia.",
+     "id": "sina-comos:nkaunsz0738466"
+    },
+    {
+     "ts": 1796230942,
+     "source": "新浪财经",
+     "title_zh": "OpenAI向更多ChatGPT用户开放智能体Dots 力争扩大AI数字助理市场份额",
+     "body_zh": "OpenAI正向更多ChatGPT用户开放其全天候运行的人工智能（AI）智能体Dots，力图在快速增长的主动式AI数字助理市场占据更大份额。",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkaunsz0748141.shtml",
+     "category": "macro",
+     "category_zh": "宏观",
+     "category_en": "Macro",
+     "time": "01:02",
+     "title_en": "OpenAI opens up its AI agent Dots to more ChatGPT users, striving to expand its market share in the AI digital assistant market.",
+     "body_en": "OpenAI is making its 24/7 AI agent, Dots, available to more ChatGPT users, aiming to capture a larger share of the rapidly growing market for proactive AI digital assistants.",
+     "id": "sina-comos:nkaunsz0748141"
+    },
+    {
+     "ts": 1796220311,
+     "source": "华尔街见闻",
+     "title_zh": "报道：特斯拉近期已经和英特尔洽谈，考虑由英特尔代工厂生产其AI芯片，马斯克计划让Terafab生产存储芯片",
+     "body_zh": "特斯拉与SpaceX合并预期升温，关键项目——打造全球最大芯片制造厂Terafab上，两家企业的界限早已消失。 一名项目相关人士称：“我们就像是同一家公司。”特斯拉或将在周四的年度股东大会上进一步讨论合并事宜。据知情人士透露，特斯拉近期已经和英特尔洽谈，考虑由英特尔代工厂生产其AI芯片。即便是成熟的半导体厂商，马斯克给Terafab定下的进度，也属于顶尖芯片工厂落地的极快节奏。",
+     "url": "https://wallstreetcn.com/livenews/3209468",
+     "category": "a_share",
+     "category_zh": "A股",
+     "category_en": "A-Shares",
+     "time": "22:05",
+     "title_en": "Report: Tesla has recently been in talks with Intel, considering having Intel's foundry produce its AI chips. Musk plans to have Terafab produce memory chips.",
+     "body_en": "Expectations for a merger between Tesla and SpaceX are heating up, and the boundaries between the two companies have long since disappeared in their key project – the construction of Terafab, the world's largest chip manufacturing plant. A person involved in the project said, \"We're like one company.\" Tesla may further discuss the merger at its annual shareholders' meeting on Thursday. According to sources, Tesla has recently been in discussions with Intel, considering having Intel's foundry produce its AI chips. Even for established semiconductor manufacturers, the pace Musk has set for Terafab is exceptionally fast for the launch of a leading-edge chip fab.",
+     "id": "wscn-3209468"
+    },
+    {
+     "ts": 1796167854,
+     "source": "华尔街见闻",
+     "title_zh": "华尔街见闻早餐 | 2026年12月2日",
+     "body_zh": "科技股力撑标普500指数三连涨，英伟达等芯片股表现强劲；10年期美债收益率重返5%；波斯湾油轮遇袭事件不断增加，原油期货大涨近5%。 伯克希尔、哈撒韦公司宣布，公司名誉董事长巴菲特已于今日平静离世，终年96岁。 黄仁勋国会闭门作证前声明：否认泄露英伟达机密，称开放模型对美国AI领导地位至关重要。 报道：特朗普考虑让美国政府入股英伟达。 美国11月ISM制造业指数录得55.4，高于预期。",
+     "url": "https://wallstreetcn.com/livenews/3208982",
+     "category": "commodity",
+     "category_zh": "商品",
+     "category_en": "Commodities",
+     "time": "07:30",
+     "title_en": "Wall Street Journal Breakfast | December 2, 2026.",
+     "body_en": "Tech stocks drove the S&P 500 Index to a three-day winning streak, with chip stocks such as Nvidia performing strongly. The 10-year U.S. Treasury yield returned to 5%. The number of attacks on oil tankers in the Persian Gulf continues to rise, and crude oil futures surged nearly 5%. Berkshire Hathaway announced that its Honorary Chairman, Warren Buffett, passed away peacefully today at the age of 96. Statement by Jensen Huang before his closed-door testimony to Congress: He denied leaking Nvidia secrets and said that open models are crucial to U.S. leadership in AI. Report: Trump is considering having the U.S. government take a stake in Nvidia. The U.S. ISM Manufacturing PMI for November came in at 55.4, higher than expected.",
+     "id": "wscn-3208982"
+    },
+    {
+     "ts": 1796230053,
+     "source": "华尔街见闻",
+     "title_zh": "美国参议院Warren等人就委内瑞拉资金问题致信美联储、花旗银行、摩根大通、",
+     "body_zh": "美国参议院Warren等人就委内瑞拉资金问题致信美联储、花旗银行、摩根大通、Erebor。 要求他们在12月15日之前回复。",
+     "url": "https://wallstreetcn.com/livenews/3209552",
+     "category": "us_market",
+     "category_zh": "美股",
+     "category_en": "US Markets",
+     "time": "00:47",
+     "title_en": "U.S. Senator Warren and others wrote to the Federal Reserve, Citibank, and JPMorgan Chase regarding Venezuelan funds.",
+     "body_en": "U.S. Senator Warren and others wrote to the Federal Reserve, Citibank, JPMorgan Chase, and Erebor regarding the issue of Venezuelan funds. They were asked to respond by December 15.",
+     "id": "wscn-3209552"
+    },
+    {
+     "ts": 1796223847,
+     "source": "华尔街见闻",
+     "title_zh": "欧洲央行首席经济学家Lane",
+     "body_zh": "收益率上涨体现出诸多主要的全球因素。 这会加大（债券发行）需求所面临的逆风。 长期收益率已大幅上升。长期限溢价上升对我们的政策利率产生何种影响，取决于这种上升是否具有持续性，以及其对中期通胀前景的影响。 与2024年相比，均衡实际利率（R*）的上升只能解释远期实际利率涨幅中的一小部分。 迄今为止的证据主要指向期限溢价上升，而非通胀预期脱锚。",
+     "url": "https://wallstreetcn.com/livenews/3209503",
+     "category": "hk_market",
+     "category_zh": "港股",
+     "category_en": "HK Markets",
+     "time": "23:04",
+     "title_en": "ECB Chief Economist Lane.",
+     "body_en": "The rise in yields reflects a number of key global factors. This will intensify the headwinds facing demand (for bond issuance). Long-term yields have risen significantly. The impact of rising term premiums on our policy rates depends on whether this rise is sustained and how it affects the medium-term inflation outlook. Compared to 2024, the rise in the equilibrium real interest rate (R*) can only explain a small portion of the increase in forward real interest rates. The evidence so far points primarily to a rise in the term premium, rather than to unanchored inflation expectations.",
+     "id": "wscn-3209503"
+    },
+    {
+     "ts": 1796229252,
+     "source": "华尔街见闻",
+     "title_zh": "本田取消美国计划后，将目光转向印度以推动电动汽车业务增长",
+     "body_zh": "本田印度负责人表示，该公司计划将其首款印度制造的电动汽车出口至亚洲（包括日本）和欧洲，这凸显了印度市场对这家日本汽车制造商日益增长的重要性。 周三在新德里推出的Alpha SUV，距本田放弃其美国电动汽车计划并因此蒙受157亿美元损失已过去数月，这导致该公司出现了70年来首次年度亏损。",
+     "url": "https://wallstreetcn.com/livenews/3209549",
+     "category": "us_market",
+     "category_zh": "美股",
+     "category_en": "US Markets",
+     "time": "00:34",
+     "title_en": "After canceling its U.S. plans, Honda turns its attention to India to drive growth in its electric vehicle business.",
+     "body_en": "Honda India's head stated that the company plans to export its first India-made electric vehicle to Asia (including Japan) and Europe, underscoring the growing importance of the Indian market for the Japanese automaker. The Alpha SUV, unveiled in New Delhi on Wednesday, comes months after Honda abandoned its U.S. electric vehicle program, resulting in a $15.7 billion loss and the company's first annual loss in 70 years.",
+     "id": "wscn-3209549"
+    },
+    {
+     "ts": 1796229116,
+     "source": "华尔街见闻",
+     "title_zh": "美国财政部拍卖四个月期国债，得标利率4.315%，投标倍数2.9",
+     "body_zh": "美国财政部拍卖四个月期国债，得标利率4.315%，投标倍数2.9",
+     "url": "https://wallstreetcn.com/livenews/3209548",
+     "category": "us_market",
+     "category_zh": "美股",
+     "category_en": "US Markets",
+     "time": "00:31",
+     "title_en": "The U.S. Treasury auctioned four-month Treasury bills with a winning interest rate of 4.315% and a bid-to-cover ratio of 2.9.",
+     "body_en": "The U.S. Treasury auctioned four-month Treasury bills with a winning interest rate of 4.315% and a bid-to-cover ratio of 2.9.",
+     "id": "wscn-3209548"
+    },
+    {
+     "ts": 1796213799,
+     "source": "华尔街见闻",
+     "title_zh": "近40亿股权作价入局！财通证券出手，参与省级AMC战略重组",
+     "body_zh": "财通证券全资子公司财通创新，计划以约218万元现金及作价近40亿元的股权，参与浙江省级AMC的战略重组。 根据12月2日的公告，财通证券董事会同意财通创新参与浙江省浙商资产管理股份有限公司(简称“浙商资产”)战略重组。该事项尚需通过12月17日的股东会审核。",
+     "url": "https://wallstreetcn.com/livenews/3209394",
+     "category": "bond",
+     "category_zh": "债券",
+     "category_en": "Bonds",
+     "time": "20:16",
+     "title_en": "Nearly 4 billion yuan in equity valued for entry! Caitong Securities steps in, participating in the strategic restructuring of a provincial AMC.",
+     "body_en": "Caitong Innovation, a wholly-owned subsidiary of Caitong Securities, plans to participate in the strategic restructuring of Zhejiang's provincial AMC with approximately RMB 2.18 million in cash and equity valued at nearly RMB 4 billion. According to the announcement on December 2, the Board of Directors of Caitong Securities approved Caitong Innovation's participation in the strategic restructuring of Zhejiang Zheshang Asset Management Co., Ltd. (referred to as \"Zheshang Assets\"). This matter still needs to be approved by the shareholders' meeting on December 17.",
+     "id": "wscn-3209394"
+    },
+    {
+     "ts": 1796225411,
+     "source": "华尔街见闻",
+     "title_zh": "美国SPR创1982年8月以来新低",
+     "body_zh": "美国能源信息署（EIA）：美国上周EIA原油库存增加329万桶，彭博用户预计增加88.8万桶、分析师预期增加70.740万桶，之前一周增加110.9万桶。 美国原油库存升至4.22亿桶以上，创近两个月来最高水平。尽管周度原油出口量和炼油厂加工量均有所上升（其中墨西哥湾沿岸的炼油厂加工量创新高），但在原油产量持续创纪录的推动下，库存依然录得增长。",
+     "url": "https://wallstreetcn.com/livenews/3209523",
+     "category": "a_share",
+     "category_zh": "A股",
+     "category_en": "A-Shares",
+     "time": "23:30",
+     "title_en": "U.S. SPR Hits New Low Since August 1982.",
+     "body_en": "U.S. Energy Information Administration (EIA): U.S. EIA crude oil inventories increased by 3.29 million barrels last week, compared to an expected increase of 888,000 barrels by Bloomberg users and 707,400 barrels by analysts, following an increase of 1.109 million barrels the previous week. U.S. crude oil inventories rose to over 422 million barrels, the highest level in nearly two months. Although weekly crude oil exports and refinery throughput both increased (with refinery throughput on the Gulf Coast reaching a new high), inventories still rose, driven by continued record crude oil production.",
+     "id": "wscn-3209523"
+    },
+    {
+     "ts": 1796221872,
+     "source": "华尔街见闻",
+     "title_zh": "美股开盘：纳斯达克100指数跌0.5%，半导体指数跌1.6%",
+     "body_zh": "标普500指数低开13.52点，跌幅0.18%，报7390.68点； 道琼斯工业平均指数高开16.76点，涨幅0.03%，报50952.09点； 纳斯达克综合指数低开118.57点，跌幅0.48%，报24681.47点。 美股盘初，英伟达跌2.1%，闪迪、Anthropic、CoreWeave、Nebius、希捷科技、西部数据、AMD、英特尔等至多跌5.2%。",
+     "url": "https://wallstreetcn.com/livenews/3209484",
+     "category": "a_share",
+     "category_zh": "A股",
+     "category_en": "A-Shares",
+     "time": "22:31",
+     "title_en": "U.S. Stock Market Opens: Nasdaq 100 Index Falls 0.5%, Semiconductor Index Drops 1.6%.",
+     "body_en": "The S&P 500 Index opened lower by 13.52 points, down 0.18%, at 7390.68 points; the Dow Jones Industrial Average opened higher by 16.76 points, up 0.03%, at 50952.09 points; the Nasdaq Composite Index opened lower by 118.57 points, down 0.48%, at 24681.47 points. At the open of U.S. stock markets, Nvidia fell 2.1%, while SanDisk, Anthropic, CoreWeave, Nebius, Seagate Technology, Western Digital, AMD, Intel, and others fell by up to 5.2%.",
+     "id": "wscn-3209484"
+    },
+    {
+     "ts": 1796225401,
+     "source": "华尔街见闻",
+     "title_zh": "美国11月27日当周EIA库欣地区原油库存变动 -59万桶，前值 -53.4万桶",
+     "body_zh": "美国11月27日当周EIA库欣地区原油库存变动 -59万桶，前值 -53.4万桶",
+     "url": "https://wallstreetcn.com/livenews/3209518",
+     "category": "commodity",
+     "category_zh": "商品",
+     "category_en": "Commodities",
+     "time": "23:30",
+     "title_en": "EIA Cushing crude oil inventory change for the week ending November 27 in the United States: -590,000 barrels, previous: -534,000 barrels.",
+     "body_en": "EIA Cushing crude oil inventory change for the week ending November 27 in the United States: -590,000 barrels, previous: -534,000 barrels.",
+     "id": "wscn-3209518"
+    },
+    {
+     "ts": 1796223624,
+     "source": "华尔街见闻",
+     "title_zh": "俄罗斯启动新的北极铂族金属项目",
+     "body_zh": "据报道，俄罗斯总统普京周三通过视频连线启动了俄罗斯铂业（Russian Platinum）位于北极的切尔诺戈尔斯克（Chernogorskoye）铂族金属项目一期工程。由于西方制裁阻碍了设备获取，该项目的启动被推迟了数年。该项目一期设计年处理矿石700-900万吨，生产25万吨铜镍精矿。俄罗斯铂业计划将这些精矿供应给全球最大钯生产商、俄罗斯金属巨头诺里尔斯克镍业（Nornickel）。",
+     "url": "https://wallstreetcn.com/livenews/3209501",
+     "category": "commodity",
+     "category_zh": "商品",
+     "category_en": "Commodities",
+     "time": "23:00",
+     "title_en": "Russia launches new Arctic platinum group metals project.",
+     "body_en": "Russian President Vladimir Putin reportedly launched the first phase of Russian Platinum's Chernogorskoye platinum group metals project in the Arctic via video link on Wednesday. The project's launch was delayed by several years due to Western sanctions that hindered the acquisition of equipment. The first phase of the project is designed to process 7–9 million tons of ore annually and produce 250,000 tons of copper-nickel concentrate. Russian Platinum plans to supply these concentrates to Nornickel, the world's largest palladium producer and Russian metals giant.",
+     "id": "wscn-3209501"
+    },
+    {
+     "ts": 1796223154,
+     "source": "华尔街见闻",
+     "title_zh": "通用汽车计划2030年前在南美推出30款新车",
+     "body_zh": "通用汽车（GM）在声明中透露，这项新计划涵盖全新车型以及外观设计与发动机技术的升级。 此举旨在提升竞争力，满足日益多元化的市场需求，而电动化是核心驱动力之一。 这一布局得益于今年（2026年）以来该地区销量约15%的增长，其中巴西市场起到了关键作用。 纯电跨界掀背车“雪佛兰 JOY EV”是已进入深度研发阶段的项目之一，预计将于2027年正式发布。",
+     "url": "https://wallstreetcn.com/livenews/3209496",
+     "category": "a_share",
+     "category_zh": "A股",
+     "category_en": "A-Shares",
+     "time": "22:52",
+     "title_en": "General Motors plans to launch 30 new vehicles in South America by 2030.",
+     "body_en": "In a statement, General Motors (GM) revealed that this new plan covers new models as well as upgrades to exterior design and engine technology. This move aims to enhance competitiveness and meet increasingly diverse market demands, with electrification being one of the core driving forces. This strategy has benefited from an approximately 15% increase in sales in the region since the beginning of this year (2026), with the Brazilian market playing a key role. The all-electric crossover hatchback \"Chevrolet JOY EV\" is one of the projects that has entered the advanced R&D phase and is expected to be officially launched in 2027.",
+     "id": "wscn-3209496"
+    }
+   ],
+   "story": {
+    "id": "fisher-scuttlebutt",
+    "name_zh": "菲利普·费雪",
+    "name_en": "Philip Fisher",
+    "era": "1950s · 美国加州",
+    "title_zh": "不读财报的调研法：去和对手闲聊",
+    "title_en": "The Scuttlebutt Method",
+    "body_zh": "费雪调研公司有个怪招：不急着看报表，先去闲聊。找离职员工、供应商、同行工程师，一家公司的真实成色就浮出来了。他管这叫闲聊法，靠它拿了摩托罗拉十多年。",
+    "body_en": "Philip Fisher had an odd way to research a company. Before reading reports, he went out and chatted. Former employees, salesmen, suppliers, rival engineers. From these talks, the truth surfaced. He called it the scuttlebutt method.",
+    "lines": [
+     {
+      "k": "narr",
+      "who": "Narrator",
+      "g": "N",
+      "en": "California, nineteen fifty. While other analysts read annual reports, Philip Fisher does something strange. He goes out for coffee, and small talk.",
+      "zh": "加州，1950 年。别的分析师在读年报，菲利普·费雪却在干一件怪事：出门喝咖啡、闲聊。"
+     },
+     {
+      "k": "dial",
+      "who": "Fisher",
+      "g": "M2",
+      "en": "You used to work at their plant. Was the new product real quality, or just a good story?",
+      "zh": "你以前在他们的厂里干过。新品是真有实力，还是故事讲得好？"
+     },
+     {
+      "k": "dial",
+      "who": "Ex-employee",
+      "g": "F",
+      "en": "Honestly? The lab is serious. But the boss loses his temper, and good people keep leaving.",
+      "zh": "说实话？实验室是认真的。但老板脾气大，能干的人一直在走。"
+     },
+     {
+      "k": "dial",
+      "who": "Fisher",
+      "g": "M2",
+      "en": "And the competitors say the same thing, from the other side. Now the picture is complete.",
+      "zh": "竞争对手从另一头说出来的，也是同样的话。拼图这就完整了。"
+     },
+     {
+      "k": "narr",
+      "who": "Narrator",
+      "g": "N",
+      "en": "He called it the scuttlebutt method. It led him to hold Motorola for decades. His advice shaped Buffett too. If it is a wonderful company, almost never sell.",
+      "zh": "他管这叫闲聊法。靠它，他拿住了摩托罗拉十多年。这条建议也影响了巴菲特：真正的好公司，几乎永远别卖。"
+     }
+    ]
+   },
+   "joke": {
+    "id": "einstein-compound",
+    "tag_zh": "传说的第八大奇迹",
+    "tag_en": "The Legendary Eighth Wonder",
+    "title_zh": "爱因斯坦说复利是第八大奇迹？",
+    "title_en": "Did Einstein Call Compounding the Eighth Wonder?",
+    "body_zh": "据说爱因斯坦讲过：复利是世界第八大奇迹，懂的人赚它，不懂的人付它。这句话他大概率没说过，却成了金融圈流传最广的名言。真假不重要，道理是真的：时间+利率，是普通人和财富之间最诚实的一条路。反过来也一样，利滚利的债，也会按同样的数学惩罚不守纪律的人。",
+    "body_en": "People say Einstein once called compound interest the eighth wonder of the world. Those who understand it earn it. Those who do not, pay it. He probably never said it. But the quote refuses to die, because the math is real. Time, plus a steady rate, is the most honest road to wealth for ordinary people. And the road works both ways. Debt compounds too, with the same mathematics, punishing those who break their rules."
+   },
+   "story_audio": {
+    "file": "story.mp3",
+    "segments": [
+     {
+      "start": 0.25,
+      "dur": 14.275,
+      "k": "narr",
+      "who": "Narrator",
+      "g": "N"
+     },
+     {
+      "start": 15.075,
+      "dur": 6.58,
+      "k": "dial",
+      "who": "Fisher",
+      "g": "M2"
+     },
+     {
+      "start": 22.205,
+      "dur": 6.305,
+      "k": "dial",
+      "who": "Ex-employee",
+      "g": "F"
+     },
+     {
+      "start": 29.06,
+      "dur": 6.068,
+      "k": "dial",
+      "who": "Fisher",
+      "g": "M2"
+     },
+     {
+      "start": 35.678,
+      "dur": 14.776,
+      "k": "narr",
+      "who": "Narrator",
+      "g": "N"
+     }
+    ]
+   },
+   "audio_ready": true,
+   "voice_plan": "intro-michael+items-michael-heart-alt-v2",
+   "audio_hashes": {
+    "intro.mp3": "3706c9ec4bd3",
+    "item-00.mp3": "b2db9da41d67",
+    "item-01.mp3": "654d97eb08aa",
+    "item-02.mp3": "ba472e41488b",
+    "item-03.mp3": "accc32059459",
+    "item-04.mp3": "e11f765e55d5",
+    "item-05.mp3": "cd04ce547c5b",
+    "item-06.mp3": "d1ede15a9e40",
+    "item-07.mp3": "f9db54e85679",
+    "item-08.mp3": "768731ddcfb2",
+    "item-09.mp3": "65b69496692e",
+    "item-10.mp3": "6517061fbb4b",
+    "item-11.mp3": "29c3872b1962",
+    "item-12.mp3": "be21dbe4aa96",
+    "item-13.mp3": "ec6dd29604cb",
+    "item-14.mp3": "921c8050157b",
+    "item-15.mp3": "82d5ccc19925",
+    "item-16.mp3": "3b44db09d608",
+    "item-17.mp3": "faf6391cae78",
+    "story.mp3": "7ecce05fb0f0",
+    "joke.mp3": "4fcd6996e863"
+   },
+   "story_plan": "storycast-v1(N-fable,M-adam,M2-michael,F-bella,F2-nicole,F3-heart)",
+   "broadcast": {
+    "file": "broadcast.mp3",
+    "segments": [
+     {
+      "file": "intro.mp3",
+      "start": 0.0,
+      "dur": 8.374
+     },
+     {
+      "file": "item-00.mp3",
+      "start": 9.274,
+      "dur": 66.937
+     },
+     {
+      "file": "item-01.mp3",
+      "start": 77.111,
+      "dur": 27.722
+     },
+     {
+      "file": "item-02.mp3",
+      "start": 105.733,
+      "dur": 29.343
+     },
+     {
+      "file": "item-03.mp3",
+      "start": 135.977,
+      "dur": 56.684
+     },
+     {
+      "file": "item-04.mp3",
+      "start": 193.561,
+      "dur": 22.789
+     },
+     {
+      "file": "item-05.mp3",
+      "start": 217.25,
+      "dur": 24.264
+     },
+     {
+      "file": "item-06.mp3",
+      "start": 242.414,
+      "dur": 57.054
+     },
+     {
+      "file": "item-07.mp3",
+      "start": 300.368,
+      "dur": 59.532
+     },
+     {
+      "file": "item-08.mp3",
+      "start": 360.8,
+      "dur": 25.791
+     },
+     {
+      "file": "item-09.mp3",
+      "start": 387.491,
+      "dur": 42.015
+     },
+     {
+      "file": "item-10.mp3",
+      "start": 430.407,
+      "dur": 42.259
+     },
+     {
+      "file": "item-11.mp3",
+      "start": 473.566,
+      "dur": 20.756
+     },
+     {
+      "file": "item-12.mp3",
+      "start": 495.222,
+      "dur": 54.498
+     },
+     {
+      "file": "item-13.mp3",
+      "start": 550.62,
+      "dur": 53.265
+     },
+     {
+      "file": "item-14.mp3",
+      "start": 604.785,
+      "dur": 69.497
+     },
+     {
+      "file": "item-15.mp3",
+      "start": 675.182,
+      "dur": 31.088
+     },
+     {
+      "file": "item-16.mp3",
+      "start": 707.17,
+      "dur": 46.535
+     },
+     {
+      "file": "item-17.mp3",
+      "start": 754.605,
+      "dur": 50.415
+     }
+    ]
+   }
+  },
   {
    "date": "2026-12-01",
    "weekday_en": "Tuesday",
@@ -3341,562 +3883,6 @@ window.__BRIEF__ = {
       "file": "item-17.mp3",
       "start": 974.359,
       "dur": 44.836
-     }
-    ]
-   }
-  },
-  {
-   "date": "2026-11-25",
-   "weekday_en": "Wednesday",
-   "weekday_zh": "周三",
-   "generated_at": "2026-11-25 07:39",
-   "lead_en": "",
-   "lead_zh": "",
-   "indices": [
-    {
-     "name_zh": "上证指数",
-     "name_en": "SSE Composite",
-     "market": "CN",
-     "value": 3548.37,
-     "chg_pct": 0.27
-    },
-    {
-     "name_zh": "深证成指",
-     "name_en": "SZSE Component",
-     "market": "CN",
-     "value": 10423.6,
-     "chg_pct": -0.29
-    },
-    {
-     "name_zh": "创业板指",
-     "name_en": "ChiNext",
-     "market": "CN",
-     "value": 2278.99,
-     "chg_pct": -0.05
-    },
-    {
-     "name_zh": "科创50",
-     "name_en": "STAR 50",
-     "market": "CN",
-     "value": 1250.09,
-     "chg_pct": 1.81
-    },
-    {
-     "name_zh": "恒生指数",
-     "name_en": "Hang Seng",
-     "market": "HK",
-     "value": 22219.65,
-     "chg_pct": -0.73
-    },
-    {
-     "name_zh": "道琼斯",
-     "name_en": "Dow Jones",
-     "market": "US",
-     "value": 50018.7,
-     "chg_pct": 0.85
-    },
-    {
-     "name_zh": "纳斯达克",
-     "name_en": "Nasdaq",
-     "market": "US",
-     "value": 23733.54,
-     "chg_pct": -1.48
-    },
-    {
-     "name_zh": "标普500",
-     "name_en": "S&P 500",
-     "market": "US",
-     "value": 7201.09,
-     "chg_pct": -0.5
-    }
-   ],
-   "items": [
-    {
-     "ts": 1795562135,
-     "source": "华尔街见闻",
-     "title_zh": "华尔街见闻早餐 | 2026年11月25日",
-     "body_zh": "AI交易疑虑未消，芯片股领跌纳指，道指涨0.8%，Anthropic破发，金属普跌。 黄仁勋复职后首场全员会道歉、承认违反英伟达行为准则，仍拒绝传统接班人计划。 Anthropic破发一度大跌14%，创始人套现逾5.6亿美元。 戴尔将全年AI优化服务器营收指引由740亿美元上调至780亿美元，三季度AI服务器订单积压1323亿美元，股价盘后涨4%。",
-     "url": "https://wallstreetcn.com/livenews/3205278",
-     "category": "macro",
-     "category_zh": "宏观",
-     "category_en": "Macro",
-     "time": "07:15",
-     "title_en": "Wall Street Journal Breakfast | November 25, 2026.",
-     "body_en": "Concerns over AI trading persist, with chip stocks leading the decline in the Nasdaq. The Dow Jones rose 0.8%, Anthropic's share price fell below its IPO price, and metals generally declined. At his first all-hands meeting since his reinstatement, Jensen Huang apologized and admitted to violating Nvidia's Code of Conduct, but still rejected the traditional succession plan. Anthropic's share price fell as much as 14% below its IPO price, and its founders cashed out over $560 million. Dell raised its full-year revenue guidance for AI-optimized servers from $74 billion to $78 billion. The backlog of AI server orders in the third quarter amounted to $132.3 billion, and the share price rose 4% after the bell.",
-     "id": "wscn-3205278"
-    },
-    {
-     "ts": 1795550976,
-     "source": "华尔街见闻",
-     "title_zh": "美联储10月贴现利率会议纪要：8家地方联储建议上调贴现利率",
-     "body_zh": "美联储当地时间周二公布的贴现利率会议纪要显示，在10月联邦公开市场委员会（FOMC）会议前，12家地方联储中有8家董事会曾建议将贴现率从4%上调至4.25%，涉及波士顿、克利夫兰、芝加哥、圣路易斯、明尼阿波利斯、里士满、堪萨斯城和达拉斯联储。其中，里士满、堪萨斯城和达拉斯联储董事会最初于10月8日支持维持利率不变，但在10月22日转而支持加息。美联储理事会最终两度批准维持贴现率在4%。",
-     "url": "https://wallstreetcn.com/livenews/3205202",
-     "category": "hk_market",
-     "category_zh": "港股",
-     "category_en": "HK Markets",
-     "time": "04:09",
-     "title_en": "Federal Reserve October Discount Rate Meeting Minutes: Eight Regional Fed Banks Recommend Raising the Discount Rate.",
-     "body_en": "The Federal Reserve's discount rate meeting minutes, released on Tuesday local time, showed that prior to the October Federal Open Market Committee (FOMC) meeting, the boards of directors of 8 out of 12 regional Federal Reserve Banks had recommended raising the discount rate from 4% to 4.25%. These included the Federal Reserve Banks of Boston, Cleveland, Chicago, St. Louis, Minneapolis, Richmond, Kansas City, and Dallas. Among them, the boards of the Federal Reserve Banks of Richmond, Kansas City, and Dallas initially supported keeping interest rates unchanged on October 8, but then shifted to supporting a rate hike on October 22. The Federal Reserve Board ultimately approved keeping the discount rate at 4% on two occasions.",
-     "id": "wscn-3205202"
-    },
-    {
-     "ts": 1795560998,
-     "source": "新浪财经",
-     "title_zh": "11月25日隔夜要闻：美股涨跌不一 科技股下跌提振避险需求 油价上涨 铜价走低 金价下挫",
-     "body_zh": "市场 11月25日收盘：美股涨跌不一 芯片板块重挫 英伟达跌近6% Anthropic跌破IPO发行价 11月25日热门中概股涨跌不一，哔哩哔哩涨1.93%，台积电跌3...",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-25/doc-inizwwnr1891351.shtml",
-     "category": "macro",
-     "category_zh": "宏观",
-     "category_en": "Macro",
-     "time": "06:56",
-     "title_en": "November 25 Overnight Headlines: U.S. stocks mixed, tech stocks decline, boosting safe-haven demand; oil prices rise, copper prices fall, gold prices drop.",
-     "body_en": "Market close on November 25: U.S. stocks were mixed, with the chip sector taking a heavy hit. Nvidia fell nearly 6%, and Anthropic fell below its IPO price. On November 25, popular Chinese ADRs were mixed, with Bilibili rising 1.93% and TSMC falling 3...",
-     "id": "sina-comos:nizwwnr1891351"
-    },
-    {
-     "ts": 1795559910,
-     "source": "新浪财经",
-     "title_zh": "受AI需求强劲推动，戴尔财报超预期并宣布250亿美元股票回购计划",
-     "body_zh": "戴尔科技（Dell Technologies）周二公布的第三财季业绩在营收和盈利两方面均超越华尔街预期，同时发布了强劲的第四财季业绩指引。财报公布后，戴尔股价在盘后交易中走高。",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-25/doc-inizwwnp9655738.shtml",
-     "category": "macro",
-     "category_zh": "宏观",
-     "category_en": "Macro",
-     "time": "06:38",
-     "title_en": "Driven by strong demand for AI, Dell's financial report exceeded expectations, and the company announced a $25 billion share buyback plan.",
-     "body_en": "Dell Technologies' third-quarter results, announced on Tuesday, exceeded Wall Street's expectations in both revenue and earnings, and the company also issued strong guidance for its fourth quarter. Following the release of the financial report, Dell's share price rose in after-hours trading.",
-     "id": "sina-comos:nizwwnp9655738"
-    },
-    {
-     "ts": 1795560856,
-     "source": "华尔街见闻",
-     "title_zh": "四季度以来A股回购增持计划金额接近千亿元，注销式回购渐成常态",
-     "body_zh": "A股上市公司回购与重要股东增持持续升温。同花顺iFinD数据显示，四季度以来，以董事会预案公告日计，共新增回购计划303单，拟回购金额合计约725亿元（以金额上限计算）；新增重要股东增持242单，拟增持金额合计约234亿元（以金额上限计算）。数据显示，进入11月份，A股公司注销式回购热度不减，披露注销式回购计划的公司已达46家次，拟回购金额合计约97亿元（以金额上限计算）。（证券日报）",
-     "url": "https://wallstreetcn.com/livenews/3205268",
-     "category": "macro",
-     "category_zh": "宏观",
-     "category_en": "Macro",
-     "time": "06:54",
-     "title_en": "Since the fourth quarter, the amount of A-share buyback and increase in holdings plans has approached RMB 100 billion, and cancellation-type share buybacks have gradually become the norm.",
-     "body_en": "Share buybacks by A-share listed companies and increased holdings by major shareholders continue to gain momentum. According to data from Tonghuashun iFinD, since the fourth quarter, based on the announcement date of the board of directors' proposal, a total of 303 new share buyback plans have been added, with a total proposed share buyback amount of approximately RMB 72.5 billion (calculated based on the maximum amount); 242 new instances of major shareholders increasing their holdings have been added, with a total proposed increase in holdings of approximately RMB 23.4 billion (calculated based on the maximum amount). Data shows that as of November, the popularity of cancellation-type share buybacks by A-share companies has not waned. A total of 46 companies have disclosed cancellation-type share buyback plans, with a total proposed buyback amount of approximately RMB 9.7 billion (calculated based on the maximum amount). (Securities Daily).",
-     "id": "wscn-3205268"
-    },
-    {
-     "ts": 1795561039,
-     "source": "华尔街见闻",
-     "title_zh": "亚德诺半导体公司（ADI）收跌17.37%，领跌纳斯达克100指数的成分股",
-     "body_zh": "最新业绩报告显示，该公司第四财季营收43.7亿美元，分析师预期43.2亿美元。 第四财季调整后每股收益（EPS）为4.06美元，分析师预期3.89美元。 预计第一财季营收42.5亿-45.5亿美元，分析师预期43.6亿美元。 预计第一财季调整后EPS为3.62-4.02美元，分析师预期3.88美元。",
-     "url": "https://wallstreetcn.com/livenews/3205271",
-     "category": "us_market",
-     "category_zh": "美股",
-     "category_en": "US Markets",
-     "time": "06:57",
-     "title_en": "Analog Devices, Inc. (ADI) closed down 17.37%, leading the decline among the Nasdaq 100 Index constituents.",
-     "body_en": "The latest earnings report shows that the company's revenue for the fourth fiscal quarter was $4.37 billion, compared to analysts' expectation of $4.32 billion. Adjusted earnings per share (EPS) for the fourth fiscal quarter was $4.06, compared to analysts' expectation of $3.89. Revenue for the first fiscal quarter is projected to be between $4.25 billion and $4.55 billion, while analysts anticipate $4.36 billion. Adjusted EPS for the first fiscal quarter is expected to be $3.62–$4.02, compared to analysts' expectation of $3.88.",
-     "id": "wscn-3205271"
-    },
-    {
-     "ts": 1795524284,
-     "source": "华尔街见闻",
-     "title_zh": "工商银行：截至目前回购增持贷款合同签订金额近1800亿元",
-     "body_zh": "自中国工商银行获悉，截至目前，工商银行已为超两百家上市公司提供股票回购增持贷款服务，回购增持贷款合同签订金额近1800亿元。（上证报）",
-     "url": "https://wallstreetcn.com/livenews/3205028",
-     "category": "a_share",
-     "category_zh": "A股",
-     "category_en": "A-Shares",
-     "time": "20:44",
-     "title_en": "Industrial and Commercial Bank of China: As of now, the amount of share buyback increase loan contracts signed is nearly RMB 180 billion.",
-     "body_en": "According to information from the Industrial and Commercial Bank of China (ICBC), as of now, ICBC has provided share buyback increase loan services to over 200 listed companies, with the signed amount of share buyback increase loan contracts reaching nearly 180 billion yuan. (Shanghai Securities News).",
-     "id": "wscn-3205028"
-    },
-    {
-     "ts": 1795556926,
-     "source": "华尔街见闻",
-     "title_zh": "周二（11月24日）纽约尾盘，现货黄金跌2.23%，报3553.67美元/盎司",
-     "body_zh": "现货白银跌5.12%，报40.8717美元/盎司。 COMEX铜期货跌4.19%，报5.4825美元/磅。 在美股时段交易的费城金银指数收跌1.86%，原材料指数收跌0.11%，金属与矿业指数收跌2.85%。 在全球市场全天交易的纽约证交所ARCA金矿开采商指数跌1.36%，报2051.66点。",
-     "url": "https://wallstreetcn.com/livenews/3205243",
-     "category": "a_share",
-     "category_zh": "A股",
-     "category_en": "A-Shares",
-     "time": "05:48",
-     "title_en": "At the close of trading in New York on Tuesday (November 24), spot gold fell by 2.23% to $3,553.67 per ounce.",
-     "body_en": "Spot silver fell by 5.12% to $40.8717/oz. COMEX copper futures fell by 4.19% to $5.4825/lb. During U.S. trading hours, the Philadelphia Gold and Silver Index closed down 1.86%, the Raw Materials Index closed down 0.11%, and the Metals and Mining Index closed down 2.85%. The NYSE ARCA Gold Miners Index, which trades throughout the day in global markets, fell 1.36% to 2051.66 points.",
-     "id": "wscn-3205243"
-    },
-    {
-     "ts": 1795556555,
-     "source": "华尔街见闻",
-     "title_zh": "标普500指数的11个板块中，保健板块收涨2.88%，日用消费品、公用事业、",
-     "body_zh": "标普500指数的11个板块中，保健板块收涨2.88%，日用消费品、公用事业、房地产板块至多涨1.73%，电信板块跌0.46%，工业板块跌0.51%，信息技术/科技板块跌2.77%。",
-     "url": "https://wallstreetcn.com/livenews/3205239",
-     "category": "a_share",
-     "category_zh": "A股",
-     "category_en": "A-Shares",
-     "time": "05:42",
-     "title_en": "Among the 11 sectors of the S&P 500 Index, the healthcare sector closed up 2.88%, while consumer staples, utilities,.",
-     "body_en": "Among the 11 sectors of the S&P 500 Index, the healthcare sector rose by 2.88%, the consumer staples, utilities, and real estate sectors rose by up to 1.73%, the telecommunications sector fell by 0.46%, the industrials sector fell by 0.51%, and the information technology/tech sector fell by 2.77%.",
-     "id": "wscn-3205239"
-    },
-    {
-     "ts": 1795530682,
-     "source": "华尔街见闻",
-     "title_zh": "美股开盘：Anthropic破发，纳斯达克100指数跌1.7%，半导体指数跌4.3%",
-     "body_zh": "美股盘初，英伟达跌5.4%，Anthropic跌5.9%、最低至80.64美元——跌破上周美国IPO发行价83美元，美光、闪迪、AMD、SK海力士ADR、英特尔、希捷科技、Lumentum、CoreWeave、Nebius集团等至多跌约5.8%。 惠与（HPE）跌13%，创11月5日以来最大盘中跌幅。 Insmed涨14%，创1月份以来盘中新高。 美元树涨7%。",
-     "url": "https://wallstreetcn.com/livenews/3205081",
-     "category": "commodity",
-     "category_zh": "商品",
-     "category_en": "Commodities",
-     "time": "22:31",
-     "title_en": "U.S. Stock Market Opens: Anthropic's IPO Fails, Nasdaq 100 Index Drops 1.7%, Semiconductor Index Falls 4.3%.",
-     "body_en": "At the start of U.S. trading, Nvidia fell 5.4%, Anthropic fell 5.9% to a low of $80.64 — below last week's U.S. IPO price of $83. Micron, SanDisk, AMD, SK Hynix ADR, Intel, Seagate Technology, Lumentum, CoreWeave, Nebius Group, and others fell by up to about 5.8%. Hewlett Packard Enterprise (HPE) fell 13%, marking its largest intraday decline since November 5. Insmed rose 14%, reaching a new intraday high since January. Dollar Tree rose 7%.",
-     "id": "wscn-3205081"
-    },
-    {
-     "ts": 1795538106,
-     "source": "华尔街见闻",
-     "title_zh": "伦铜创3月以来新低，科技股回撤+特朗普关税风险带来双重打击",
-     "body_zh": "LME期铜跌超5.5%，报11775美元，逼近3月23日底部11700美元。",
-     "url": "https://wallstreetcn.com/livenews/3205134",
-     "category": "commodity",
-     "category_zh": "商品",
-     "category_en": "Commodities",
-     "time": "00:35",
-     "title_en": "LME copper hits a new low since March, with a double blow from the pullback in tech stocks and the risk of Trump tariffs.",
-     "body_en": "LME copper futures fell by over 5.5% to $11,775, approaching the low of $11,700 on March 23.",
-     "id": "wscn-3205134"
-    },
-    {
-     "ts": 1795562670,
-     "source": "华尔街见闻",
-     "title_zh": "1000千伏高阻抗特高压变压器研制成功",
-     "body_zh": "近日从中国电科院获悉，我国自主研制的1000千伏高阻抗特高压变压器样机研发成功，一次性通过全部型式试验。这将助力高端输变电装备国产化升级，为新能源大规模并网、特高压网架安全提供关键支撑，对推动特高压输电技术发展和装备产业链升级具有重要意义。（科技日报）",
-     "url": "https://wallstreetcn.com/livenews/3205281",
-     "category": "a_share",
-     "category_zh": "A股",
-     "category_en": "A-Shares",
-     "time": "07:24",
-     "title_en": "Successful Development of 1000 kV High-Impedance Ultra-High Voltage Transformer.",
-     "body_en": "Recently, it was learned from the China Electric Power Research Institute that China's independently developed 1000 kV high-impedance ultra-high-voltage transformer prototype has been successfully developed and has passed all type tests on the first attempt. This will facilitate the localization and upgrading of high-end power transmission and transformation equipment, provide key support for the large-scale grid connection of new energy sources and the safety of ultra-high-voltage grid structures, and is of great significance for promoting the development of ultra-high-voltage power transmission technology and the upgrading of the equipment industry chain. (Science and Technology Daily).",
-     "id": "wscn-3205281"
-    },
-    {
-     "ts": 1795520060,
-     "source": "华尔街见闻",
-     "title_zh": "陈吉宁涉嫌严重违纪违法正接受中央纪委国家监委审查调查",
-     "body_zh": "中央政治局委员、上海市委书记陈吉宁涉嫌严重违纪违法，目前正接受中央纪委国家监委审查调查。（新华社）",
-     "url": "https://wallstreetcn.com/livenews/3205005",
-     "category": "bond",
-     "category_zh": "债券",
-     "category_en": "Bonds",
-     "time": "19:34",
-     "title_en": "Chen Jining is Under Investigation by the Central Commission for Discipline Inspection and the National Supervisory Commission for Suspected Serious Violations of Discipline and the Law.",
-     "body_en": "Chen Jining, a member of the Political Bureau of the CPC Central Committee and Secretary of the CPC Shanghai Municipal Committee, is suspected of serious violations of discipline and the law and is currently under investigation by the CPC Central Commission for Discipline Inspection and the National Supervisory Commission. (Xinhua News Agency).",
-     "id": "wscn-3205005"
-    },
-    {
-     "ts": 1795540370,
-     "source": "华尔街见闻",
-     "title_zh": "报道：继Neomille之后，巴西石油公司将寻求更多玉米乙醇交易",
-     "body_zh": "据知情人士透露，在同意从CerradinhoBio手中收购Neomille 42%的股份后，巴西国有石油公司巴西石油公司（Petrobras）预计将寻求增持玉米乙醇生产商的更多股份。该公司正寻求扩大其在可再生能源领域的布局，并认为此举与生产包括可持续航空燃料（SAF）在内的其他可持续燃料的原料具有协同效应。",
-     "url": "https://wallstreetcn.com/livenews/3205148",
-     "category": "commodity",
-     "category_zh": "商品",
-     "category_en": "Commodities",
-     "time": "01:12",
-     "title_en": "Report: Following Neomille, Petrobras will seek more corn ethanol deals.",
-     "body_en": "According to sources, after agreeing to acquire a 42% stake in Neomille from CerradinhoBio, Brazil's state-owned oil company Petrobras is expected to seek to increase its stake in the corn ethanol producer. The company is seeking to expand its presence in the renewable energy sector and believes that this move will create synergies with the production of feedstocks for other sustainable fuels, including sustainable aviation fuel (SAF).",
-     "id": "wscn-3205148"
-    },
-    {
-     "ts": 1795556479,
-     "source": "华尔街见闻",
-     "title_zh": "周二（11月24日），美股行业ETF多数收涨，生物科技指数ETF收涨5.17",
-     "body_zh": "周二（11月24日），美股行业ETF多数收涨，生物科技指数ETF收涨5.17%，医疗业ETF涨2.95%，能源业ETF涨0.97%，网络股指数ETF收跌1.08%，全球科技股指数ETF跌3.21%，科技行业ETF跌3.26%，半导体 ETF跌7.26%。",
-     "url": "https://wallstreetcn.com/livenews/3205238",
-     "category": "hk_market",
-     "category_zh": "港股",
-     "category_en": "HK Markets",
-     "time": "05:41",
-     "title_en": "On Tuesday (November 24), most U.S. sector ETFs closed higher, with the Biotechnology Index ETF closing up 5.17%.",
-     "body_en": "On Tuesday (November 24), most U.S. sector ETFs closed higher. The Biotechnology Index ETF closed up 5.17%, the Healthcare Sector ETF rose 2.95%, and the Energy Sector ETF rose 0.97%. The Internet Stocks Index ETF closed down 1.08%, the Global Technology Stocks Index ETF fell 3.21%, the Technology Sector ETF fell 3.26%, and the Semiconductor ETF fell 7.26%.",
-     "id": "wscn-3205238"
-    },
-    {
-     "ts": 1795563302,
-     "source": "华尔街见闻",
-     "title_zh": "纳斯达克生物科技指数收涨超5.8%，成分股Tenaya Therapeuti",
-     "body_zh": "纳斯达克生物科技指数收涨超5.8%，成分股Tenaya Therapeutics收涨34.62%，Anavex Life Sciences涨29.99%，Phathom Pharma涨22.36%，Cogent Biosciences涨17.43%表现第四。",
-     "url": "https://wallstreetcn.com/livenews/3205282",
-     "category": "us_market",
-     "category_zh": "美股",
-     "category_en": "US Markets",
-     "time": "07:35",
-     "title_en": "The Nasdaq Biotechnology Index closed up more than 5.8%, with its constituent stock Tenaya Therapeutics.",
-     "body_en": "The Nasdaq Biotechnology Index closed up over 5.8%. Among its constituent stocks, Tenaya Therapeutics closed up 34.62%, Anavex Life Sciences rose 29.99%, Phathom Pharma rose 22.36%, and Cogent Biosciences rose 17.43%, ranking fourth in performance.",
-     "id": "wscn-3205282"
-    },
-    {
-     "ts": 1795559829,
-     "source": "华尔街见闻",
-     "title_zh": "斯泰兰蒂斯Stellantis NV加拿大分部起诉代表加拿大安大略省Bram",
-     "body_zh": "斯泰兰蒂斯Stellantis NV加拿大分部起诉代表加拿大安大略省Brampton闲置工厂工人的工会，指控后者阻挠人们进入该工厂。",
-     "url": "https://wallstreetcn.com/livenews/3205263",
-     "category": "us_market",
-     "category_zh": "美股",
-     "category_en": "US Markets",
-     "time": "06:37",
-     "title_en": "Stellantis NV Canada Division files lawsuit on behalf of Bram, Ontario, Canada.",
-     "body_en": "Stellantis NV's Canadian division has filed a lawsuit against the union representing workers at its idled plant in Brampton, Ontario, Canada, accusing the union of blocking access to the plant.",
-     "id": "wscn-3205263"
-    },
-    {
-     "ts": 1795553351,
-     "source": "华尔街见闻",
-     "title_zh": "拉美货币与股市普遍下跌，哥伦比亚比索领跌",
-     "body_zh": "多数拉丁美洲货币和股市走低，其中哥伦比亚比索领跌，市场对该国财政前景的担忧重创了本币汇率；与此同时，受财政整顿乐观情绪提振，巴西资产有望结束连续三天的跌势。 除哥伦比亚比索外，该地区所有主要货币今年均料将录得大幅年度跌幅，明晟（MSCI）拉美股票基准指数今年累计跌幅预计也将达到5%。 哥伦比亚比索目前跌3%，自今年6月以来首次跌破1美元兑3,600比索大关，恐将连续第五个交易日下跌。",
-     "url": "https://wallstreetcn.com/livenews/3205214",
-     "category": "bond",
-     "category_zh": "债券",
-     "category_en": "Bonds",
-     "time": "04:49",
-     "title_en": "Latin American currencies and stock markets generally declined, with the Colombian peso leading the drop.",
-     "body_en": "Most Latin American currencies and stock markets are down, with the Colombian peso leading the decline. Concerns about the country's fiscal outlook have severely impacted the local currency's exchange rate. Meanwhile, buoyed by optimism over fiscal consolidation, Brazilian assets are expected to end their three-day losing streak. With the exception of the Colombian peso, all major currencies in the region are expected to record significant annual declines this year, and the MSCI Latin America Equity Benchmark Index is also expected to see a cumulative decline of 5% this year. The Colombian peso is currently down 3%, falling below the 3,600 pesos to 1 U.S. dollar mark for the first time since June this year, and is likely to decline for the fifth consecutive trading day.",
-     "id": "wscn-3205214"
-    }
-   ],
-   "story": {
-    "id": "carnegie-telegraph",
-    "name_zh": "安德鲁·卡内基",
-    "name_en": "Andrew Carnegie",
-    "era": "1850s · 美国匹兹堡",
-    "title_zh": "从每周一美元二毛，到钢铁大王",
-    "title_en": "From a Dollar Twenty a Week to Steel",
-    "body_zh": "卡内基十三岁移民美国，第一份工每周挣一美元二毛。当电报信童时，他背下全城商户的名字和脸。二十几岁把全部身家压进钢铁，建成世界最大钢铁厂。晚年捐出九成财产。",
-    "body_en": "Andrew Carnegie arrived in America from Scotland at thirteen. His first job paid one dollar and twenty cents a week. As a messenger boy, he memorized every business in town. In his thirties he bet everything on steel, built the largest steel company in the world, then gave away ninety percent of it.",
-    "lines": [
-     {
-      "k": "narr",
-      "who": "Narrator",
-      "g": "N",
-      "en": "Pittsburgh, eighteen fifty. A thirteen year old Scottish immigrant starts his first job. It pays one dollar and twenty cents a week.",
-      "zh": "匹兹堡，1850 年。一个十三岁的苏格兰移民开始第一份工作，周薪一美元二毛。"
-     },
-     {
-      "k": "dial",
-      "who": "Foreman",
-      "g": "M2",
-      "en": "Boy, the telegraph office needs a messenger. Can you learn the streets?",
-      "zh": "小子，电报局要个信童。你能把街巷记熟吗？"
-     },
-     {
-      "k": "dial",
-      "who": "Carnegie",
-      "g": "M",
-      "en": "I will learn more than the streets, sir. I will learn every business in town, and every face behind the door.",
-      "zh": "先生，我记的不只是街巷。我要记住全城每一家商户，和每扇门后面的每张脸。"
-     },
-     {
-      "k": "narr",
-      "who": "Narrator",
-      "g": "N",
-      "en": "While other boys played, he drilled himself on the telegraph key, and became the fastest ear in the city.",
-      "zh": "别的孩子去玩了，他对着电报机日夜苦练，成了全城收发电报最快的人。"
-     },
-     {
-      "k": "dial",
-      "who": "Carnegie",
-      "g": "M",
-      "en": "Save it, invest it early, and when you find your industry, bet everything on it.",
-      "zh": "把钱存下来，早一点投出去。找到属于自己的行业时，就把全部身家押上去。"
-     },
-     {
-      "k": "narr",
-      "who": "Narrator",
-      "g": "N",
-      "en": "He built the largest steel company in the world. Then he gave ninety percent of it away, with one line for the history books. Dying rich is a disgrace.",
-      "zh": "他建成了世界最大的钢铁公司，然后捐出了九成财产，只留给历史一句话：带着巨富死去，是一种耻辱。"
-     }
-    ]
-   },
-   "joke": {
-    "id": "rothschild-early",
-    "tag_zh": "金融世家心得",
-    "tag_en": "Banking Family Secret",
-    "title_zh": "我是靠卖得太早赚的钱",
-    "title_en": "I Made My Fortune by Selling Too Early",
-    "body_zh": "罗斯柴尔德家族的男爵说过一句反直觉的话：我是靠卖得太早，才赚到钱的。人人都怕卖早了少赚，可他偏偏说卖早是美德。背后的道理是：没人能卖在最高点，总想赚最后一分钱的人，往往连本带利还回去。留给读者一个问题：你手里的盈利，是因为贪心多等了几天，还是因为纪律提前落袋？",
-    "body_en": "Baron Rothschild said something that sounds backwards. I made my fortune by selling too early. Everyone fears selling too soon and missing the top. He called selling early a virtue. The logic is simple. Nobody sells at the exact peak. People who chase the last penny usually return everything, and more. So here is a question worth thinking about. Your last winning trade. Did you hold longer out of greed, or exit early out of discipline?"
-   },
-   "story_audio": {
-    "file": "story.mp3",
-    "segments": [
-     {
-      "start": 0.25,
-      "dur": 11.019,
-      "k": "narr",
-      "who": "Narrator",
-      "g": "N"
-     },
-     {
-      "start": 11.819,
-      "dur": 5.385,
-      "k": "dial",
-      "who": "Foreman",
-      "g": "M2"
-     },
-     {
-      "start": 17.755,
-      "dur": 6.821,
-      "k": "dial",
-      "who": "Carnegie",
-      "g": "M"
-     },
-     {
-      "start": 25.126,
-      "dur": 7.843,
-      "k": "narr",
-      "who": "Narrator",
-      "g": "N"
-     },
-     {
-      "start": 33.519,
-      "dur": 5.397,
-      "k": "dial",
-      "who": "Carnegie",
-      "g": "M"
-     },
-     {
-      "start": 39.466,
-      "dur": 12.449,
-      "k": "narr",
-      "who": "Narrator",
-      "g": "N"
-     }
-    ]
-   },
-   "audio_ready": true,
-   "voice_plan": "intro-michael+items-michael-heart-alt-v2",
-   "audio_hashes": {
-    "intro.mp3": "b21bb40a7b87",
-    "item-00.mp3": "99a1097a4e98",
-    "item-01.mp3": "78e50cfa9738",
-    "item-02.mp3": "36e73e02d357",
-    "item-03.mp3": "e36347f1f94d",
-    "item-04.mp3": "b4af2285b29b",
-    "item-05.mp3": "99ddeeda94e3",
-    "item-06.mp3": "1aaf43608711",
-    "item-07.mp3": "77cde3ab82ac",
-    "item-08.mp3": "cd37236dedf3",
-    "item-09.mp3": "534a29fd2a35",
-    "item-10.mp3": "45a1b6220c45",
-    "item-11.mp3": "6a0e32f5ea10",
-    "item-12.mp3": "523e3ace3816",
-    "item-13.mp3": "3aca2f15725f",
-    "item-14.mp3": "71c7083118fb",
-    "item-15.mp3": "b088d9bd7f94",
-    "item-16.mp3": "e15992cf1a61",
-    "item-17.mp3": "3c042c20d6b2",
-    "story.mp3": "43361d53e05b",
-    "joke.mp3": "45ac90111c46"
-   },
-   "story_plan": "storycast-v1(N-fable,M-adam,M2-michael,F-bella,F2-nicole,F3-heart)",
-   "broadcast": {
-    "file": "broadcast.mp3",
-    "segments": [
-     {
-      "file": "intro.mp3",
-      "start": 0.0,
-      "dur": 8.587
-     },
-     {
-      "file": "item-00.mp3",
-      "start": 9.487,
-      "dur": 64.749
-     },
-     {
-      "file": "item-01.mp3",
-      "start": 75.136,
-      "dur": 60.924
-     },
-     {
-      "file": "item-02.mp3",
-      "start": 136.96,
-      "dur": 39.075
-     },
-     {
-      "file": "item-03.mp3",
-      "start": 176.935,
-      "dur": 27.181
-     },
-     {
-      "file": "item-04.mp3",
-      "start": 205.015,
-      "dur": 87.938
-     },
-     {
-      "file": "item-05.mp3",
-      "start": 293.853,
-      "dur": 56.921
-     },
-     {
-      "file": "item-06.mp3",
-      "start": 351.674,
-      "dur": 33.884
-     },
-     {
-      "file": "item-07.mp3",
-      "start": 386.458,
-      "dur": 51.477
-     },
-     {
-      "file": "item-08.mp3",
-      "start": 438.835,
-      "dur": 40.923
-     },
-     {
-      "file": "item-09.mp3",
-      "start": 480.658,
-      "dur": 56.57
-     },
-     {
-      "file": "item-10.mp3",
-      "start": 538.128,
-      "dur": 20.452
-     },
-     {
-      "file": "item-11.mp3",
-      "start": 559.48,
-      "dur": 49.829
-     },
-     {
-      "file": "item-12.mp3",
-      "start": 610.209,
-      "dur": 38.883
-     },
-     {
-      "file": "item-13.mp3",
-      "start": 649.991,
-      "dur": 34.419
-     },
-     {
-      "file": "item-14.mp3",
-      "start": 685.311,
-      "dur": 54.392
-     },
-     {
-      "file": "item-15.mp3",
-      "start": 740.603,
-      "dur": 31.597
-     },
-     {
-      "file": "item-16.mp3",
-      "start": 773.099,
-      "dur": 22.841
-     },
-     {
-      "file": "item-17.mp3",
-      "start": 796.841,
-      "dur": 59.721
      }
     ]
    }
