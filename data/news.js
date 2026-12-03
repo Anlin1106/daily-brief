@@ -3,12 +3,568 @@ window.__BRIEF__ = {
  "meta": {
   "site_zh": "英文财经早报",
   "site_en": "The Daily Brief",
-  "updated_at": "2026-12-03 01:57",
-  "latest": "2026-12-03",
+  "updated_at": "2026-12-04 05:55",
+  "latest": "2026-12-04",
   "count": 18,
-  "mt_calls": 34
+  "mt_calls": 36
  },
  "editions": [
+  {
+   "date": "2026-12-04",
+   "weekday_en": "Friday",
+   "weekday_zh": "周五",
+   "generated_at": "2026-12-04 05:55",
+   "lead_en": "",
+   "lead_zh": "",
+   "indices": [
+    {
+     "name_zh": "上证指数",
+     "name_en": "SSE Composite",
+     "market": "CN",
+     "value": 3664.02,
+     "chg_pct": -0.1
+    },
+    {
+     "name_zh": "深证成指",
+     "name_en": "SZSE Component",
+     "market": "CN",
+     "value": 11035.2,
+     "chg_pct": -0.25
+    },
+    {
+     "name_zh": "创业板指",
+     "name_en": "ChiNext",
+     "market": "CN",
+     "value": 2464.51,
+     "chg_pct": -0.8
+    },
+    {
+     "name_zh": "科创50",
+     "name_en": "STAR 50",
+     "market": "CN",
+     "value": 1383.2,
+     "chg_pct": -1.04
+    },
+    {
+     "name_zh": "恒生指数",
+     "name_en": "Hang Seng",
+     "market": "HK",
+     "value": 22536.62,
+     "chg_pct": -0.56
+    },
+    {
+     "name_zh": "道琼斯",
+     "name_en": "Dow Jones",
+     "market": "US",
+     "value": 51156.87,
+     "chg_pct": -0.2
+    },
+    {
+     "name_zh": "纳斯达克",
+     "name_en": "Nasdaq",
+     "market": "US",
+     "value": 24773.02,
+     "chg_pct": 0.34
+    },
+    {
+     "name_zh": "标普500",
+     "name_en": "S&P 500",
+     "market": "US",
+     "value": 7405.98,
+     "chg_pct": 0.06
+    }
+   ],
+   "items": [
+    {
+     "ts": 1796272246,
+     "source": "华尔街见闻",
+     "title_zh": "早间要闻汇总：深成指半日涨0.4%，化工、民爆板块集体爆发",
+     "body_zh": "深成指半日涨0.4%，化工、民爆板块集体爆发。 恒指半日跌0.8%，恒生科技指数跌0.7%，理想汽车、小鹏集团等跌超2%。 中国银行间债市30年国债收益率早盘跌破2%，创2025年8月以来新低。 中国央行行长潘功胜：进一步完善人工智能企业融资支持体系，提升融资对科技创新支持强度和多元化水平。 中国11月RatingDog服务业PMI升至51.4，新业务和新出口订单继续保持增长。",
+     "url": "https://wallstreetcn.com/livenews/3209808",
+     "category": "commodity",
+     "category_zh": "商品",
+     "category_en": "Commodities",
+     "time": "12:30",
+     "title_en": "Morning News Roundup: The Shenzhen Composite Index rose 0.4% in the first half of the day, with the chemical and civil explosives sectors experiencing a collective surge.",
+     "body_en": "The Shenzhen Composite Index rose 0.4% in the morning session, with the chemical and civil explosives sectors experiencing a collective surge. The Hang Seng Index fell 0.8% in the morning session, while the Hang Seng Tech Index dropped 0.7%. Li Auto, XPeng Motors, and others fell by more than 2%. In the morning session, the 30-year Treasury yields in China's interbank bond market fell below 2%, reaching a new low since August 2025. Pan Gongsheng, Governor of China's PBOC: Further improve the financing support system for AI companies, and enhance the strength and diversification of financing support for technological innovation. China's RatingDog Services PMI rose to 51.4 in November, with new business and new export orders continuing to grow.",
+     "id": "wscn-3209808"
+    },
+    {
+     "ts": 1796332859,
+     "source": "华尔街见闻",
+     "title_zh": "美国参议院Gallego发函给CFPB、货币监理署（OCC）、联邦存款保险公",
+     "body_zh": "美国参议院Gallego发函给CFPB、货币监理署（OCC）、联邦存款保险公司（FDIC）、以及美联储理事鲍曼。 Gallego要求各监管部门在AI越狱问题上保护美国银行业的消费者。",
+     "url": "https://wallstreetcn.com/livenews/3210290",
+     "category": "macro",
+     "category_zh": "宏观",
+     "category_en": "Macro",
+     "time": "05:20",
+     "title_en": "U.S. Senator Gallego sent a letter to the CFPB, the Office of the Comptroller of the Currency (OCC), and the Federal Deposit Insurance Corporation (FDIC).",
+     "body_en": "U.S. Senator Gallego sent a letter to the CFPB, the Office of the Comptroller of the Currency (OCC), the Federal Deposit Insurance Corporation (FDIC), and Federal Reserve Board Member Bowman. Gallego called on the regulatory agencies to protect consumers in the U.S. banking sector from the issue of AI jailbreaking.",
+     "id": "wscn-3210290"
+    },
+    {
+     "ts": 1796325270,
+     "source": "新浪财经",
+     "title_zh": "新云服务商Nscale推迟上市至明年 AI数据中心融资压力加剧",
+     "body_zh": "英国新云服务商Nscale Plc将首次公开募股（IPO）推迟至明年，这加大了该公司筹集资金以履行对Anthropic和微软等数据中心客户承诺的压力。",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkawvxt2090550.shtml",
+     "category": "macro",
+     "category_zh": "宏观",
+     "category_en": "Macro",
+     "time": "03:14",
+     "title_en": "New cloud service provider Nscale postpones its IPO until next year as financing pressure for AI data centers intensifies.",
+     "body_en": "UK-based cloud services provider Nscale Plc has postponed its initial public offering (IPO) until next year, increasing the pressure on the company to raise funds to fulfill its commitments to data center customers such as Anthropic and Microsoft.",
+     "id": "sina-comos:nkawvxt2090550"
+    },
+    {
+     "ts": 1796327898,
+     "source": "华尔街见闻",
+     "title_zh": "特朗普：沃什估计就业人数将很高",
+     "body_zh": "非农就业报告出炉前一天，美国总统特朗普称：今早接到美联储主席沃什的电话。 沃什赞赏了经济形势。 沃什预计就业人数将很高。 我们应该支付更低的利率。",
+     "url": "https://wallstreetcn.com/livenews/3210257",
+     "category": "hk_market",
+     "category_zh": "港股",
+     "category_en": "HK Markets",
+     "time": "03:58",
+     "title_en": "Trump: Kevin Warsh estimates that the number of jobs will be high.",
+     "body_en": "The day before the release of the Non-Farm Payrolls report, U.S. President Trump stated: \"I received a call from Federal Reserve Chairman Kevin Warsh this morning.\" Kevin Warsh praised the state of the economy. Kevin Warsh expects the number of jobs to be high. We should be paying lower interest rates.",
+     "id": "wscn-3210257"
+    },
+    {
+     "ts": 1796329698,
+     "source": "新浪财经",
+     "title_zh": "美国参议院委员会同意在卢特尼克不按承诺作证时将发传票",
+     "body_zh": "美国参议院银行委员会同意，如果商务部长霍华德·卢特尼克食言，未按承诺于本月晚些时候出席听证会作证，可向他发出传票。两党议员要求卢特尼克解释自己在英伟达丑闻中所扮...",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkaxafs8761147.shtml",
+     "category": "macro",
+     "category_zh": "宏观",
+     "category_en": "Macro",
+     "time": "04:28",
+     "title_en": "U.S. Senate Committee Agrees to Issue Subpoena If Lutnick Fails to Testify as Promised.",
+     "body_en": "The U.S. Senate Banking Committee has agreed that if Secretary of Commerce Howard Lutnick fails to fulfill his commitment to testify at a hearing later this month, he may be subpoenaed. Bipartisan lawmakers have demanded that Lutnick explain his role in the Nvidia scandal...",
+     "id": "sina-comos:nkaxafs8761147"
+    },
+    {
+     "ts": 1796315133,
+     "source": "华尔街见闻",
+     "title_zh": "黄仁勋出席美国参议院听证会",
+     "body_zh": "美国芯片巨头英伟达公司首席执行官黄仁勋3日上午出席国会参议院银行委员会举行的公开听证会，就维护美国在人工智能领域的优势和遵守芯片出口管制等话题接受质询。 黄仁勋当天在开场陈述中首先回顾了自己在美国的成长经历，并表示美国必须赢得全球人工智能领域的竞争，因为这对美国的国家安全和经济繁荣至关重要。他表示，英伟达在贸易合规方面进行了大量投入，有专门团队聚焦于美国政府的出口管制政策。",
+     "url": "https://wallstreetcn.com/livenews/3210188",
+     "category": "bond",
+     "category_zh": "债券",
+     "category_en": "Bonds",
+     "time": "00:25",
+     "title_en": "Jensen Huang Attends U.S. Senate Hearing.",
+     "body_en": "On the morning of the 3rd, Jensen Huang, CEO of U.S. chip giant Nvidia, attended a public hearing held by the U.S. Senate Banking Committee, where he faced questions on topics such as maintaining U.S. leadership in artificial intelligence and complying with chip export controls. In his opening statement that day, Jensen Huang first reflected on his upbringing in the United States and stated that the U.S. must win the global competition in the field of artificial intelligence, as it is crucial for the country's national security and economic prosperity. He stated that Nvidia has invested heavily in trade compliance, with dedicated teams focused on the U.S. government's export control policies.",
+     "id": "wscn-3210188"
+    },
+    {
+     "ts": 1796333326,
+     "source": "华尔街见闻",
+     "title_zh": "黄金ETF收涨2.2%，领跑美股大类资产类ETF，布油基金跌约3.1%",
+     "body_zh": "周四（12月3日），黄金ETF收涨2.21%，新兴市场ETF涨0.98%，纳斯达克100指数涨0.89%，巴克莱美国可转债ETF、美国房地产ETF、做多美元指数至多涨0.27%，标普500 ETF涨0.04%。 日元做多收跌0.02%，罗素2000指数ETF跌0.09%，农产品基金跌0.11%，道指ETF跌0.17%，欧元做多跌0.25%，大豆基金跌1.5%，美国布伦特油价基金跌3.07%。",
+     "url": "https://wallstreetcn.com/livenews/3210293",
+     "category": "macro",
+     "category_zh": "宏观",
+     "category_en": "Macro",
+     "time": "05:28",
+     "title_en": "Gold ETFs rose 2.2%, leading the US stock broad asset class ETFs, while Brent oil funds fell by about 3.1%.",
+     "body_en": "On Thursday (December 3), the Gold ETF closed up 2.21%, the Emerging Markets ETF rose 0.98%, the Nasdaq 100 Index rose 0.89%, the Barclays U.S. Convertible Bond ETF, the U.S. Real Estate ETF, and the Long U.S. Dollar Index rose by up to 0.27%, and the S&P 500 ETF rose 0.04%. The long position in the Japanese yen closed down 0.02%, the Russell 2000 Index ETF fell 0.09%, the Agricultural Products Fund fell 0.11%, the Dow Jones ETF fell 0.17%, the long position in the euro fell 0.25%, the Soybean Fund fell 1.5%, and the U.S. Brent Oil Price Fund fell 3.07%.",
+     "id": "wscn-3210293"
+    },
+    {
+     "ts": 1796329396,
+     "source": "华尔街见闻",
+     "title_zh": "据知情人士透露，OpenAI和Anthropic的披露引发了美国国家安全局（",
+     "body_zh": "据知情人士透露，OpenAI和Anthropic的披露引发了美国国家安全局（NSA）及科技行业的警告，强调企业迫切需要采用先进的加密技术。 报道指出，这些发现表明，现有的加密标准将比预期更早地面临来自人工智能（AI）的威胁。 OpenAI、Anthropic与美国政府就针对这些披露的应对措施进行了合作。",
+     "url": "https://wallstreetcn.com/livenews/3210269",
+     "category": "a_share",
+     "category_zh": "A股",
+     "category_en": "A-Shares",
+     "time": "04:23",
+     "title_en": "According to sources, the disclosures by OpenAI and Anthropic have prompted the U.S. National Security Agency (NSA).",
+     "body_en": "According to informed sources, the disclosures by OpenAI and Anthropic have prompted warnings from the U.S. National Security Agency (NSA) and the tech industry, emphasizing the urgent need for companies to adopt advanced encryption technologies. The report indicates that these findings suggest existing encryption standards will face threats from artificial intelligence (AI) sooner than anticipated. OpenAI, Anthropic, and the U.S. government have collaborated on response measures to these disclosures.",
+     "id": "wscn-3210269"
+    },
+    {
+     "ts": 1796325773,
+     "source": "新浪财经",
+     "title_zh": "12月4日外盘头条：特朗普再次力挺黄仁勋 AI技术突破并未攻破RSA加密技术 叙利亚海军司令在沙特阿拉伯身亡",
+     "body_zh": "全球财经媒体昨夜今晨共同关注的头条新闻主要有： 1、特朗普再次力挺黄仁勋 称若未发现问题就应结束对英伟达的调查 2、消息称特斯拉与 SpaceX 拟于圣诞节前宣布超级合并...",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkaxafv0004169.shtml",
+     "category": "macro",
+     "category_zh": "宏观",
+     "category_en": "Macro",
+     "time": "03:22",
+     "title_en": "December 4th Overseas Headlines: Trump once again strongly supports Jensen Huang; AI technological breakthroughs have not cracked RSA encryption technology; Syrian Navy Commander dies in Saudi Arabia.",
+     "body_en": "The main headlines that global financial media were focusing on last night and this morning are: 1. Trump once again strongly supports Jensen Huang, stating that if no issues are found, the investigation into Nvidia should be concluded. 2. Reports indicate that Tesla and SpaceX plan to announce a super merger before Christmas...",
+     "id": "sina-comos:nkaxafv0004169"
+    },
+    {
+     "ts": 1796331942,
+     "source": "华尔街见闻",
+     "title_zh": "DocuSign预计四季度营收9.10亿-9.12亿美元，分析师预期9.10",
+     "body_zh": "DocuSign预计四季度营收9.10亿-9.12亿美元，分析师预期9.109亿美元。",
+     "url": "https://wallstreetcn.com/livenews/3210280",
+     "category": "macro",
+     "category_zh": "宏观",
+     "category_en": "Macro",
+     "time": "05:05",
+     "title_en": "DocuSign expects Q4 revenue of $910 million to $912 million, while analysts forecast $910 million.",
+     "body_en": "DocuSign expects fourth-quarter revenue of $910 million to $912 million, compared with analysts' expectations of $910.9 million.",
+     "id": "wscn-3210280"
+    },
+    {
+     "ts": 1796329898,
+     "source": "华尔街见闻",
+     "title_zh": "美债价格在非农前夜冲高回落",
+     "body_zh": "周四（12月3日）纽约尾盘，美国10年期国债收益率涨1.21个基点，报5.0744%，大致呈现出M形走势、北京时间20:53跌至5.0057%刷新日低。 两年期美债收益率在美国非农就业报告披露前一天大致持平，报4.8581%，日内迄今整体交投于4.8769%-4.7871%区间、北京时间20:19刷新日低；30年期美债收益率涨1.06个基点，报5.4151%。",
+     "url": "https://wallstreetcn.com/livenews/3210270",
+     "category": "hk_market",
+     "category_zh": "港股",
+     "category_en": "HK Markets",
+     "time": "04:31",
+     "title_en": "U.S. Treasury prices surged and then fell on the eve of the non-farm payrolls report.",
+     "body_en": "At the close of trading in New York on Thursday (December 3), the U.S. 10-year Treasury yield rose by 1.21 basis points to 5.0744%, generally showing an M-shaped trend. At 20:53 Beijing time, it fell to 5.0057%, hitting a new intraday low. The two-year U.S. Treasury yield remained largely flat the day before the release of the U.S. non-farm payrolls report, at 4.8581%. So far, it has generally traded within the 4.8769%-4.7871% range, hitting an intraday low at 20:19 Beijing time. The 30-year U.S. Treasury yield rose by 1.06 basis points to 5.4151%.",
+     "id": "wscn-3210270"
+    },
+    {
+     "ts": 1796325493,
+     "source": "华尔街见闻",
+     "title_zh": "美银：尽管铜价遭遇暴跌，但需求依然坚挺",
+     "body_zh": "美国银行表示，尽管市场对人工智能（AI）支出的前景产生了越来越多的疑虑，该行依然对铜金属保持建设性看法。该机构认为，近期铜价的抛售风险，掩盖了由全球经济电气化所驱动的更广泛的需求激增。 美银金属研究主管迈克尔·维德默（Michael Widmer）在周四该行的2027年展望发布会上表示，随着投资者重新评估数据中心的前景，科技股的暴跌已拖累铜价走低；",
+     "url": "https://wallstreetcn.com/livenews/3210248",
+     "category": "a_share",
+     "category_zh": "A股",
+     "category_en": "A-Shares",
+     "time": "03:18",
+     "title_en": "Bank of America: Despite the sharp drop in copper prices, demand remains strong.",
+     "body_en": "Bank of America stated that despite growing market skepticism about the outlook for artificial intelligence (AI) spending, the bank remains constructive on copper. The institution believes that the recent risk of a copper price sell-off has overshadowed the broader surge in demand driven by the electrification of the global economy. At the bank's 2027 outlook presentation on Thursday, Michael Widmer, Head of Metals Research at Bank of America, stated that the sharp decline in tech stocks has dragged down copper prices as investors reassess the prospects for data centers.",
+     "id": "wscn-3210248"
+    },
+    {
+     "ts": 1796297742,
+     "source": "华尔街见闻",
+     "title_zh": "上海：在芯片设计制造、创新药研发、通用人工智能等产业链核心环节，开展专利挖掘、全球布局与侵权风险预警",
+     "body_zh": "上海市人民政府办公厅发布关于印发《上海市强化跨部门协同管理 推进知识产权全链条高质量发展行动方案》的通知。通知提到，加强知识产权高质量布局。面向我市现代化产业体系，分类实施知识产权国际竞争力提升项目，在芯片设计制造、创新药研发、通用人工智能等产业链核心环节，开展专利挖掘、全球布局与侵权风险预警。建立健全未来产业前沿技术专利研判机制，提早布局基础、核心专利。",
+     "url": "https://wallstreetcn.com/livenews/3210043",
+     "category": "bond",
+     "category_zh": "债券",
+     "category_en": "Bonds",
+     "time": "19:35",
+     "title_en": "Shanghai: Conducting patent mining, global deployment, and infringement risk warnings in core segments of the industrial chain, such as chip design and manufacturing, innovative drug R&D, and general artificial intelligence.",
+     "body_en": "The General Office of the Shanghai Municipal People's Government issued a notice on the promulgation of the \"Shanghai Action Plan for Strengthening Cross-Departmental Collaborative Management and Promoting High-Quality Development of the Entire Intellectual Property Chain.\" The notice mentions strengthening the high-quality deployment of intellectual property rights. In line with the city's modernized industrial system, projects to enhance international competitiveness in intellectual property will be implemented by category. Patent mining, global deployment, and infringement risk warnings will be carried out in core segments of the industrial chain, such as chip design and manufacturing, innovative drug research and development, and general artificial intelligence. Establish and improve a mechanism for assessing patents for cutting-edge technologies in future industries, and proactively secure foundational and core patents.",
+     "id": "wscn-3210043"
+    },
+    {
+     "ts": 1796329289,
+     "source": "华尔街见闻",
+     "title_zh": "印度汽车制造商JSW Motors首次披露年度运营目标，计划2027年通过四",
+     "body_zh": "印度汽车制造商JSW Motors首次披露年度运营目标，计划2027年通过四款车型发货10万辆。",
+     "url": "https://wallstreetcn.com/livenews/3210266",
+     "category": "a_share",
+     "category_zh": "A股",
+     "category_en": "A-Shares",
+     "time": "04:21",
+     "title_en": "Indian automaker JSW Motors discloses its annual operational targets for the first time, planning to achieve them by 2027 through four [text cut off].",
+     "body_en": "Indian automaker JSW Motors has disclosed its annual operational targets for the first time, planning to deliver 100,000 vehicles through four models by 2027.",
+     "id": "wscn-3210266"
+    },
+    {
+     "ts": 1796326259,
+     "source": "华尔街见闻",
+     "title_zh": "WTI 1月原油期货收跌2.63美元，跌幅3.02%，报84.36美元/桶",
+     "body_zh": "布伦特2月原油期货收跌2.39美元，跌幅2.51%，报92.94美元/桶。 NYMEX 1月天然气期货收报3.6590美元/百万英热单位。 NYMEX 1月汽油期货收报2.5128美元/加仑，NYMEX 1月取暖油期货收报3.5901美元/加仑。",
+     "url": "https://wallstreetcn.com/livenews/3210255",
+     "category": "a_share",
+     "category_zh": "A股",
+     "category_en": "A-Shares",
+     "time": "03:30",
+     "title_en": "WTI January crude oil futures closed down $2.63, or 3.02%, at $84.36 per barrel.",
+     "body_en": "Brent February crude oil futures closed down $2.39, or 2.51%, at $92.94 per barrel. NYMEX January natural gas futures closed at $3.6590/MMBtu. NYMEX January gasoline futures closed at $2.5128/gallon, and NYMEX January heating oil futures closed at $3.5901/gallon.",
+     "id": "wscn-3210255"
+    },
+    {
+     "ts": 1796318078,
+     "source": "华尔街见闻",
+     "title_zh": "国际铜夜盘收涨0.07%，沪铜收涨0.05%，沪铝收跌0.49%，沪锌收跌0",
+     "body_zh": "国际铜夜盘收涨0.07%，沪铜收涨0.05%，沪铝收跌0.49%，沪锌收跌0.12%，沪铅收涨0.2%，沪镍收跌0.38%，沪锡收跌0.74%。 氧化铝夜盘收涨0.15%，铝合金收涨0.15%。 不锈钢夜盘收涨0.04%。",
+     "url": "https://wallstreetcn.com/livenews/3210210",
+     "category": "commodity",
+     "category_zh": "商品",
+     "category_en": "Commodities",
+     "time": "01:14",
+     "title_en": "International copper closed up 0.07% in the night session, Shanghai copper closed up 0.05%, Shanghai aluminum closed down 0.49%, and Shanghai zinc closed down 0%.",
+     "body_en": "The London Metal Exchange (LME) copper night session closed up 0.07%, Shanghai Copper closed up 0.05%, Shanghai Aluminum closed down 0.49%, Shanghai Zinc closed down 0.12%, Shanghai Lead closed up 0.2%, Shanghai Nickel closed down 0.38%, and Shanghai Tin closed down 0.74%. The night session for alumina closed up 0.15%, and aluminum alloy closed up 0.15%. Stainless steel night trading closed up 0.04%.",
+     "id": "wscn-3210210"
+    },
+    {
+     "ts": 1796324442,
+     "source": "华尔街见闻",
+     "title_zh": "俄国防部称打击乌数据中心、无人机工厂及船只",
+     "body_zh": "俄罗斯国防部3日发布通报说，俄武装部队当天下午使用无人机打击为乌克兰武装部队服务的数据中心、能源基础设施、无人机生产车间、无人艇储存点及船只。据俄新社报道，该通报说，俄军打击基辅州维什戈罗德区一处为乌军服务的数据中心，以及基辅州和基辅市两座为乌克兰军工企业供电的330千伏变电站。俄军还打击乌南部敖德萨州一处无人机生产车间和一处无人艇仓库。此外，俄军在敖德萨以东的黑海海域击中一艘为乌军运送军民两用物资的干货船。",
+     "url": "https://wallstreetcn.com/livenews/3210243",
+     "category": "commodity",
+     "category_zh": "商品",
+     "category_en": "Commodities",
+     "time": "03:00",
+     "title_en": "Russia's Ministry of Defense claims to have targeted Ukrainian data centers, drone factories, and vessels.",
+     "body_en": "On September 3, the Russian Ministry of Defense issued a statement saying that in the afternoon of that day, Russian armed forces used drones to strike data centers, energy infrastructure, drone production facilities, unmanned surface vessel storage sites, and vessels that serve the Ukrainian armed forces. According to TASS, the statement said that Russian forces struck a data center serving the Ukrainian Armed Forces in the Vyshhorod District of Kyiv Oblast, as well as two 330-kilovolt substations in Kyiv Oblast and Kyiv City that supply power to Ukrainian military-industrial enterprises. Russian forces also targeted a drone production facility and an unmanned surface vessel storage site in Ukraine's southern Odesa Oblast. In addition, Russian forces struck a dry cargo ship in the Black Sea east of Odesa that was transporting dual-use military and civilian supplies for the Ukrainian Armed Forces.",
+     "id": "wscn-3210243"
+    },
+    {
+     "ts": 1796331615,
+     "source": "华尔街见闻",
+     "title_zh": "标普收平，科技股上涨，黄仁勋在美国国会山经历“飓风一样的”听证会",
+     "body_zh": "标普500指数收涨4.72点，涨幅0.06%，报7405.98点，早盘低开高走，大部分时间高位窄幅震荡。标普500相等权重指数涨0.45%，报8878.49点。 道琼斯工业平均指数收跌100.45点，跌幅0.2%，报51156.87点。 纳斯达克综合指数（纳指）收涨84.007点，涨幅0.34%，报24773.019点。 纳斯达克100指数收涨243.437点，涨幅0.89%，报27610.993点。",
+     "url": "https://wallstreetcn.com/livenews/3210275",
+     "category": "us_market",
+     "category_zh": "美股",
+     "category_en": "US Markets",
+     "time": "05:00",
+     "title_en": "S&P closes flat, tech stocks rise, and Jensen Huang faces a \"hurricane-like\" hearing on Capitol Hill.",
+     "body_en": "The S&P 500 Index closed up 4.72 points, or 0.06%, at 7405.98 points. It opened lower in the morning but then rose, fluctuating narrowly at high levels for most of the session. The S&P 500 Equal Weight Index rose 0.45% to 8878.49 points. The Dow Jones Industrial Average closed down 100.45 points, or 0.2%, at 51,156.87 points. The Nasdaq Composite Index (Nasdaq) closed up 84.007 points, or 0.34%, at 24,773.019 points. The Nasdaq 100 Index closed up 243.437 points, or 0.89%, at 27,610.993 points.",
+     "id": "wscn-3210275"
+    }
+   ],
+   "story": {
+    "id": "carnegie-telegraph",
+    "name_zh": "安德鲁·卡内基",
+    "name_en": "Andrew Carnegie",
+    "era": "1850s · 美国匹兹堡",
+    "title_zh": "从每周一美元二毛，到钢铁大王",
+    "title_en": "From a Dollar Twenty a Week to Steel",
+    "body_zh": "卡内基十三岁移民美国，第一份工每周挣一美元二毛。当电报信童时，他背下全城商户的名字和脸。二十几岁把全部身家压进钢铁，建成世界最大钢铁厂。晚年捐出九成财产。",
+    "body_en": "Andrew Carnegie arrived in America from Scotland at thirteen. His first job paid one dollar and twenty cents a week. As a messenger boy, he memorized every business in town. In his thirties he bet everything on steel, built the largest steel company in the world, then gave away ninety percent of it.",
+    "lines": [
+     {
+      "k": "narr",
+      "who": "Narrator",
+      "g": "N",
+      "en": "Pittsburgh, eighteen fifty. A thirteen year old Scottish immigrant starts his first job. It pays one dollar and twenty cents a week.",
+      "zh": "匹兹堡，1850 年。一个十三岁的苏格兰移民开始第一份工作，周薪一美元二毛。"
+     },
+     {
+      "k": "dial",
+      "who": "Foreman",
+      "g": "M2",
+      "en": "Boy, the telegraph office needs a messenger. Can you learn the streets?",
+      "zh": "小子，电报局要个信童。你能把街巷记熟吗？"
+     },
+     {
+      "k": "dial",
+      "who": "Carnegie",
+      "g": "M",
+      "en": "I will learn more than the streets, sir. I will learn every business in town, and every face behind the door.",
+      "zh": "先生，我记的不只是街巷。我要记住全城每一家商户，和每扇门后面的每张脸。"
+     },
+     {
+      "k": "narr",
+      "who": "Narrator",
+      "g": "N",
+      "en": "While other boys played, he drilled himself on the telegraph key, and became the fastest ear in the city.",
+      "zh": "别的孩子去玩了，他对着电报机日夜苦练，成了全城收发电报最快的人。"
+     },
+     {
+      "k": "dial",
+      "who": "Carnegie",
+      "g": "M",
+      "en": "Save it, invest it early, and when you find your industry, bet everything on it.",
+      "zh": "把钱存下来，早一点投出去。找到属于自己的行业时，就把全部身家押上去。"
+     },
+     {
+      "k": "narr",
+      "who": "Narrator",
+      "g": "N",
+      "en": "He built the largest steel company in the world. Then he gave ninety percent of it away, with one line for the history books. Dying rich is a disgrace.",
+      "zh": "他建成了世界最大的钢铁公司，然后捐出了九成财产，只留给历史一句话：带着巨富死去，是一种耻辱。"
+     }
+    ]
+   },
+   "joke": {
+    "id": "nine-of-five",
+    "tag_zh": "经济学家的预言",
+    "tag_en": "Economist Forecast",
+    "title_zh": "过去五次衰退，经济学家预测中了九次",
+    "title_en": "Nine of the Last Five Recessions",
+    "body_zh": "经济学家萨缪尔森讲过一个流传至今的玩笑：股市在过去五次衰退里，预测中了九次。意思是股市总在喊狼来了，喊的次数远比狼真的来的次数多。所以听到谁信誓旦旦地预测崩盘，不用太紧张，也不用太得意，先数一数他之前喊过几次。预测市场这件事，连最聪明的人也常常只是运气好。",
+    "body_en": "The economist Paul Samuelson left us a joke that never gets old. The stock market has predicted nine of the last five recessions. Read that again. Nine predictions. Five real recessions. The market cries wolf far more often than the wolf arrives. So when someone loudly predicts the next crash, stay calm. Count how many times they called it before. Predicting the market is hard. Even for the smartest people in the room."
+   },
+   "story_audio": {
+    "file": "story.mp3",
+    "segments": [
+     {
+      "start": 0.25,
+      "dur": 11.019,
+      "k": "narr",
+      "who": "Narrator",
+      "g": "N"
+     },
+     {
+      "start": 11.819,
+      "dur": 5.385,
+      "k": "dial",
+      "who": "Foreman",
+      "g": "M2"
+     },
+     {
+      "start": 17.755,
+      "dur": 6.821,
+      "k": "dial",
+      "who": "Carnegie",
+      "g": "M"
+     },
+     {
+      "start": 25.126,
+      "dur": 7.843,
+      "k": "narr",
+      "who": "Narrator",
+      "g": "N"
+     },
+     {
+      "start": 33.519,
+      "dur": 5.397,
+      "k": "dial",
+      "who": "Carnegie",
+      "g": "M"
+     },
+     {
+      "start": 39.466,
+      "dur": 12.449,
+      "k": "narr",
+      "who": "Narrator",
+      "g": "N"
+     }
+    ]
+   },
+   "audio_ready": true,
+   "voice_plan": "intro-michael+items-michael-heart-alt-v2",
+   "audio_hashes": {
+    "intro.mp3": "cb6eb131f523",
+    "item-00.mp3": "8261711ff300",
+    "item-01.mp3": "9585fd188d15",
+    "item-02.mp3": "374ea8a17938",
+    "item-03.mp3": "d68aae5af023",
+    "item-04.mp3": "9eba14091ca4",
+    "item-05.mp3": "ac60e655cdef",
+    "item-06.mp3": "fbfe3862fcac",
+    "item-07.mp3": "9054772d969f",
+    "item-08.mp3": "a98b020db5ae",
+    "item-09.mp3": "c753736524f3",
+    "item-10.mp3": "2b27fa7b538d",
+    "item-11.mp3": "5c3512e21057",
+    "item-12.mp3": "dde4e260a541",
+    "item-13.mp3": "4e754ff55ddb",
+    "item-14.mp3": "5803f110104c",
+    "item-15.mp3": "3634474c5ee6",
+    "item-16.mp3": "b7f082a86923",
+    "item-17.mp3": "da1dab091635",
+    "story.mp3": "43361d53e05b",
+    "joke.mp3": "413eddb0741e"
+   },
+   "story_plan": "storycast-v1(N-fable,M-adam,M2-michael,F-bella,F2-nicole,F3-heart)",
+   "broadcast": {
+    "file": "broadcast.mp3",
+    "segments": [
+     {
+      "file": "intro.mp3",
+      "start": 0.0,
+      "dur": 8.417
+     },
+     {
+      "file": "item-00.mp3",
+      "start": 9.317,
+      "dur": 75.655
+     },
+     {
+      "file": "item-01.mp3",
+      "start": 85.872,
+      "dur": 35.249
+     },
+     {
+      "file": "item-02.mp3",
+      "start": 122.021,
+      "dur": 29.497
+     },
+     {
+      "file": "item-03.mp3",
+      "start": 152.419,
+      "dur": 24.116
+     },
+     {
+      "file": "item-04.mp3",
+      "start": 177.435,
+      "dur": 28.267
+     },
+     {
+      "file": "item-05.mp3",
+      "start": 206.602,
+      "dur": 51.443
+     },
+     {
+      "file": "item-06.mp3",
+      "start": 258.945,
+      "dur": 78.477
+     },
+     {
+      "file": "item-07.mp3",
+      "start": 338.321,
+      "dur": 46.373
+     },
+     {
+      "file": "item-08.mp3",
+      "start": 385.594,
+      "dur": 40.226
+     },
+     {
+      "file": "item-09.mp3",
+      "start": 426.72,
+      "dur": 22.181
+     },
+     {
+      "file": "item-10.mp3",
+      "start": 449.801,
+      "dur": 67.423
+     },
+     {
+      "file": "item-11.mp3",
+      "start": 518.125,
+      "dur": 44.589
+     },
+     {
+      "file": "item-12.mp3",
+      "start": 563.614,
+      "dur": 80.595
+     },
+     {
+      "file": "item-13.mp3",
+      "start": 645.109,
+      "dur": 25.772
+     },
+     {
+      "file": "item-14.mp3",
+      "start": 671.781,
+      "dur": 44.221
+     },
+     {
+      "file": "item-15.mp3",
+      "start": 716.902,
+      "dur": 56.513
+     },
+     {
+      "file": "item-16.mp3",
+      "start": 774.315,
+      "dur": 75.302
+     },
+     {
+      "file": "item-17.mp3",
+      "start": 850.517,
+      "dur": 70.413
+     }
+    ]
+   }
+  },
   {
    "date": "2026-12-03",
    "weekday_en": "Thursday",
@@ -3327,562 +3883,6 @@ window.__BRIEF__ = {
       "file": "item-17.mp3",
       "start": 813.501,
       "dur": 31.22
-     }
-    ]
-   }
-  },
-  {
-   "date": "2026-11-26",
-   "weekday_en": "Thursday",
-   "weekday_zh": "周四",
-   "generated_at": "2026-11-26 07:40",
-   "lead_en": "",
-   "lead_zh": "",
-   "indices": [
-    {
-     "name_zh": "上证指数",
-     "name_en": "SSE Composite",
-     "market": "CN",
-     "value": 3476.47,
-     "chg_pct": -2.03
-    },
-    {
-     "name_zh": "深证成指",
-     "name_en": "SZSE Component",
-     "market": "CN",
-     "value": 10086.36,
-     "chg_pct": -3.24
-    },
-    {
-     "name_zh": "创业板指",
-     "name_en": "ChiNext",
-     "market": "CN",
-     "value": 2183.58,
-     "chg_pct": -4.19
-    },
-    {
-     "name_zh": "科创50",
-     "name_en": "STAR 50",
-     "market": "CN",
-     "value": 1186.14,
-     "chg_pct": -5.12
-    },
-    {
-     "name_zh": "恒生指数",
-     "name_en": "Hang Seng",
-     "market": "HK",
-     "value": 21966.01,
-     "chg_pct": -1.14
-    },
-    {
-     "name_zh": "道琼斯",
-     "name_en": "Dow Jones",
-     "market": "US",
-     "value": 50182.95,
-     "chg_pct": 0.33
-    },
-    {
-     "name_zh": "纳斯达克",
-     "name_en": "Nasdaq",
-     "market": "US",
-     "value": 23585.8,
-     "chg_pct": -0.62
-    },
-    {
-     "name_zh": "标普500",
-     "name_en": "S&P 500",
-     "market": "US",
-     "value": 7182.78,
-     "chg_pct": -0.25
-    }
-   ],
-   "items": [
-    {
-     "ts": 1795648211,
-     "source": "华尔街见闻",
-     "title_zh": "华尔街见闻早餐 | 2026年11月26日",
-     "body_zh": "AI抛售拖累美股盘中重挫，逢低买盘力撑道指转涨；避险需求推升美债，10年期美债收益率盘中降10个基点至两月新低；贵金属V型反转，油价走高。 美联储青睐的通胀指标——美国PCE物价指数10月同比涨3.8%、涨幅创三年半新高，核心PCE同比超预期涨3.3%，12月加息几成定局。 美国三季度GDP年化季环比增速大幅上修至4.3%；10月耐用品订单环比增长初值0.2%、超预期放缓。",
-     "url": "https://wallstreetcn.com/livenews/3205971",
-     "category": "macro",
-     "category_zh": "宏观",
-     "category_en": "Macro",
-     "time": "07:10",
-     "title_en": "Wall Street Journal Breakfast | November 26, 2026.",
-     "body_en": "The sell-off in AI stocks weighed on U.S. equities, causing a sharp intraday decline. However, buying on dips supported the Dow Jones Industrial Average, leading to a turnaround. Safe-haven demand boosted U.S. Treasury bonds, with the 10-year Treasury yield falling by 10 basis points intraday to a two-month low. Precious metals experienced a V-shaped reversal, and oil prices rose. The Federal Reserve's preferred inflation indicator — the U.S. PCE price index — rose by 3.8% year-on-year in October, marking the highest increase in three and a half years. The core PCE rose by 3.3% year-on-year, exceeding expectations, making a December rate hike almost certain. The annualized quarter-on-quarter growth rate of U.S. GDP in the third quarter was significantly revised upwards to 4.3%. The preliminary figure for the month-on-month growth in durable goods orders in October was 0.2%, a slowdown that exceeded expectations.",
-     "id": "wscn-3205971"
-    },
-    {
-     "ts": 1795647642,
-     "source": "华尔街见闻",
-     "title_zh": "今年以来逾2300家上市公司披露并购重组进展",
-     "body_zh": "艾为电子拟收购钰泰半导体，加速模拟芯片平台化布局；朗特智能拟以6.63亿元收购成都奥捷51%股权，切入光互联赛道；纳芯微拟以4.87亿元收购隔空智能78%股权，补齐毫米波雷达版图……近期，A股上市公司并购重组动作密集，市场热度持续攀升，交易的“科技成色”明显提升。以首次披露日期为口径，今年以来A股市场2300余家上市公司披露并购重组进展。",
-     "url": "https://wallstreetcn.com/livenews/3205968",
-     "category": "macro",
-     "category_zh": "宏观",
-     "category_en": "Macro",
-     "time": "07:00",
-     "title_en": "More than 2,300 listed companies have disclosed progress on mergers, acquisitions, and restructurings since the beginning of this year.",
-     "body_en": "Awinic Semiconductor plans to acquire Richtek Technology to accelerate its analog chip platform strategy; Longtech Smart Technology plans to acquire a 51% stake in Chengdu O-Net Technologies for RMB 663 million to enter the optical interconnection sector; NavInfo plans to acquire a 78% stake in Gekong Intelligent Technology for RMB 487 million to complete its millimeter-wave radar portfolio... Recently, A-share listed companies have been engaging in frequent mergers and restructuring activities, with market enthusiasm continuing to rise and the \"technological content\" of transactions significantly increasing. Based on the date of initial disclosure, over 2,300 listed companies in the A-share market have disclosed progress on mergers and acquisitions (M&A) and restructuring since the beginning of this year.",
-     "id": "wscn-3205968"
-    },
-    {
-     "ts": 1795645140,
-     "source": "华尔街见闻",
-     "title_zh": "上市公司回购增持升温，银行加快投放专项贷款",
-     "body_zh": "近期，金融机构明显加大对上市公司股票回购增持的支持力度。近日，震裕科技、瑞丰新材、赣锋锂业、复星医药等公告称，已取得金融机构股票回购增持专项贷款承诺函。从回购资金来源看，上市公司除了运用自有资金，还借助银行提供的专项贷款。截至11月25日，11月以来已有123家上市公司公告取得股票回购增持专项贷款承诺函，这一节奏较往月明显提速。",
-     "url": "https://wallstreetcn.com/livenews/3205950",
-     "category": "a_share",
-     "category_zh": "A股",
-     "category_en": "A-Shares",
-     "time": "06:19",
-     "title_en": "Listed companies' share buybacks are on the rise, and banks are accelerating the issuance of special loans.",
-     "body_en": "Recently, financial institutions have significantly increased their support for listed companies' share buybacks. Recently, Zhenyu Technology, Ruifeng New Materials, Ganfeng Lithium, Fosun Pharmaceutical, and others announced that they had obtained letters of commitment from financial institutions for special loans for share buybacks and increased shareholdings. In terms of the source of funds for share buybacks, listed companies not only use their own funds but also rely on special loans provided by banks. As of November 25, 123 listed companies have announced that they have obtained letters of commitment for special loans for share buybacks and increased shareholdings since November, marking a significant acceleration compared to previous months.",
-     "id": "wscn-3205950"
-    },
-    {
-     "ts": 1795619035,
-     "source": "华尔街见闻",
-     "title_zh": "建行：已与百余家客户签订超千亿元股票回购增持贷款合同 护航资本市场稳定",
-     "body_zh": "从建设银行获悉，中国人民银行、金融监管总局、中国证监会召开支持资本市场两项工具座谈会以来，该行落实相关部署要求，第一时间组织全行开展客户走访和政策宣贯，畅通传导路径，优化服务流程，靠前对接上市公司需求，加力推动股票回购增持贷款投放，助力维护资本市场平稳运行。截至目前，建设银行已与百余家客户签订超千亿元股票回购增持贷款合同。座谈会召开后，建设银行已触达近百家上市公司，开展政策宣贯及传导。（上证报）",
-     "url": "https://wallstreetcn.com/livenews/3205816",
-     "category": "a_share",
-     "category_zh": "A股",
-     "category_en": "A-Shares",
-     "time": "23:03",
-     "title_en": "China Construction Bank: Has signed share buyback and shareholding increase loan contracts worth over RMB 100 billion with more than 100 clients to support the stability of the capital market.",
-     "body_en": "According to information from the China Construction Bank, since the People's Bank of China, the National Financial Regulatory Administration, and the China Securities Regulatory Commission (CSRC) held a symposium on two tools to support the capital market, the bank has implemented the relevant deployment requirements. It promptly organized the entire bank to conduct client visits and policy dissemination, ensuring smooth transmission channels, optimizing service processes, proactively addressing the needs of listed companies, and intensifying efforts to promote the issuance of loans for share buybacks and increased shareholdings, thereby contributing to the stable operation of the capital market. To date, China Construction Bank has signed share buyback and shareholding increase loan contracts worth over RMB 100 billion with more than 100 clients. Following the symposium, China Construction Bank has reached out to nearly 100 listed companies to disseminate and communicate policies. (Shanghai Securities News).",
-     "id": "wscn-3205816"
-    },
-    {
-     "ts": 1795648052,
-     "source": "华尔街见闻",
-     "title_zh": "公募四季度加仓频现，偏爱科技和高增长标的",
-     "body_zh": "A股上市公司近期密集披露回购股份事项前十大股东（含流通股东）相关信息公告。越来越多的公募基金10月以来的调仓动向浮出水面，其中不乏朱少醒、杨锐文、崔宸龙等多位知名基金经理的最新操作曝光。整体来看，10月以来的市场回调中，主动权益基金加仓仍以AI算力、半导体等科技品种为主，且偏爱业绩高增长标的，但节奏相对审慎，普遍表现为小幅加仓。（中证报）",
-     "url": "https://wallstreetcn.com/livenews/3205969",
-     "category": "macro",
-     "category_zh": "宏观",
-     "category_en": "Macro",
-     "time": "07:07",
-     "title_en": "Public funds frequently increased positions in Q4, favoring technology and high-growth stocks.",
-     "body_en": "A-share listed companies have recently been making frequent disclosures of information related to the top ten shareholders (including floating shareholders) in connection with share buyback matters. An increasing number of portfolio rebalancing moves by public funds since October have come to light, including the latest actions of several well-known fund managers such as Zhu Shaoxing, Yang Ruiwen, and Cui Chenlong. Overall, during the market pullback since October, active equity funds have continued to increase their holdings primarily in tech sectors such as AI computing power and semiconductors, with a preference for high-growth stocks. However, the pace of these increases has been relatively cautious, generally manifesting as modest additions to positions. (China Securities Journal).",
-     "id": "wscn-3205969"
-    },
-    {
-     "ts": 1795639929,
-     "source": "华尔街见闻",
-     "title_zh": "美国10年期国债收益率跌超8个基点",
-     "body_zh": "周三（11月25日）纽约尾盘，美国10年期国债收益率跌8.36个基点，报4.8461%，亚太盘初微幅低开，随后持续走低，美国PCE通胀指标、GDP等数据发布后，在00:03刷新日低至4.7987%。 两年期美债收益率跌4.55个基点，报4.6374%，美联储青睐的PCE通胀指标出炉后，在美股盘初刷新日低至4.5754%；30年期美债收益率跌8.06个基点，报5.2397%。",
-     "url": "https://wallstreetcn.com/livenews/3205922",
-     "category": "hk_market",
-     "category_zh": "港股",
-     "category_en": "HK Markets",
-     "time": "04:52",
-     "title_en": "U.S. 10-year Treasury yields fall by over 8 basis points.",
-     "body_en": "At the close of trading in New York on Wednesday (November 25), the U.S. 10-year Treasury yield fell by 8.36 basis points to 4.8461%. It opened slightly lower at the start of the Asia-Pacific session and continued to decline thereafter. Following the release of U.S. PCE inflation indicators, GDP, and other data, it hit a new intraday low of 4.7987% at 00:03. The yield on the 2-year U.S. Treasury note fell by 4.55 basis points to 4.6374%. After the release of the Federal Reserve's preferred PCE inflation indicator, it hit a new intraday low of 4.5754% at the start of U.S. trading. The yield on the 30-year U.S. Treasury note fell by 8.06 basis points to 5.2397%.",
-     "id": "wscn-3205922"
-    },
-    {
-     "ts": 1795646160,
-     "source": "华尔街见闻",
-     "title_zh": "爱奇艺：收到纳斯达克不合规通知，暂不停牌，180日内整改",
-     "body_zh": "爱奇艺发文称，已收到纳斯达克的书面通知。该通知属于纳斯达克上市规则下的常规程序性沟通，仅为不合规通知，不会导致公司的美国存托票据（ADS）被立即退市或暂停交易。公司的ADS目前将继续以现有股票代码在纳斯达克保持上市和交易。公司收到该通知不会影响公司的业务运营，公司向美国证券交易委员会履行的信息披露义务保持不变。公司目前正在评估各种可行方案，以在180个自然日内重新符合纳斯达克的持续上市要求，维持上市地位。",
-     "url": "https://wallstreetcn.com/livenews/3205962",
-     "category": "macro",
-     "category_zh": "宏观",
-     "category_en": "Macro",
-     "time": "06:36",
-     "title_en": "iQiyi: Received a notice of non-compliance from Nasdaq; trading will not be suspended for the time being, and corrective actions must be taken within 180 days.",
-     "body_en": "iQiyi issued a statement saying that it had received a written notice from Nasdaq. This notice is a routine procedural communication under Nasdaq's listing rules and is merely a notice of non-compliance. It will not result in the immediate delisting or suspension of trading of the company's American Depositary Shares (ADSs). The company's ADSs will currently continue to be listed and traded on Nasdaq under the existing ticker symbol. The company's receipt of this notice will not affect its business operations, and the company's obligation to disclose information to the U.S. Securities and Exchange Commission remains unchanged. The company is currently evaluating various feasible options to regain compliance with Nasdaq's continued listing requirements within 180 calendar days and maintain its listing status.",
-     "id": "wscn-3205962"
-    },
-    {
-     "ts": 1795648298,
-     "source": "华尔街见闻",
-     "title_zh": "两大AI公司同日公布“VP≠VNP”问题证明",
-     "body_zh": "继人工智能（AI）辅助证明黎曼猜想引发关注后，AI数学研究再获新进展。北京时间24日，美国人工智能公司Anthropic和OpenAI先后在各自的GitHub官方仓库发布论文，给出被称为“代数版P≠NP”的“VP≠VNP”问题的证明，两者发布时间仅相差约4小时。相关成果有望为破解七大千禧年数学难题之一的P与NP问题提供新思路。Anthropic表示，这项成果由其内部研究版本的Claude模型完成。",
-     "url": "https://wallstreetcn.com/livenews/3205970",
-     "category": "a_share",
-     "category_zh": "A股",
-     "category_en": "A-Shares",
-     "time": "07:11",
-     "title_en": "Two major AI companies release proof of the \"VP≠VNP\" problem on the same day.",
-     "body_en": "Following the attention generated by the AI-assisted proof of the Riemann Hypothesis, AI mathematical research has made further progress. On September 24, Beijing time, U.S. artificial intelligence companies Anthropic and OpenAI successively published papers in their respective official GitHub repositories, providing proofs for the \"VP≠VNP\" problem, known as the \"algebraic version of P≠NP.\" The two papers were published only about 4 hours apart. These findings are expected to offer new insights into solving the P versus NP problem, one of the seven Millennium Prize Problems in mathematics. Anthropic stated that this achievement was accomplished by its internal research version of the Claude model.",
-     "id": "wscn-3205970"
-    },
-    {
-     "ts": 1795642426,
-     "source": "华尔街见闻",
-     "title_zh": "美股大类资产类ETF多数收涨，布油基金涨超2.8%，纳指ETF跌超0.6%",
-     "body_zh": "周三（11月25日），恐慌指数做多收涨3.97%，美国布伦特油价基金涨2.86%，美国房地产ETF涨0.93%，美国国债20+年ETF涨0.92%，罗素2000指数ETF涨0.65%，黄金ETF涨0.61%，大豆基金、道指ETF、欧元做多至多涨0.36%。",
-     "url": "https://wallstreetcn.com/livenews/3205940",
-     "category": "a_share",
-     "category_zh": "A股",
-     "category_en": "A-Shares",
-     "time": "05:33",
-     "title_en": "Most US equity broad asset class ETFs closed higher, with the Brent Oil Fund rising over 2.8% and the Nasdaq ETF falling over 0.6%.",
-     "body_en": "On Wednesday (November 25), the VIX Index (Fear Index) long positions closed up 3.97%, the US Brent Oil Fund rose 2.86%, the US Real Estate ETF rose 0.93%, the US Treasury 20+ Year ETF rose 0.92%, the Russell 2000 Index ETF rose 0.65%, the Gold ETF rose 0.61%, and the Soybean Fund, Dow Jones ETF, and Euro long positions rose up to 0.36%.",
-     "id": "wscn-3205940"
-    },
-    {
-     "ts": 1795641182,
-     "source": "华尔街见闻",
-     "title_zh": "巴西政府声明",
-     "body_zh": "对美国决定建议对进口飞机和糖征收新关税表示愤慨。 很明显，这项新建议意在向政府施压，迫使其对国家监管措施作出改变。 将继续寻求谈判解决方案，不排除采取对等措施的可能性。",
-     "url": "https://wallstreetcn.com/livenews/3205933",
-     "category": "commodity",
-     "category_zh": "商品",
-     "category_en": "Commodities",
-     "time": "05:13",
-     "title_en": "Statement by the Government of Brazil.",
-     "body_en": "We express our indignation at the U.S. decision to propose new tariffs on imported aircraft and sugar. It is clear that this new proposal is intended to put pressure on the government to force it to make changes to national regulatory measures. We will continue to seek a negotiated solution, but we do not rule out the possibility of taking reciprocal measures.",
-     "id": "wscn-3205933"
-    },
-    {
-     "ts": 1795625933,
-     "source": "华尔街见闻",
-     "title_zh": "AI担忧加剧，CoreWeave与英伟达信用风险指标双双创历史新高",
-     "body_zh": "随着华尔街对科技行业为人工智能融资而进行的创纪录举债感到日益恐慌，CoreWeave Inc.和英伟达的信用风险指标周三双双创下历史新高，同时衡量市场恐慌情绪的指标也再次达到3月份以来的最高水平。 根据ICE数据服务公司的数据，为CoreWeave债务提供五年期违约保护的成本（CDS利差）最多飙升了2.09个百分点，创下历史最大单日涨幅，达到每年15.34个百分点。",
-     "url": "https://wallstreetcn.com/livenews/3205858",
-     "category": "bond",
-     "category_zh": "债券",
-     "category_en": "Bonds",
-     "time": "00:58",
-     "title_en": "AI concerns intensify as CoreWeave and Nvidia's credit risk indicators both hit all-time highs.",
-     "body_en": "As Wall Street grows increasingly alarmed by the tech industry's record-breaking borrowing to finance artificial intelligence, CoreWeave Inc.Both CoreWeave Inc. and Nvidia's credit risk indicators hit all-time highs on Wednesday, while the indicator measuring market panic also reached its highest level since March. According to ICE Data Services, the cost of five-year default protection on CoreWeave's debt (CDS spread) surged by up to 2.09 percentage points, marking the largest single-day increase on record, reaching 15.34 percentage points per annum.",
-     "id": "wscn-3205858"
-    },
-    {
-     "ts": 1795644402,
-     "source": "华尔街见闻",
-     "title_zh": "穆迪：维持英伟达评级、前景展望不变",
-     "body_zh": "Aa1评级及稳定展望反映英伟达异常强劲的竞争和财务状况。 英伟达首席执行官回归恢复了战略连续性，但一些治理问题仍未解决。 对英伟达的评级和稳定展望也考虑了新出口管制规则对先进半导体销售的潜在影响。 英伟达面临的监管与政府审查依然处于高位，且可能分散管理层对业务的注意力。 鉴于公司对CEO领导力的高度依赖，英伟达仍面临关键人物风险，同时存在更广泛的公司治理担忧。",
-     "url": "https://wallstreetcn.com/livenews/3205947",
-     "category": "us_market",
-     "category_zh": "美股",
-     "category_en": "US Markets",
-     "time": "06:06",
-     "title_en": "Moody's: Nvidia's rating and outlook remain unchanged.",
-     "body_en": "The Aa1 rating and stable outlook reflect Nvidia's exceptionally strong competitive and financial position. The return of Nvidia's CEO has restored strategic continuity, but some governance issues remain unresolved. Nvidia's rating and stable outlook also take into account the potential impact of new export control rules on sales of advanced semiconductors. Nvidia continues to face high levels of regulatory and government scrutiny, which may divert management's attention away from the business. Given the company's high dependence on CEO leadership, Nvidia still faces key person risk, along with broader corporate governance concerns.",
-     "id": "wscn-3205947"
-    },
-    {
-     "ts": 1795628673,
-     "source": "华尔街见闻",
-     "title_zh": "美联储：11月美国垃圾债市场压力激增",
-     "body_zh": "根据美国纽约联储一项指数，11月份美国高收益债务市场的压力飙升至一年多来的最高水平。企业债市场困境指数中的高收益子指数成分本月升至2025年5月以来的最高水平，其高收益成分从10月底的0.15升至0.22。上周，信用利差触及约3.69个百分点，创下2025年5月以来的最高水平，原因是市场对AI交易及AI驱动增长的可持续性的怀疑动摇了风险资产。",
-     "url": "https://wallstreetcn.com/livenews/3205879",
-     "category": "bond",
-     "category_zh": "债券",
-     "category_en": "Bonds",
-     "time": "01:44",
-     "title_en": "The Federal Reserve: Pressure on the U.S. junk bond market surged in November.",
-     "body_en": "According to an index from the Federal Reserve Bank of New York, stress in the U.S. high-yield debt market surged to its highest level in over a year in November. The high-yield sub-index component of the Corporate Bond Market Stress Index rose to its highest level since May 2025 this month, with its high-yield component increasing from 0.15 at the end of October to 0.22. Last week, credit spreads reached approximately 3.69 percentage points, the highest level since May 2025, as market skepticism about the sustainability of AI trading and AI-driven growth shook risk assets.",
-     "id": "wscn-3205879"
-    },
-    {
-     "ts": 1795625158,
-     "source": "华尔街见闻",
-     "title_zh": "剑指最大生产国巴西：美国拟对食糖进口实施严厉打压",
-     "body_zh": "特朗普政府提议大幅提高不受长期配额制度约束的食糖关税，这是旨在惩罚最大生产国巴西的一系列举措的一部分。 美国贸易代表办公室（USTR）周三提议，对配额外原糖征收每公斤44美分的关税，对配额外精制糖征收每公斤60美分的关税。尽管这些收费主要针对巴西，但该提案还提出将这些关税适用于所有国家，这是一场出乎意料的全面打压行动。",
-     "url": "https://wallstreetcn.com/livenews/3205855",
-     "category": "commodity",
-     "category_zh": "商品",
-     "category_en": "Commodities",
-     "time": "00:45",
-     "title_en": "Targeting Brazil, the largest sugar-producing country: The United States plans to impose strict restrictions on sugar imports.",
-     "body_en": "The Trump administration has proposed a significant increase in tariffs on sugar not subject to the long-standing quota system, as part of a series of measures aimed at penalizing Brazil, the largest producer. On Wednesday, the U.S. Trade Representative's Office (USTR) proposed a tariff of 44 cents per kilogram on out-of-quota raw sugar and 60 cents per kilogram on out-of-quota refined sugar. Although these tariffs are primarily aimed at Brazil, the proposal also suggests applying them to all countries, representing an unexpected and sweeping crackdown.",
-     "id": "wscn-3205855"
-    },
-    {
-     "ts": 1795624855,
-     "source": "华尔街见闻",
-     "title_zh": "俄副外长：俄方愿继续举行俄美乌三方会谈",
-     "body_zh": "俄罗斯外交部副部长里亚布科夫表示，俄方愿继续以俄美乌三方模式就乌克兰问题举行会谈。他表示，三方谈判没有被束之高阁，也没有被冻结。但截至目前，下一轮谈判的前景仍不明朗。里亚布科夫还表示，俄美将就双方间敏感问题在今年年底前举行沟通。（央视）",
-     "url": "https://wallstreetcn.com/livenews/3205853",
-     "category": "commodity",
-     "category_zh": "商品",
-     "category_en": "Commodities",
-     "time": "00:40",
-     "title_en": "Russian Deputy Foreign Minister: Russia is willing to continue holding trilateral talks between Russia, the United States, and Ukraine.",
-     "body_en": "Russian Deputy Foreign Minister Ryabkov stated that Russia is willing to continue holding talks on the Ukraine issue in a trilateral format involving Russia, the United States, and Ukraine. He stated that the trilateral talks have not been shelved or frozen. However, as of now, the prospects for the next round of negotiations remain uncertain. Ryabkov also stated that Russia and the United States will hold discussions on sensitive issues between the two countries before the end of this year. (CCTV).",
-     "id": "wscn-3205853"
-    },
-    {
-     "ts": 1795643118,
-     "source": "华尔街见闻",
-     "title_zh": "黄金储备公司对委内瑞拉认定Siembra Minera为该国最具战略价值矿业",
-     "body_zh": "黄金储备公司对委内瑞拉认定Siembra Minera为该国最具战略价值矿业资产之一表示欢迎。 确认已准备好重启运营并解决未决索赔事项。",
-     "url": "https://wallstreetcn.com/livenews/3205942",
-     "category": "us_market",
-     "category_zh": "美股",
-     "category_en": "US Markets",
-     "time": "05:45",
-     "title_en": "Venezuela's Gold Reserves Corporation recognizes Siembra Minera as the country's most strategically valuable mining company.",
-     "body_en": "The Gold Reserve Corporation welcomes Venezuela's recognition of Siembra Minera as one of the country's most strategically valuable mining assets. Confirm readiness to resume operations and resolve outstanding claims.",
-     "id": "wscn-3205942"
-    },
-    {
-     "ts": 1795641430,
-     "source": "华尔街见闻",
-     "title_zh": "周三（11月25日），美股行业ETF全球科技股指数ETF收跌1.03%，半导",
-     "body_zh": "周三（11月25日），美股行业ETF全球科技股指数ETF收跌1.03%，半导体ETF跌1.01%，全球航空业ETF跌0.88%，科技行业ETF跌0.83%，金融业ETF、能源业ETF至多涨0.74%，工业指数ETF涨0.83%。",
-     "url": "https://wallstreetcn.com/livenews/3205937",
-     "category": "hk_market",
-     "category_zh": "港股",
-     "category_en": "HK Markets",
-     "time": "05:17",
-     "title_en": "On Wednesday (November 25), the U.S. stock sector ETF Global Technology Stock Index ETF closed down 1.03%, and the semiconductor.",
-     "body_en": "On Wednesday (November 25), the U.S. sector ETFs saw the Global Technology ETF close down 1.03%, the Semiconductor ETF down 1.01%, the Global Airlines ETF down 0.88%, and the Technology Sector ETF down 0.83%. The Financial Sector ETF and the Energy Sector ETF rose by up to 0.74%, while the Industrial Index ETF rose by 0.83%.",
-     "id": "wscn-3205937"
-    },
-    {
-     "ts": 1795648792,
-     "source": "华尔街见闻",
-     "title_zh": "随着交易进入新周期，美国芝加哥柴油价格大幅下跌",
-     "body_zh": "交易员表示，随着区域管道的交易过渡到12月首个月度交货周期，周三美国芝加哥现货市场的柴油现货升贴水（Cash differentials）下滑，而汽油价格上涨。 市场参与者称，芝加哥超低硫柴油下跌15美分，交易价格较纽约商业交易所（NYMEX）超低硫柴油期货合约低40美分/加仑。 芝加哥CBOB汽油上涨5美分，交易价格较NYMEX汽油期货基准低18美分/加仑。",
-     "url": "https://wallstreetcn.com/livenews/3205976",
-     "category": "us_market",
-     "category_zh": "美股",
-     "category_en": "US Markets",
-     "time": "07:19",
-     "title_en": "As trading enters a new cycle, U.S. Chicago diesel prices have fallen sharply.",
-     "body_en": "Traders reported that as regional pipeline trades transitioned to the first monthly delivery cycle in December, diesel cash differentials in the U.S. Chicago spot market declined on Wednesday, while gasoline prices rose. Market participants reported that Chicago ultra-low sulfur diesel fell by 15 cents, trading at a 40-cent-per-gallon discount to the New York Mercantile Exchange (NYMEX) ultra-low sulfur diesel futures contract. Chicago CBOB gasoline rose by 5 cents, trading at 18 cents/gallon below the NYMEX gasoline futures benchmark.",
-     "id": "wscn-3205976"
-    }
-   ],
-   "story": {
-    "id": "morgan-1907",
-    "name_zh": "J.P. 摩根",
-    "name_en": "J.P. Morgan",
-    "era": "1907 · 纽约",
-    "title_zh": "把银行家锁进书房，直到他们答应救市",
-    "title_en": "The Night He Locked the Bankers In",
-    "body_zh": "一九〇七年十月纽约股市崩盘，没有央行兜底的美国眼看滑向恐慌。六十九岁的摩根把几十位银行总裁锁进书房，逼出两千五百万美元救市资金，凌晨签下协议，恐慌停了。五年后美联储成立。",
-    "body_en": "In October nineteen oh seven, New York was in panic. America had no central bank. J.P. Morgan, sixty-nine years old, summoned bank presidents to his library and locked the doors. The deal was signed after midnight. The panic stopped. Five years later, the Federal Reserve was born.",
-    "lines": [
-     {
-      "k": "narr",
-      "who": "Narrator",
-      "g": "N",
-      "en": "New York, October, nineteen oh seven. Depositors are lining up in the streets. America has no central bank, and the panic is spreading.",
-      "zh": "纽约，1907 年 10 月。储户在街头排起长队。美国没有央行，恐慌正在蔓延。"
-     },
-     {
-      "k": "narr",
-      "who": "Narrator",
-      "g": "N",
-      "en": "So the most powerful banker in America did something nobody would dare today.",
-      "zh": "于是，全美最有权势的银行家做了一件今天没人敢做的事。"
-     },
-     {
-      "k": "dial",
-      "who": "Morgan",
-      "g": "M2",
-      "en": "Gentlemen, you will all come to my library tonight. Bring your real numbers, not the ones for newspapers.",
-      "zh": "诸位，今晚都到我的书房来。带上真实的账目，别带给报纸看的那份。"
-     },
-     {
-      "k": "narr",
-      "who": "Narrator",
-      "g": "N",
-      "en": "He questioned each president one by one, behind closed doors, until the true holes were on the table.",
-      "zh": "他关门一个个逼问各位总裁，直到真实的窟窿全部摆上桌面。"
-     },
-     {
-      "k": "dial",
-      "who": "Morgan",
-      "g": "M2",
-      "en": "It is almost twelve o'clock. Nobody leaves this room until the papers are signed.",
-      "zh": "现在快十二点了。文件不签完，谁也别想出这个门。"
-     },
-     {
-      "k": "narr",
-      "who": "Narrator",
-      "g": "N",
-      "en": "After midnight, twenty-five million dollars was pledged. The panic stopped. Five years later, partly because of this night, the Federal Reserve was born.",
-      "zh": "午夜过后，两千五百万美元的救市资金凑齐了。恐慌停了。五年后，正因为这一夜，美联储诞生了。"
-     }
-    ]
-   },
-   "joke": {
-    "id": "shoeshine-boy",
-    "tag_zh": "1929年的擦鞋童",
-    "tag_en": "The Shoeshine Boy, 1929",
-    "title_zh": "擦鞋童都在荐股的那天，他清仓离场",
-    "title_en": "When the Shoeshine Boy Gave Stock Tips",
-    "body_zh": "一九二九年，约瑟夫·肯尼迪让擦鞋童擦鞋，小孩却热心地给他推荐起股票来。他回到办公室立刻清仓。他的逻辑是：连擦鞋童都在荐股，说明最后一批买家已经进场，接下来只有卖盘了。没过多久，大崩盘来了。这个观察后来被称为擦鞋童理论：当所有人都在谈论某样东西时，往往意味着它已经不便宜了。",
-    "body_en": "New York, nineteen twenty-nine. Joseph Kennedy got his shoes polished, and the shoeshine boy happily gave him stock tips. Kennedy walked back to his office and sold everything. His logic was sharp. If the shoeshine boy is giving stock tips, the last buyers have already arrived. Who is left to buy? Soon after, the market crashed. People still call it the shoeshine boy theory. When everybody talks about something, it is usually no longer cheap."
-   },
-   "story_audio": {
-    "file": "story.mp3",
-    "segments": [
-     {
-      "start": 0.25,
-      "dur": 13.477,
-      "k": "narr",
-      "who": "Narrator",
-      "g": "N"
-     },
-     {
-      "start": 14.277,
-      "dur": 5.035,
-      "k": "narr",
-      "who": "Narrator",
-      "g": "N"
-     },
-     {
-      "start": 19.863,
-      "dur": 7.525,
-      "k": "dial",
-      "who": "Morgan",
-      "g": "M2"
-     },
-     {
-      "start": 27.938,
-      "dur": 8.526,
-      "k": "narr",
-      "who": "Narrator",
-      "g": "N"
-     },
-     {
-      "start": 37.014,
-      "dur": 5.869,
-      "k": "dial",
-      "who": "Morgan",
-      "g": "M2"
-     },
-     {
-      "start": 43.433,
-      "dur": 13.699,
-      "k": "narr",
-      "who": "Narrator",
-      "g": "N"
-     }
-    ]
-   },
-   "audio_ready": true,
-   "voice_plan": "intro-michael+items-michael-heart-alt-v2",
-   "audio_hashes": {
-    "intro.mp3": "79e49ee29489",
-    "item-00.mp3": "c14265b7fca4",
-    "item-01.mp3": "9fe3dee51e29",
-    "item-02.mp3": "a51d1c92ed97",
-    "item-03.mp3": "bb8a76b49d3f",
-    "item-04.mp3": "a1dfea33fe5f",
-    "item-05.mp3": "bfcf1d813008",
-    "item-06.mp3": "e7ba24c14f08",
-    "item-07.mp3": "bc66ec488696",
-    "item-08.mp3": "96dcb41f8308",
-    "item-09.mp3": "d14f6392e970",
-    "item-10.mp3": "dafe7ac551ac",
-    "item-11.mp3": "0bb613d4e1d8",
-    "item-12.mp3": "ec8810490088",
-    "item-13.mp3": "1d8295bc3875",
-    "item-14.mp3": "16215d935182",
-    "item-15.mp3": "f32737795598",
-    "item-16.mp3": "d972a4889e2e",
-    "item-17.mp3": "f3aaa1a28fe6",
-    "story.mp3": "e965e6950383",
-    "joke.mp3": "e017c25b2b4f"
-   },
-   "story_plan": "storycast-v1(N-fable,M-adam,M2-michael,F-bella,F2-nicole,F3-heart)",
-   "broadcast": {
-    "file": "broadcast.mp3",
-    "segments": [
-     {
-      "file": "intro.mp3",
-      "start": 0.0,
-      "dur": 8.438
-     },
-     {
-      "file": "item-00.mp3",
-      "start": 9.338,
-      "dur": 80.147
-     },
-     {
-      "file": "item-01.mp3",
-      "start": 90.385,
-      "dur": 70.259
-     },
-     {
-      "file": "item-02.mp3",
-      "start": 161.544,
-      "dur": 61.258
-     },
-     {
-      "file": "item-03.mp3",
-      "start": 223.702,
-      "dur": 79.197
-     },
-     {
-      "file": "item-04.mp3",
-      "start": 303.799,
-      "dur": 64.123
-     },
-     {
-      "file": "item-05.mp3",
-      "start": 368.822,
-      "dur": 67.101
-     },
-     {
-      "file": "item-06.mp3",
-      "start": 436.823,
-      "dur": 71.727
-     },
-     {
-      "file": "item-07.mp3",
-      "start": 509.449,
-      "dur": 58.122
-     },
-     {
-      "file": "item-08.mp3",
-      "start": 568.471,
-      "dur": 54.667
-     },
-     {
-      "file": "item-09.mp3",
-      "start": 624.038,
-      "dur": 25.146
-     },
-     {
-      "file": "item-10.mp3",
-      "start": 650.084,
-      "dur": 49.248
-     },
-     {
-      "file": "item-11.mp3",
-      "start": 700.232,
-      "dur": 47.112
-     },
-     {
-      "file": "item-12.mp3",
-      "start": 748.244,
-      "dur": 52.559
-     },
-     {
-      "file": "item-13.mp3",
-      "start": 801.703,
-      "dur": 45.558
-     },
-     {
-      "file": "item-14.mp3",
-      "start": 848.161,
-      "dur": 48.105
-     },
-     {
-      "file": "item-15.mp3",
-      "start": 897.165,
-      "dur": 22.226
-     },
-     {
-      "file": "item-16.mp3",
-      "start": 920.291,
-      "dur": 53.167
-     },
-     {
-      "file": "item-17.mp3",
-      "start": 974.359,
-      "dur": 44.836
      }
     ]
    }
