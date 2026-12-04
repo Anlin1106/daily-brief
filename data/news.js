@@ -3,17 +3,17 @@ window.__BRIEF__ = {
  "meta": {
   "site_zh": "英文财经早报",
   "site_en": "The Daily Brief",
-  "updated_at": "2026-12-04 05:55",
+  "updated_at": "2026-12-04 19:23",
   "latest": "2026-12-04",
   "count": 18,
-  "mt_calls": 36
+  "mt_calls": 35
  },
  "editions": [
   {
    "date": "2026-12-04",
    "weekday_en": "Friday",
    "weekday_zh": "周五",
-   "generated_at": "2026-12-04 05:55",
+   "generated_at": "2026-12-04 19:23",
    "lead_en": "",
    "lead_zh": "",
    "indices": [
@@ -21,36 +21,36 @@ window.__BRIEF__ = {
      "name_zh": "上证指数",
      "name_en": "SSE Composite",
      "market": "CN",
-     "value": 3664.02,
-     "chg_pct": -0.1
+     "value": 3618.69,
+     "chg_pct": -1.24
     },
     {
      "name_zh": "深证成指",
      "name_en": "SZSE Component",
      "market": "CN",
-     "value": 11035.2,
-     "chg_pct": -0.25
+     "value": 10701.06,
+     "chg_pct": -3.03
     },
     {
      "name_zh": "创业板指",
      "name_en": "ChiNext",
      "market": "CN",
-     "value": 2464.51,
-     "chg_pct": -0.8
+     "value": 2354.09,
+     "chg_pct": -4.48
     },
     {
      "name_zh": "科创50",
      "name_en": "STAR 50",
      "market": "CN",
-     "value": 1383.2,
-     "chg_pct": -1.04
+     "value": 1361.08,
+     "chg_pct": -1.6
     },
     {
      "name_zh": "恒生指数",
      "name_en": "Hang Seng",
      "market": "HK",
-     "value": 22536.62,
-     "chg_pct": -0.56
+     "value": 22272.52,
+     "chg_pct": -1.17
     },
     {
      "name_zh": "道琼斯",
@@ -76,258 +76,282 @@ window.__BRIEF__ = {
    ],
    "items": [
     {
-     "ts": 1796272246,
+     "ts": 1796349898,
      "source": "华尔街见闻",
-     "title_zh": "早间要闻汇总：深成指半日涨0.4%，化工、民爆板块集体爆发",
-     "body_zh": "深成指半日涨0.4%，化工、民爆板块集体爆发。 恒指半日跌0.8%，恒生科技指数跌0.7%，理想汽车、小鹏集团等跌超2%。 中国银行间债市30年国债收益率早盘跌破2%，创2025年8月以来新低。 中国央行行长潘功胜：进一步完善人工智能企业融资支持体系，提升融资对科技创新支持强度和多元化水平。 中国11月RatingDog服务业PMI升至51.4，新业务和新出口订单继续保持增长。",
-     "url": "https://wallstreetcn.com/livenews/3209808",
-     "category": "commodity",
-     "category_zh": "商品",
-     "category_en": "Commodities",
-     "time": "12:30",
-     "title_en": "Morning News Roundup: The Shenzhen Composite Index rose 0.4% in the first half of the day, with the chemical and civil explosives sectors experiencing a collective surge.",
-     "body_en": "The Shenzhen Composite Index rose 0.4% in the morning session, with the chemical and civil explosives sectors experiencing a collective surge. The Hang Seng Index fell 0.8% in the morning session, while the Hang Seng Tech Index dropped 0.7%. Li Auto, XPeng Motors, and others fell by more than 2%. In the morning session, the 30-year Treasury yields in China's interbank bond market fell below 2%, reaching a new low since August 2025. Pan Gongsheng, Governor of China's PBOC: Further improve the financing support system for AI companies, and enhance the strength and diversification of financing support for technological innovation. China's RatingDog Services PMI rose to 51.4 in November, with new business and new export orders continuing to grow.",
-     "id": "wscn-3209808"
-    },
-    {
-     "ts": 1796332859,
-     "source": "华尔街见闻",
-     "title_zh": "美国参议院Gallego发函给CFPB、货币监理署（OCC）、联邦存款保险公",
-     "body_zh": "美国参议院Gallego发函给CFPB、货币监理署（OCC）、联邦存款保险公司（FDIC）、以及美联储理事鲍曼。 Gallego要求各监管部门在AI越狱问题上保护美国银行业的消费者。",
-     "url": "https://wallstreetcn.com/livenews/3210290",
-     "category": "macro",
-     "category_zh": "宏观",
-     "category_en": "Macro",
-     "time": "05:20",
-     "title_en": "U.S. Senator Gallego sent a letter to the CFPB, the Office of the Comptroller of the Currency (OCC), and the Federal Deposit Insurance Corporation (FDIC).",
-     "body_en": "U.S. Senator Gallego sent a letter to the CFPB, the Office of the Comptroller of the Currency (OCC), the Federal Deposit Insurance Corporation (FDIC), and Federal Reserve Board Member Bowman. Gallego called on the regulatory agencies to protect consumers in the U.S. banking sector from the issue of AI jailbreaking.",
-     "id": "wscn-3210290"
-    },
-    {
-     "ts": 1796325270,
-     "source": "新浪财经",
-     "title_zh": "新云服务商Nscale推迟上市至明年 AI数据中心融资压力加剧",
-     "body_zh": "英国新云服务商Nscale Plc将首次公开募股（IPO）推迟至明年，这加大了该公司筹集资金以履行对Anthropic和微软等数据中心客户承诺的压力。",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkawvxt2090550.shtml",
-     "category": "macro",
-     "category_zh": "宏观",
-     "category_en": "Macro",
-     "time": "03:14",
-     "title_en": "New cloud service provider Nscale postpones its IPO until next year as financing pressure for AI data centers intensifies.",
-     "body_en": "UK-based cloud services provider Nscale Plc has postponed its initial public offering (IPO) until next year, increasing the pressure on the company to raise funds to fulfill its commitments to data center customers such as Anthropic and Microsoft.",
-     "id": "sina-comos:nkawvxt2090550"
-    },
-    {
-     "ts": 1796327898,
-     "source": "华尔街见闻",
-     "title_zh": "特朗普：沃什估计就业人数将很高",
-     "body_zh": "非农就业报告出炉前一天，美国总统特朗普称：今早接到美联储主席沃什的电话。 沃什赞赏了经济形势。 沃什预计就业人数将很高。 我们应该支付更低的利率。",
-     "url": "https://wallstreetcn.com/livenews/3210257",
-     "category": "hk_market",
-     "category_zh": "港股",
-     "category_en": "HK Markets",
-     "time": "03:58",
-     "title_en": "Trump: Kevin Warsh estimates that the number of jobs will be high.",
-     "body_en": "The day before the release of the Non-Farm Payrolls report, U.S. President Trump stated: \"I received a call from Federal Reserve Chairman Kevin Warsh this morning.\" Kevin Warsh praised the state of the economy. Kevin Warsh expects the number of jobs to be high. We should be paying lower interest rates.",
-     "id": "wscn-3210257"
-    },
-    {
-     "ts": 1796329698,
-     "source": "新浪财经",
-     "title_zh": "美国参议院委员会同意在卢特尼克不按承诺作证时将发传票",
-     "body_zh": "美国参议院银行委员会同意，如果商务部长霍华德·卢特尼克食言，未按承诺于本月晚些时候出席听证会作证，可向他发出传票。两党议员要求卢特尼克解释自己在英伟达丑闻中所扮...",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkaxafs8761147.shtml",
-     "category": "macro",
-     "category_zh": "宏观",
-     "category_en": "Macro",
-     "time": "04:28",
-     "title_en": "U.S. Senate Committee Agrees to Issue Subpoena If Lutnick Fails to Testify as Promised.",
-     "body_en": "The U.S. Senate Banking Committee has agreed that if Secretary of Commerce Howard Lutnick fails to fulfill his commitment to testify at a hearing later this month, he may be subpoenaed. Bipartisan lawmakers have demanded that Lutnick explain his role in the Nvidia scandal...",
-     "id": "sina-comos:nkaxafs8761147"
-    },
-    {
-     "ts": 1796315133,
-     "source": "华尔街见闻",
-     "title_zh": "黄仁勋出席美国参议院听证会",
-     "body_zh": "美国芯片巨头英伟达公司首席执行官黄仁勋3日上午出席国会参议院银行委员会举行的公开听证会，就维护美国在人工智能领域的优势和遵守芯片出口管制等话题接受质询。 黄仁勋当天在开场陈述中首先回顾了自己在美国的成长经历，并表示美国必须赢得全球人工智能领域的竞争，因为这对美国的国家安全和经济繁荣至关重要。他表示，英伟达在贸易合规方面进行了大量投入，有专门团队聚焦于美国政府的出口管制政策。",
-     "url": "https://wallstreetcn.com/livenews/3210188",
-     "category": "bond",
-     "category_zh": "债券",
-     "category_en": "Bonds",
-     "time": "00:25",
-     "title_en": "Jensen Huang Attends U.S. Senate Hearing.",
-     "body_en": "On the morning of the 3rd, Jensen Huang, CEO of U.S. chip giant Nvidia, attended a public hearing held by the U.S. Senate Banking Committee, where he faced questions on topics such as maintaining U.S. leadership in artificial intelligence and complying with chip export controls. In his opening statement that day, Jensen Huang first reflected on his upbringing in the United States and stated that the U.S. must win the global competition in the field of artificial intelligence, as it is crucial for the country's national security and economic prosperity. He stated that Nvidia has invested heavily in trade compliance, with dedicated teams focused on the U.S. government's export control policies.",
-     "id": "wscn-3210188"
-    },
-    {
-     "ts": 1796333326,
-     "source": "华尔街见闻",
-     "title_zh": "黄金ETF收涨2.2%，领跑美股大类资产类ETF，布油基金跌约3.1%",
-     "body_zh": "周四（12月3日），黄金ETF收涨2.21%，新兴市场ETF涨0.98%，纳斯达克100指数涨0.89%，巴克莱美国可转债ETF、美国房地产ETF、做多美元指数至多涨0.27%，标普500 ETF涨0.04%。 日元做多收跌0.02%，罗素2000指数ETF跌0.09%，农产品基金跌0.11%，道指ETF跌0.17%，欧元做多跌0.25%，大豆基金跌1.5%，美国布伦特油价基金跌3.07%。",
-     "url": "https://wallstreetcn.com/livenews/3210293",
-     "category": "macro",
-     "category_zh": "宏观",
-     "category_en": "Macro",
-     "time": "05:28",
-     "title_en": "Gold ETFs rose 2.2%, leading the US stock broad asset class ETFs, while Brent oil funds fell by about 3.1%.",
-     "body_en": "On Thursday (December 3), the Gold ETF closed up 2.21%, the Emerging Markets ETF rose 0.98%, the Nasdaq 100 Index rose 0.89%, the Barclays U.S. Convertible Bond ETF, the U.S. Real Estate ETF, and the Long U.S. Dollar Index rose by up to 0.27%, and the S&P 500 ETF rose 0.04%. The long position in the Japanese yen closed down 0.02%, the Russell 2000 Index ETF fell 0.09%, the Agricultural Products Fund fell 0.11%, the Dow Jones ETF fell 0.17%, the long position in the euro fell 0.25%, the Soybean Fund fell 1.5%, and the U.S. Brent Oil Price Fund fell 3.07%.",
-     "id": "wscn-3210293"
-    },
-    {
-     "ts": 1796329396,
-     "source": "华尔街见闻",
-     "title_zh": "据知情人士透露，OpenAI和Anthropic的披露引发了美国国家安全局（",
-     "body_zh": "据知情人士透露，OpenAI和Anthropic的披露引发了美国国家安全局（NSA）及科技行业的警告，强调企业迫切需要采用先进的加密技术。 报道指出，这些发现表明，现有的加密标准将比预期更早地面临来自人工智能（AI）的威胁。 OpenAI、Anthropic与美国政府就针对这些披露的应对措施进行了合作。",
-     "url": "https://wallstreetcn.com/livenews/3210269",
-     "category": "a_share",
-     "category_zh": "A股",
-     "category_en": "A-Shares",
-     "time": "04:23",
-     "title_en": "According to sources, the disclosures by OpenAI and Anthropic have prompted the U.S. National Security Agency (NSA).",
-     "body_en": "According to informed sources, the disclosures by OpenAI and Anthropic have prompted warnings from the U.S. National Security Agency (NSA) and the tech industry, emphasizing the urgent need for companies to adopt advanced encryption technologies. The report indicates that these findings suggest existing encryption standards will face threats from artificial intelligence (AI) sooner than anticipated. OpenAI, Anthropic, and the U.S. government have collaborated on response measures to these disclosures.",
-     "id": "wscn-3210269"
-    },
-    {
-     "ts": 1796325773,
-     "source": "新浪财经",
-     "title_zh": "12月4日外盘头条：特朗普再次力挺黄仁勋 AI技术突破并未攻破RSA加密技术 叙利亚海军司令在沙特阿拉伯身亡",
-     "body_zh": "全球财经媒体昨夜今晨共同关注的头条新闻主要有： 1、特朗普再次力挺黄仁勋 称若未发现问题就应结束对英伟达的调查 2、消息称特斯拉与 SpaceX 拟于圣诞节前宣布超级合并...",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkaxafv0004169.shtml",
-     "category": "macro",
-     "category_zh": "宏观",
-     "category_en": "Macro",
-     "time": "03:22",
-     "title_en": "December 4th Overseas Headlines: Trump once again strongly supports Jensen Huang; AI technological breakthroughs have not cracked RSA encryption technology; Syrian Navy Commander dies in Saudi Arabia.",
-     "body_en": "The main headlines that global financial media were focusing on last night and this morning are: 1. Trump once again strongly supports Jensen Huang, stating that if no issues are found, the investigation into Nvidia should be concluded. 2. Reports indicate that Tesla and SpaceX plan to announce a super merger before Christmas...",
-     "id": "sina-comos:nkaxafv0004169"
-    },
-    {
-     "ts": 1796331942,
-     "source": "华尔街见闻",
-     "title_zh": "DocuSign预计四季度营收9.10亿-9.12亿美元，分析师预期9.10",
-     "body_zh": "DocuSign预计四季度营收9.10亿-9.12亿美元，分析师预期9.109亿美元。",
-     "url": "https://wallstreetcn.com/livenews/3210280",
-     "category": "macro",
-     "category_zh": "宏观",
-     "category_en": "Macro",
-     "time": "05:05",
-     "title_en": "DocuSign expects Q4 revenue of $910 million to $912 million, while analysts forecast $910 million.",
-     "body_en": "DocuSign expects fourth-quarter revenue of $910 million to $912 million, compared with analysts' expectations of $910.9 million.",
-     "id": "wscn-3210280"
-    },
-    {
-     "ts": 1796329898,
-     "source": "华尔街见闻",
-     "title_zh": "美债价格在非农前夜冲高回落",
-     "body_zh": "周四（12月3日）纽约尾盘，美国10年期国债收益率涨1.21个基点，报5.0744%，大致呈现出M形走势、北京时间20:53跌至5.0057%刷新日低。 两年期美债收益率在美国非农就业报告披露前一天大致持平，报4.8581%，日内迄今整体交投于4.8769%-4.7871%区间、北京时间20:19刷新日低；30年期美债收益率涨1.06个基点，报5.4151%。",
-     "url": "https://wallstreetcn.com/livenews/3210270",
-     "category": "hk_market",
-     "category_zh": "港股",
-     "category_en": "HK Markets",
-     "time": "04:31",
-     "title_en": "U.S. Treasury prices surged and then fell on the eve of the non-farm payrolls report.",
-     "body_en": "At the close of trading in New York on Thursday (December 3), the U.S. 10-year Treasury yield rose by 1.21 basis points to 5.0744%, generally showing an M-shaped trend. At 20:53 Beijing time, it fell to 5.0057%, hitting a new intraday low. The two-year U.S. Treasury yield remained largely flat the day before the release of the U.S. non-farm payrolls report, at 4.8581%. So far, it has generally traded within the 4.8769%-4.7871% range, hitting an intraday low at 20:19 Beijing time. The 30-year U.S. Treasury yield rose by 1.06 basis points to 5.4151%.",
-     "id": "wscn-3210270"
-    },
-    {
-     "ts": 1796325493,
-     "source": "华尔街见闻",
-     "title_zh": "美银：尽管铜价遭遇暴跌，但需求依然坚挺",
-     "body_zh": "美国银行表示，尽管市场对人工智能（AI）支出的前景产生了越来越多的疑虑，该行依然对铜金属保持建设性看法。该机构认为，近期铜价的抛售风险，掩盖了由全球经济电气化所驱动的更广泛的需求激增。 美银金属研究主管迈克尔·维德默（Michael Widmer）在周四该行的2027年展望发布会上表示，随着投资者重新评估数据中心的前景，科技股的暴跌已拖累铜价走低；",
-     "url": "https://wallstreetcn.com/livenews/3210248",
-     "category": "a_share",
-     "category_zh": "A股",
-     "category_en": "A-Shares",
-     "time": "03:18",
-     "title_en": "Bank of America: Despite the sharp drop in copper prices, demand remains strong.",
-     "body_en": "Bank of America stated that despite growing market skepticism about the outlook for artificial intelligence (AI) spending, the bank remains constructive on copper. The institution believes that the recent risk of a copper price sell-off has overshadowed the broader surge in demand driven by the electrification of the global economy. At the bank's 2027 outlook presentation on Thursday, Michael Widmer, Head of Metals Research at Bank of America, stated that the sharp decline in tech stocks has dragged down copper prices as investors reassess the prospects for data centers.",
-     "id": "wscn-3210248"
-    },
-    {
-     "ts": 1796297742,
-     "source": "华尔街见闻",
-     "title_zh": "上海：在芯片设计制造、创新药研发、通用人工智能等产业链核心环节，开展专利挖掘、全球布局与侵权风险预警",
-     "body_zh": "上海市人民政府办公厅发布关于印发《上海市强化跨部门协同管理 推进知识产权全链条高质量发展行动方案》的通知。通知提到，加强知识产权高质量布局。面向我市现代化产业体系，分类实施知识产权国际竞争力提升项目，在芯片设计制造、创新药研发、通用人工智能等产业链核心环节，开展专利挖掘、全球布局与侵权风险预警。建立健全未来产业前沿技术专利研判机制，提早布局基础、核心专利。",
-     "url": "https://wallstreetcn.com/livenews/3210043",
-     "category": "bond",
-     "category_zh": "债券",
-     "category_en": "Bonds",
-     "time": "19:35",
-     "title_en": "Shanghai: Conducting patent mining, global deployment, and infringement risk warnings in core segments of the industrial chain, such as chip design and manufacturing, innovative drug R&D, and general artificial intelligence.",
-     "body_en": "The General Office of the Shanghai Municipal People's Government issued a notice on the promulgation of the \"Shanghai Action Plan for Strengthening Cross-Departmental Collaborative Management and Promoting High-Quality Development of the Entire Intellectual Property Chain.\" The notice mentions strengthening the high-quality deployment of intellectual property rights. In line with the city's modernized industrial system, projects to enhance international competitiveness in intellectual property will be implemented by category. Patent mining, global deployment, and infringement risk warnings will be carried out in core segments of the industrial chain, such as chip design and manufacturing, innovative drug research and development, and general artificial intelligence. Establish and improve a mechanism for assessing patents for cutting-edge technologies in future industries, and proactively secure foundational and core patents.",
-     "id": "wscn-3210043"
-    },
-    {
-     "ts": 1796329289,
-     "source": "华尔街见闻",
-     "title_zh": "印度汽车制造商JSW Motors首次披露年度运营目标，计划2027年通过四",
-     "body_zh": "印度汽车制造商JSW Motors首次披露年度运营目标，计划2027年通过四款车型发货10万辆。",
-     "url": "https://wallstreetcn.com/livenews/3210266",
-     "category": "a_share",
-     "category_zh": "A股",
-     "category_en": "A-Shares",
-     "time": "04:21",
-     "title_en": "Indian automaker JSW Motors discloses its annual operational targets for the first time, planning to achieve them by 2027 through four [text cut off].",
-     "body_en": "Indian automaker JSW Motors has disclosed its annual operational targets for the first time, planning to deliver 100,000 vehicles through four models by 2027.",
-     "id": "wscn-3210266"
-    },
-    {
-     "ts": 1796326259,
-     "source": "华尔街见闻",
-     "title_zh": "WTI 1月原油期货收跌2.63美元，跌幅3.02%，报84.36美元/桶",
-     "body_zh": "布伦特2月原油期货收跌2.39美元，跌幅2.51%，报92.94美元/桶。 NYMEX 1月天然气期货收报3.6590美元/百万英热单位。 NYMEX 1月汽油期货收报2.5128美元/加仑，NYMEX 1月取暖油期货收报3.5901美元/加仑。",
-     "url": "https://wallstreetcn.com/livenews/3210255",
-     "category": "a_share",
-     "category_zh": "A股",
-     "category_en": "A-Shares",
-     "time": "03:30",
-     "title_en": "WTI January crude oil futures closed down $2.63, or 3.02%, at $84.36 per barrel.",
-     "body_en": "Brent February crude oil futures closed down $2.39, or 2.51%, at $92.94 per barrel. NYMEX January natural gas futures closed at $3.6590/MMBtu. NYMEX January gasoline futures closed at $2.5128/gallon, and NYMEX January heating oil futures closed at $3.5901/gallon.",
-     "id": "wscn-3210255"
-    },
-    {
-     "ts": 1796318078,
-     "source": "华尔街见闻",
-     "title_zh": "国际铜夜盘收涨0.07%，沪铜收涨0.05%，沪铝收跌0.49%，沪锌收跌0",
-     "body_zh": "国际铜夜盘收涨0.07%，沪铜收涨0.05%，沪铝收跌0.49%，沪锌收跌0.12%，沪铅收涨0.2%，沪镍收跌0.38%，沪锡收跌0.74%。 氧化铝夜盘收涨0.15%，铝合金收涨0.15%。 不锈钢夜盘收涨0.04%。",
-     "url": "https://wallstreetcn.com/livenews/3210210",
-     "category": "commodity",
-     "category_zh": "商品",
-     "category_en": "Commodities",
-     "time": "01:14",
-     "title_en": "International copper closed up 0.07% in the night session, Shanghai copper closed up 0.05%, Shanghai aluminum closed down 0.49%, and Shanghai zinc closed down 0%.",
-     "body_en": "The London Metal Exchange (LME) copper night session closed up 0.07%, Shanghai Copper closed up 0.05%, Shanghai Aluminum closed down 0.49%, Shanghai Zinc closed down 0.12%, Shanghai Lead closed up 0.2%, Shanghai Nickel closed down 0.38%, and Shanghai Tin closed down 0.74%. The night session for alumina closed up 0.15%, and aluminum alloy closed up 0.15%. Stainless steel night trading closed up 0.04%.",
-     "id": "wscn-3210210"
-    },
-    {
-     "ts": 1796324442,
-     "source": "华尔街见闻",
-     "title_zh": "俄国防部称打击乌数据中心、无人机工厂及船只",
-     "body_zh": "俄罗斯国防部3日发布通报说，俄武装部队当天下午使用无人机打击为乌克兰武装部队服务的数据中心、能源基础设施、无人机生产车间、无人艇储存点及船只。据俄新社报道，该通报说，俄军打击基辅州维什戈罗德区一处为乌军服务的数据中心，以及基辅州和基辅市两座为乌克兰军工企业供电的330千伏变电站。俄军还打击乌南部敖德萨州一处无人机生产车间和一处无人艇仓库。此外，俄军在敖德萨以东的黑海海域击中一艘为乌军运送军民两用物资的干货船。",
-     "url": "https://wallstreetcn.com/livenews/3210243",
-     "category": "commodity",
-     "category_zh": "商品",
-     "category_en": "Commodities",
-     "time": "03:00",
-     "title_en": "Russia's Ministry of Defense claims to have targeted Ukrainian data centers, drone factories, and vessels.",
-     "body_en": "On September 3, the Russian Ministry of Defense issued a statement saying that in the afternoon of that day, Russian armed forces used drones to strike data centers, energy infrastructure, drone production facilities, unmanned surface vessel storage sites, and vessels that serve the Ukrainian armed forces. According to TASS, the statement said that Russian forces struck a data center serving the Ukrainian Armed Forces in the Vyshhorod District of Kyiv Oblast, as well as two 330-kilovolt substations in Kyiv Oblast and Kyiv City that supply power to Ukrainian military-industrial enterprises. Russian forces also targeted a drone production facility and an unmanned surface vessel storage site in Ukraine's southern Odesa Oblast. In addition, Russian forces struck a dry cargo ship in the Black Sea east of Odesa that was transporting dual-use military and civilian supplies for the Ukrainian Armed Forces.",
-     "id": "wscn-3210243"
-    },
-    {
-     "ts": 1796331615,
-     "source": "华尔街见闻",
-     "title_zh": "标普收平，科技股上涨，黄仁勋在美国国会山经历“飓风一样的”听证会",
-     "body_zh": "标普500指数收涨4.72点，涨幅0.06%，报7405.98点，早盘低开高走，大部分时间高位窄幅震荡。标普500相等权重指数涨0.45%，报8878.49点。 道琼斯工业平均指数收跌100.45点，跌幅0.2%，报51156.87点。 纳斯达克综合指数（纳指）收涨84.007点，涨幅0.34%，报24773.019点。 纳斯达克100指数收涨243.437点，涨幅0.89%，报27610.993点。",
-     "url": "https://wallstreetcn.com/livenews/3210275",
+     "title_zh": "报道：OpenAI 11月年化营收比内部目标低近20%，与两个月前的水平基本持平",
+     "body_zh": "OpenAI正落后于其设定的第四季度内部营收目标，这使其在潜在的IPO之前面临着更大的财务改善压力。知情人士透露，自第三季度末以来，这家ChatGPT开发商在提振销售额方面一直举步维艰，这在很大程度上是因为其最新模型GPT-6.2反响平平。知情人士表示，截至11月底，OpenAI的年化营收指标为500亿美元，与两个月前的水平基本持平，较第四季度内部预期低了近20%。（华尔街日报）",
+     "url": "https://wallstreetcn.com/livenews/3210370",
      "category": "us_market",
      "category_zh": "美股",
      "category_en": "US Markets",
-     "time": "05:00",
-     "title_en": "S&P closes flat, tech stocks rise, and Jensen Huang faces a \"hurricane-like\" hearing on Capitol Hill.",
-     "body_en": "The S&P 500 Index closed up 4.72 points, or 0.06%, at 7405.98 points. It opened lower in the morning but then rose, fluctuating narrowly at high levels for most of the session. The S&P 500 Equal Weight Index rose 0.45% to 8878.49 points. The Dow Jones Industrial Average closed down 100.45 points, or 0.2%, at 51,156.87 points. The Nasdaq Composite Index (Nasdaq) closed up 84.007 points, or 0.34%, at 24,773.019 points. The Nasdaq 100 Index closed up 243.437 points, or 0.89%, at 27,610.993 points.",
-     "id": "wscn-3210275"
+     "time": "10:04",
+     "title_en": "Report: OpenAI's annualized revenue in November was nearly 20% lower than its internal target, and largely flat compared to two months prior.",
+     "body_en": "OpenAI is falling behind its internal revenue target for the fourth quarter, putting it under greater pressure to improve its financials ahead of a potential IPO. According to sources, the ChatGPT developer has struggled to boost sales since the end of the third quarter, largely due to the lackluster response to its latest model, GPT-6.2. According to sources, as of the end of November, OpenAI's annualized revenue target stood at $50 billion, largely unchanged from two months prior and nearly 20% below the internal forecast for the fourth quarter. (The Wall Street Journal).",
+     "id": "wscn-3210370"
+    },
+    {
+     "ts": 1796381173,
+     "source": "华尔街见闻",
+     "title_zh": "中国证券业协会公布2026年证券公司投行业务质量评价结果",
+     "body_zh": "本次评价对象为2025年1月1日至12月31日开展股票保荐、债券承销、并购重组财务顾问和全国股转公司（北交所）相关投行业务的证券公司，仅开展持续督导业务的证券公司未纳入评价范围。根据《证券公司投行业务质量评价办法（2025年修订）》，评价结果分为A、B、C三类，本次评价结果A类14家、B类64家、C类14家。",
+     "url": "https://wallstreetcn.com/livenews/3210639",
+     "category": "macro",
+     "category_zh": "宏观",
+     "category_en": "Macro",
+     "time": "18:46",
+     "title_en": "The Securities Association of China Announces the Results of the 2026 Securities Company Investment Banking Business Quality Assessment.",
+     "body_en": "The subjects of this evaluation are securities companies that, from January 1 to December 31, 2025, engaged in stock sponsorship, bond underwriting, financial advisory services for mergers and acquisitions, and related investment banking businesses at the National Equities Exchange and Quotations (Beijing Stock Exchange). Securities companies that only conduct ongoing supervision services are not included in the scope of this evaluation. According to the Measures for the Evaluation of the Quality of Investment Banking Business of Securities Companies (2025 Revision), the evaluation results are divided into three categories: A, B, and C. In this evaluation, 14 firms were rated as Category A, 64 as Category B, and 14 as Category C.",
+     "id": "wscn-3210639"
+    },
+    {
+     "ts": 1796380288,
+     "source": "华尔街见闻",
+     "title_zh": "欧洲央行管委Radev",
+     "body_zh": "再次加息是切实可能的。 再次调整利率并不意味着会有一系列加息。 若价格压力持续存在，必须准备好采取行动。",
+     "url": "https://wallstreetcn.com/livenews/3210636",
+     "category": "macro",
+     "category_zh": "宏观",
+     "category_en": "Macro",
+     "time": "18:31",
+     "title_en": "ECB Governing Council Member Radev.",
+     "body_en": "Another rate hike is indeed possible. Another interest rate adjustment does not necessarily mean a series of rate hikes. If price pressures persist, we must be prepared to take action.",
+     "id": "wscn-3210636"
+    },
+    {
+     "ts": 1796378959,
+     "source": "华尔街见闻",
+     "title_zh": "国家发改委发布《能源行业行政处罚案件违法所得认定办法》",
+     "body_zh": "其中指出，违法所得是指实施违法行为所取得的款项。违法所得应当与当事人所实施的违法行为直接相关，是当事人基于该违法行为直接获得的款项。违法行为实施完毕，尚未实际收到付款的，该应收款计入违法所得。与违法行为直接相关的原材料购进价款、人工成本、安全生产费用等合理必要支出，可以在认定违法所得时予以扣除。",
+     "url": "https://wallstreetcn.com/livenews/3210629",
+     "category": "macro",
+     "category_zh": "宏观",
+     "category_en": "Macro",
+     "time": "18:09",
+     "title_en": "The NDRC issues the \"Measures for Determining Illegal Income in Administrative Penalty Cases in the Energy Industry\"",
+     "body_en": "It states that illegal gains refer to the funds obtained from committing illegal acts. Illegal gains shall be directly related to the illegal acts committed by the party and shall be the funds directly obtained by the party as a result of the illegal acts. If the illegal act has been completed but the payment has not yet been actually received, the receivable shall be included in the illegal gains. Reasonable and necessary expenses directly related to the illegal act, such as the purchase price of raw materials, labor costs, and work safety expenses, may be deducted when determining the illegal gains.",
+     "id": "wscn-3210629"
+    },
+    {
+     "ts": 1796376406,
+     "source": "华尔街见闻",
+     "title_zh": "事关“老鼠仓”，证监会公开征求意见",
+     "body_zh": "中国证监会12月4日宣布，为严厉打击利用未公开信息交易违法行为、切实保护投资者合法权益，起草了《利用未公开信息交易案件行政处罚实施规则（征求意见稿）》，现向社会公开征求意见。",
+     "url": "https://wallstreetcn.com/livenews/3210601",
+     "category": "a_share",
+     "category_zh": "A股",
+     "category_en": "A-Shares",
+     "time": "17:26",
+     "title_en": "The CSRC publicly solicits opinions regarding \"front-running\"",
+     "body_en": "On December 4, the China Securities Regulatory Commission (CSRC) announced that in order to crack down on illegal trading using undisclosed information and effectively protect the lawful rights and interests of investors, it has drafted the \"Implementation Rules for Administrative Penalties in Cases of Trading Using Undisclosed Information (Draft for Comments)\" and is now soliciting public comments.",
+     "id": "wscn-3210601"
+    },
+    {
+     "ts": 1796376092,
+     "source": "华尔街见闻",
+     "title_zh": "中国证监会就《利用未公开信息交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
+     "body_zh": "《规则》共二十四条，主要内容包括： 一是规范“利用未公开信息交易”的认定。违法主体方面，《规则》列举了部分法律、行政法规明确规定的违法主体，同时将“法律、行政法规和规章规定的其他主体”和“实际承担或者履行第一项至第四项所列主体职责的主体”纳入规制范围。未公开信息方面，明确未公开信息为内幕信息以外的其他未公开的信息，并对常见的未公开信息类型予以明确。",
+     "url": "https://wallstreetcn.com/livenews/3210599",
+     "category": "a_share",
+     "category_zh": "A股",
+     "category_en": "A-Shares",
+     "time": "17:21",
+     "title_en": "China: The CSRC Seeks Public Comments on the \"Implementation Rules for Administrative Penalties in Cases Involving Trading Based on Undisclosed Information (Draft for Comment)\"",
+     "body_en": "The Rules consist of twenty-four articles, the main contents of which include: First, the regulation of the determination of \"trading based on undisclosed information.\" Regarding the violating entities, the Rules list some violating entities explicitly stipulated in laws and administrative regulations, and also include \"other entities stipulated in laws, administrative regulations, and rules\" and \"entities that actually assume or perform the duties of the entities listed in Items 1 to 4\" within the scope of regulation. Regarding undisclosed information, it is clarified that undisclosed information refers to information other than insider information that has not been disclosed, and common types of undisclosed information are specified.",
+     "id": "wscn-3210599"
+    },
+    {
+     "ts": 1796376014,
+     "source": "华尔街见闻",
+     "title_zh": "中国证监会就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
+     "body_zh": "《规则》体现从严监管，扎紧织密制度笼子。例如：在内幕信息的认定方面，规定发行人自愿披露的重大事项、宏观政策等出台或者调整、有关主管部门对项目、规划、产品、业务等的审批，对相关发行人证券的市场价格有重大影响的，属于内幕信息。在内幕交易主体方面，规定基于职责、工作、合作等途径可以获取内幕信息的人员属于内幕信息的知情人。在内幕交易行为方面，明确被动获取内幕信息后明知是内幕信息而实施交易的，构成内幕交易。",
+     "url": "https://wallstreetcn.com/livenews/3210597",
+     "category": "a_share",
+     "category_zh": "A股",
+     "category_en": "A-Shares",
+     "time": "17:20",
+     "title_en": "China: The CSRC Seeks Public Comments on the \"Rules for the Implementation of Administrative Penalties in Insider Trading Cases in the Securities Market (Draft for Comment)\"",
+     "body_en": "The Rules reflect stricter regulation and tighten the institutional framework. For example, in terms of the determination of inside information, it is stipulated that material matters voluntarily disclosed by the issuer, the introduction or adjustment of macro policies, and the approval of projects, plans, products, and businesses by relevant authorities that have a significant impact on the market price of the securities of the relevant issuer are considered inside information. Regarding the parties involved in insider trading, it is stipulated that individuals who can obtain insider information through means such as their duties, work, or cooperation are considered insiders with access to insider information. Regarding insider trading activities, it is explicitly stated that engaging in transactions after passively obtaining insider information, with full knowledge that it is insider information, constitutes insider trading.",
+     "id": "wscn-3210597"
+    },
+    {
+     "ts": 1796379488,
+     "source": "华尔街见闻",
+     "title_zh": "上交所：本周对*ST瑞茂等退市风险警示股票、全筑股份等波动幅度较大的股票进行重点监控",
+     "body_zh": "2026年11月30日至2026年12月4日，上交所对158起拉抬打压、虚假申报等证券异常交易行为采取了自律监管措施，对*ST瑞茂等退市风险警示股票、全筑股份等波动幅度较大的股票进行重点监控，对40起上市公司重大事项等进行专项核查，向证监会上报涉嫌违法违规案件线索1起。",
+     "url": "https://wallstreetcn.com/livenews/3210632",
+     "category": "macro",
+     "category_zh": "宏观",
+     "category_en": "Macro",
+     "time": "18:18",
+     "title_en": "Shanghai Stock Exchange: This week, focus will be placed on monitoring stocks with delisting risk warnings, such as *ST Ruimao, and stocks with significant price fluctuations, such as QuanZhu Co., Ltd.",
+     "body_en": "From November 30, 2026, to December 4, 2026, the SSE took self-regulatory measures against 158 cases of abnormal securities trading, such as price manipulation and false declarations. It focused on monitoring stocks with delisting risk warnings, such as *ST Ruimao, and stocks with significant price fluctuations, such as Quanzhu Co., Ltd. The SSE also conducted special verifications of 40 major events involving listed companies and reported one lead on a suspected violation of laws and regulations to the CSRC.",
+     "id": "wscn-3210632"
+    },
+    {
+     "ts": 1796377104,
+     "source": "华尔街见闻",
+     "title_zh": "四方光电",
+     "body_zh": "收到1家国际知名汽车主机厂热失控传感器项目定点通知，合同总金额预计1.16亿元（未税），预计2028年开始交付，生命周期8年。项目定点合同不构成实质性订单，截至公告披露日尚未签订订单及交付产品，不会对公司本年度业绩产生重大影响。",
+     "url": "https://wallstreetcn.com/livenews/3210607",
+     "category": "a_share",
+     "category_zh": "A股",
+     "category_en": "A-Shares",
+     "time": "17:38",
+     "title_en": "Sifang Optoelectronics.",
+     "body_en": "We received a designation notice for a thermal runaway sensor project from an internationally renowned automotive OEM. The total contract value is estimated at RMB 116 million (excluding tax), with deliveries expected to commence in 2028 and a lifecycle of 8 years. The project designation contract does not constitute a substantive order. As of the announcement date, no order has been signed and no products have been delivered. Therefore, it will not have a material impact on the Company's performance for the current year.",
+     "id": "wscn-3210607"
+    },
+    {
+     "ts": 1796353991,
+     "source": "华尔街见闻",
+     "title_zh": "美国政府官员周四会见了《人工智能协议》的签署方",
+     "body_zh": "白宫在一份声明中表示，特朗普政府人工智能工作组的成员周四与签署了该政府《人工智能协议》 的企业代表举行了会晤，讨论了该协议的实施情况，并确定了部分监管里程碑的日期。白宫表示，政府官员会见了SpaceX 、谷歌 、Meta、英伟达、OpenAI以及Anthropic的代表。这些公司“将力争在2027年1月31日前召开由董事会成员组成的独立委员会会议，审查其对《协议》的遵守情况”。",
+     "url": "https://wallstreetcn.com/livenews/3210400",
+     "category": "us_market",
+     "category_zh": "美股",
+     "category_en": "US Markets",
+     "time": "11:13",
+     "title_en": "U.S. government officials met with signatories of the Artificial Intelligence Agreement on Thursday.",
+     "body_en": "In a statement, the White House said that members of the Trump administration's AI task force met on Thursday with representatives of companies that have signed the government's AI Agreement to discuss the implementation of the agreement and set dates for some regulatory milestones. The White House stated that government officials met with representatives from SpaceX, Google, Meta, Nvidia, OpenAI, and Anthropic. These companies \"will strive to convene a meeting of an independent committee composed of board members by January 31, 2027, to review their compliance with the Agreement.\"",
+     "id": "wscn-3210400"
+    },
+    {
+     "ts": 1796351721,
+     "source": "华尔街见闻",
+     "title_zh": "纳斯达克100指数期货下跌1%，此前有报道称OpenAI营收未达目标",
+     "body_zh": "纳斯达克100指数期货下跌1%，此前有报道称OpenAI营收未达目标",
+     "url": "https://wallstreetcn.com/livenews/3210385",
+     "category": "us_market",
+     "category_zh": "美股",
+     "category_en": "US Markets",
+     "time": "10:35",
+     "title_en": "Nasdaq 100 futures fell 1% after reports that OpenAI's revenue fell short of targets.",
+     "body_en": "Nasdaq 100 futures fell 1% after reports that OpenAI's revenue fell short of targets.",
+     "id": "wscn-3210385"
+    },
+    {
+     "ts": 1796346641,
+     "source": "华尔街见闻",
+     "title_zh": "1月中国物流业景气指数为50.9% 连续7个月保持扩张",
+     "body_zh": "中国物流与采购联合会发布11月份中国物流业景气指数。指数较上月有小幅回落，但已连续7个月保持在扩张区间。11月份中国物流业景气指数为50.9%，较上月回落0.3个百分点；新订单指数为50.3%，较上月回落1.2个百分点，显示业务总量保持扩张，但新增需求增速有所放缓。分地区看，东部、中部和西部地区的业务总量指数均位于扩张区间。专业物流领域继续分化，消费物流保持高位。",
+     "url": "https://wallstreetcn.com/livenews/3210339",
+     "category": "commodity",
+     "category_zh": "商品",
+     "category_en": "Commodities",
+     "time": "09:10",
+     "title_en": "China's Logistics Industry Prosperity Index Stood at 50.9% in January, Maintaining Expansion for 7 Consecutive Months.",
+     "body_en": "The China Federation of Logistics and Purchasing released the China Logistics Industry Prosperity Index for November. The index declined slightly from the previous month, but has remained in the expansion zone for seven consecutive months. In November, China's Logistics Prosperity Index stood at 50.9%, down 0.3 percentage points from the previous month. The New Orders Index was 50.3%, down 1.2 percentage points from the previous month, indicating that the total business volume continued to expand, but the growth rate of new demand slowed down. By region, the total business volume indices for the eastern, central, and western regions were all in the expansion zone. The specialized logistics sector continued to diverge, with consumer logistics remaining at a high level.",
+     "id": "wscn-3210339"
+    },
+    {
+     "ts": 1796375575,
+     "source": "华尔街见闻",
+     "title_zh": "泡泡玛特",
+     "body_zh": "于12月4日以3990万港元回购30万股股份。",
+     "url": "https://wallstreetcn.com/livenews/3210594",
+     "category": "hk_market",
+     "category_zh": "港股",
+     "category_en": "HK Markets",
+     "time": "17:12",
+     "title_en": "Pop Mart.",
+     "body_en": "On December 4, A-shares buyback of 300,000 shares was conducted for HK$39.9 million.",
+     "id": "wscn-3210594"
+    },
+    {
+     "ts": 1796357094,
+     "source": "华尔街见闻",
+     "title_zh": "进一步明确禁止变相强制收费等，《涉企收费违法行为处理办法》公布",
+     "body_zh": "市场监管总局、财政部联合印发《涉企收费违法行为处理办法》。《办法》是首部系统规制涉企收费违法行为的部门规章，全文共十七条，将于2027年1月1日起施行。《办法》聚焦行政机关、事业单位、社会团体、特定领域经营者等不同类型收费主体，归纳利用行政权力、行政影响力、行业影响力、自身优势地位乱收费等四类典型违法行为，进一步明确禁止变相强制收费、转嫁收费、搭车收费等“变通”乱收费行为。",
+     "url": "https://wallstreetcn.com/livenews/3210418",
+     "category": "bond",
+     "category_zh": "债券",
+     "category_en": "Bonds",
+     "time": "12:04",
+     "title_en": "Further Clarification of the Prohibition of Disguised Compulsory Charges, etc.: The \"Measures for Handling Illegal Acts Involving Charges on Enterprises\" Are Announced.",
+     "body_en": "The State Administration for Market Regulation and the Ministry of Finance jointly issued the \"Measures for the Handling of Illegal Acts Involving Fees Charged to Enterprises.\" The Measures are the first set of departmental regulations to systematically regulate illegal acts involving fees charged to enterprises. The full text consists of seventeen articles and will come into effect on January 1, 2027. The Measures focus on different types of fee-charging entities, such as administrative agencies, public institutions, social organizations, and operators in specific sectors. They summarize four typical types of illegal conduct involving the abuse of administrative power, administrative influence, industry influence, and one's own dominant position to impose unreasonable fees. The Measures further clarify the prohibition of \"alternative\" forms of unreasonable fee-charging, such as disguised compulsory fees, passed-on fees, and piggyback fees.",
+     "id": "wscn-3210418"
+    },
+    {
+     "ts": 1796355600,
+     "source": "华尔街见闻",
+     "title_zh": "中国财政部发行1年期债券，规模1100亿元，发行利率1.1386%，边际利率",
+     "body_zh": "中国财政部发行1年期债券，规模1100亿元，发行利率1.1386%，边际利率1.1586%，预期1.1500%，投标倍数3.14倍，边际倍数1.53倍； 中国财政部发行10年期债券，规模800亿元，发行利率1.5292%，边际利率1.5507%，预期1.5500%，投标倍数4.72倍，边际倍数13.47倍。",
+     "url": "https://wallstreetcn.com/livenews/3210414",
+     "category": "bond",
+     "category_zh": "债券",
+     "category_en": "Bonds",
+     "time": "11:40",
+     "title_en": "China's Ministry of Finance issues 1-year bonds worth RMB 110 billion, with an issuance interest rate of 1.1386% and a marginal interest rate of.",
+     "body_en": "The Chinese Ministry of Finance issued 1-year bonds worth RMB 110 billion, with an issuance rate of 1.1386%, a marginal rate of 1.1586%, and an expected rate of 1.1500%. The bid-to-cover ratio was 3.14x, and the marginal bid-to-cover ratio was 1.53x. The Chinese Ministry of Finance issued 10-year bonds worth RMB 80 billion, with an issuance rate of 1.5292%, a marginal rate of 1.5507%, and an expected rate of 1.5500%. The bid-to-cover ratio was 4.72x, and the marginal bid-to-cover ratio was 13.47x.",
+     "id": "wscn-3210414"
+    },
+    {
+     "ts": 1796340901,
+     "source": "华尔街见闻",
+     "title_zh": "华尔街见闻早餐 | 2026年12月4日",
+     "body_zh": "AI对加密技术安全性的威胁引发担忧，比特币暴跌至两年低位。资金转向科技股，道指七连涨终结，量子计算股大涨，现货黄金涨逾2%。 黄仁勋国会听证称不知SEC调查细节，否认白宫承诺“保护”英伟达，称不知特朗普等高官投资英伟达，自曝特朗普两次致电支持复职。民主党大佬放话“拆分英伟达”。 黄仁勋国会遭“拷问”，特朗普力挺：没查出问题就结束调查，别让美国“金融崩盘”。",
+     "url": "https://wallstreetcn.com/livenews/3210321",
+     "category": "commodity",
+     "category_zh": "商品",
+     "category_en": "Commodities",
+     "time": "07:35",
+     "title_en": "Wall Street Journal Morning Brief | December 4, 2026.",
+     "body_en": "Concerns over the threat posed by AI to the security of cryptographic technology have caused Bitcoin to plummet to a two-year low. Funds shifted to tech stocks, ending the Dow's seven-day winning streak. Quantum computing stocks surged, and spot gold rose by over 2%. At his congressional hearing, Jensen Huang stated that he was unaware of the details of the SEC investigation, denied that the White House had promised to \"protect\" Nvidia, and claimed he was unaware that high-ranking officials such as Trump had invested in Nvidia. He also revealed that Trump had called him twice to support his reinstatement. A leading Democrat has called for \"splitting up Nvidia.\" Jensen Huang was \"grilled\" in Congress, and Trump strongly supported him: End the investigation if no issues are found, and don't let the U.S. suffer a \"financial meltdown.\"",
+     "id": "wscn-3210321"
+    },
+    {
+     "ts": 1796335188,
+     "source": "华尔街见闻",
+     "title_zh": "国际金价涨2%，白银涨3%",
+     "body_zh": "周四（12月3日）纽约尾盘，现货黄金涨2.01%，报3731.82美元/盎司，亚太时段大致持平——窄幅震荡于3660美元附近，北京时间16:38-21:12持续走高，18:00以来呈现出高位震荡状态。 现货白银涨3.09%，报45.9225美元/盎司。 COMEX铜期货涨0.21%，报5.6825美元/磅。",
+     "url": "https://wallstreetcn.com/livenews/3210299",
+     "category": "commodity",
+     "category_zh": "商品",
+     "category_en": "Commodities",
+     "time": "05:59",
+     "title_en": "International gold prices rise by 2%, silver by 3%.",
+     "body_en": "At the close of trading in New York on Thursday (December 3), spot gold rose by 2.01% to $3,731.82/oz. During the Asia-Pacific session, it remained largely flat, fluctuating within a narrow range around $3,660. From 16:38 to 21:12 Beijing time, it continued to rise, and since 18:00, it has been fluctuating at high levels. Spot silver rose by 3.09% to $45.9225/oz. COMEX copper futures rose 0.21% to $5.6825/lb.",
+     "id": "wscn-3210299"
+    },
+    {
+     "ts": 1796374303,
+     "source": "华尔街见闻",
+     "title_zh": "港交所：截至2026年9月底，国际资金通过深股通持有深市A股及ETF市值1.2万亿元",
+     "body_zh": "据香港交易所消息，今天，深港通开通十周年庆祝仪式在深圳举行，香港交易所与深圳证券交易所、上海证券交易所、中国证券登记结算有限责任公司及两地证监会共同庆祝了这一重要里程碑。",
+     "url": "https://wallstreetcn.com/livenews/3210573",
+     "category": "hk_market",
+     "category_zh": "港股",
+     "category_en": "HK Markets",
+     "time": "16:51",
+     "title_en": "Hong Kong Stock Exchange: As of the end of September 2026, international capital held RMB 1.2 trillion in Shenzhen A-shares and ETFs through Shenzhen Connect.",
+     "body_en": "According to Hong Kong Exchanges and Clearing Limited (HKEX), a ceremony to celebrate the tenth anniversary of the launch of Shenzhen–Hong Kong Stock Connect was held in Shenzhen today. HKEX, together with the Shenzhen Stock Exchange, the Shanghai Stock Exchange, China Securities Depository and Clearing Corporation Limited, and the CSRC offices in both cities, celebrated this significant milestone.",
+     "id": "wscn-3210573"
     }
    ],
+   "voice_plan": "intro-michael+items-michael-heart-alt-v2",
+   "audio_hashes": {
+    "intro.mp3": "cb6eb131f523",
+    "item-00.mp3": "040b6b013668",
+    "item-01.mp3": "ef5485df2ecd",
+    "item-02.mp3": "561f2983d577",
+    "item-03.mp3": "09880b6ca445",
+    "item-04.mp3": "0aaaab5a2b61",
+    "item-05.mp3": "078ae0272697",
+    "item-06.mp3": "b5d210e8149d",
+    "item-07.mp3": "b268ed38c468",
+    "item-08.mp3": "2b5737825956",
+    "item-09.mp3": "e2963e0b47b9",
+    "item-10.mp3": "32d0aa13b6cc",
+    "item-11.mp3": "1520f77e1273",
+    "item-12.mp3": "517fd457dcb3",
+    "item-13.mp3": "1ef82da58395",
+    "item-14.mp3": "bb656343c130",
+    "item-15.mp3": "b882dd41c6e0",
+    "item-16.mp3": "8eee31b31356",
+    "item-17.mp3": "0f6f63de74fd",
+    "story.mp3": "43361d53e05b",
+    "joke.mp3": "413eddb0741e"
+   },
    "story": {
     "id": "carnegie-telegraph",
     "name_zh": "安德鲁·卡内基",
@@ -391,6 +415,107 @@ window.__BRIEF__ = {
     "body_zh": "经济学家萨缪尔森讲过一个流传至今的玩笑：股市在过去五次衰退里，预测中了九次。意思是股市总在喊狼来了，喊的次数远比狼真的来的次数多。所以听到谁信誓旦旦地预测崩盘，不用太紧张，也不用太得意，先数一数他之前喊过几次。预测市场这件事，连最聪明的人也常常只是运气好。",
     "body_en": "The economist Paul Samuelson left us a joke that never gets old. The stock market has predicted nine of the last five recessions. Read that again. Nine predictions. Five real recessions. The market cries wolf far more often than the wolf arrives. So when someone loudly predicts the next crash, stay calm. Count how many times they called it before. Predicting the market is hard. Even for the smartest people in the room."
    },
+   "broadcast": {
+    "file": "broadcast.mp3",
+    "segments": [
+     {
+      "file": "intro.mp3",
+      "start": 0.0,
+      "dur": 8.417
+     },
+     {
+      "file": "item-00.mp3",
+      "start": 9.317,
+      "dur": 55.163
+     },
+     {
+      "file": "item-01.mp3",
+      "start": 65.379,
+      "dur": 64.663
+     },
+     {
+      "file": "item-02.mp3",
+      "start": 130.943,
+      "dur": 16.184
+     },
+     {
+      "file": "item-03.mp3",
+      "start": 148.027,
+      "dur": 46.675
+     },
+     {
+      "file": "item-04.mp3",
+      "start": 195.602,
+      "dur": 34.957
+     },
+     {
+      "file": "item-05.mp3",
+      "start": 231.459,
+      "dur": 60.929
+     },
+     {
+      "file": "item-06.mp3",
+      "start": 293.289,
+      "dur": 82.249
+     },
+     {
+      "file": "item-07.mp3",
+      "start": 376.437,
+      "dur": 55.971
+     },
+     {
+      "file": "item-08.mp3",
+      "start": 433.308,
+      "dur": 43.308
+     },
+     {
+      "file": "item-09.mp3",
+      "start": 477.516,
+      "dur": 47.791
+     },
+     {
+      "file": "item-10.mp3",
+      "start": 526.207,
+      "dur": 15.96
+     },
+     {
+      "file": "item-11.mp3",
+      "start": 543.067,
+      "dur": 62.123
+     },
+     {
+      "file": "item-12.mp3",
+      "start": 606.091,
+      "dur": 11.771
+     },
+     {
+      "file": "item-13.mp3",
+      "start": 618.761,
+      "dur": 74.886
+     },
+     {
+      "file": "item-14.mp3",
+      "start": 694.547,
+      "dur": 67.723
+     },
+     {
+      "file": "item-15.mp3",
+      "start": 763.171,
+      "dur": 58.537
+     },
+     {
+      "file": "item-16.mp3",
+      "start": 822.607,
+      "dur": 55.48
+     },
+     {
+      "file": "item-17.mp3",
+      "start": 878.987,
+      "dur": 39.31
+     }
+    ]
+   },
+   "story_plan": "storycast-v1(N-fable,M-adam,M2-michael,F-bella,F2-nicole,F3-heart)",
    "story_audio": {
     "file": "story.mp3",
     "segments": [
@@ -438,132 +563,7 @@ window.__BRIEF__ = {
      }
     ]
    },
-   "audio_ready": true,
-   "voice_plan": "intro-michael+items-michael-heart-alt-v2",
-   "audio_hashes": {
-    "intro.mp3": "cb6eb131f523",
-    "item-00.mp3": "8261711ff300",
-    "item-01.mp3": "9585fd188d15",
-    "item-02.mp3": "374ea8a17938",
-    "item-03.mp3": "d68aae5af023",
-    "item-04.mp3": "9eba14091ca4",
-    "item-05.mp3": "ac60e655cdef",
-    "item-06.mp3": "fbfe3862fcac",
-    "item-07.mp3": "9054772d969f",
-    "item-08.mp3": "a98b020db5ae",
-    "item-09.mp3": "c753736524f3",
-    "item-10.mp3": "2b27fa7b538d",
-    "item-11.mp3": "5c3512e21057",
-    "item-12.mp3": "dde4e260a541",
-    "item-13.mp3": "4e754ff55ddb",
-    "item-14.mp3": "5803f110104c",
-    "item-15.mp3": "3634474c5ee6",
-    "item-16.mp3": "b7f082a86923",
-    "item-17.mp3": "da1dab091635",
-    "story.mp3": "43361d53e05b",
-    "joke.mp3": "413eddb0741e"
-   },
-   "story_plan": "storycast-v1(N-fable,M-adam,M2-michael,F-bella,F2-nicole,F3-heart)",
-   "broadcast": {
-    "file": "broadcast.mp3",
-    "segments": [
-     {
-      "file": "intro.mp3",
-      "start": 0.0,
-      "dur": 8.417
-     },
-     {
-      "file": "item-00.mp3",
-      "start": 9.317,
-      "dur": 75.655
-     },
-     {
-      "file": "item-01.mp3",
-      "start": 85.872,
-      "dur": 35.249
-     },
-     {
-      "file": "item-02.mp3",
-      "start": 122.021,
-      "dur": 29.497
-     },
-     {
-      "file": "item-03.mp3",
-      "start": 152.419,
-      "dur": 24.116
-     },
-     {
-      "file": "item-04.mp3",
-      "start": 177.435,
-      "dur": 28.267
-     },
-     {
-      "file": "item-05.mp3",
-      "start": 206.602,
-      "dur": 51.443
-     },
-     {
-      "file": "item-06.mp3",
-      "start": 258.945,
-      "dur": 78.477
-     },
-     {
-      "file": "item-07.mp3",
-      "start": 338.321,
-      "dur": 46.373
-     },
-     {
-      "file": "item-08.mp3",
-      "start": 385.594,
-      "dur": 40.226
-     },
-     {
-      "file": "item-09.mp3",
-      "start": 426.72,
-      "dur": 22.181
-     },
-     {
-      "file": "item-10.mp3",
-      "start": 449.801,
-      "dur": 67.423
-     },
-     {
-      "file": "item-11.mp3",
-      "start": 518.125,
-      "dur": 44.589
-     },
-     {
-      "file": "item-12.mp3",
-      "start": 563.614,
-      "dur": 80.595
-     },
-     {
-      "file": "item-13.mp3",
-      "start": 645.109,
-      "dur": 25.772
-     },
-     {
-      "file": "item-14.mp3",
-      "start": 671.781,
-      "dur": 44.221
-     },
-     {
-      "file": "item-15.mp3",
-      "start": 716.902,
-      "dur": 56.513
-     },
-     {
-      "file": "item-16.mp3",
-      "start": 774.315,
-      "dur": 75.302
-     },
-     {
-      "file": "item-17.mp3",
-      "start": 850.517,
-      "dur": 70.413
-     }
-    ]
-   }
+   "audio_ready": true
   },
   {
    "date": "2026-12-03",
