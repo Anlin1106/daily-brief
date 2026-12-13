@@ -3,12 +3,568 @@ window.__BRIEF__ = {
  "meta": {
   "site_zh": "英文财经早报",
   "site_en": "The Daily Brief",
-  "updated_at": "2026-12-12 20:04",
-  "latest": "2026-12-12",
+  "updated_at": "2026-12-13 17:51",
+  "latest": "2026-12-13",
   "count": 18,
-  "mt_calls": 35
+  "mt_calls": 20
  },
  "editions": [
+  {
+   "date": "2026-12-13",
+   "weekday_en": "Sunday",
+   "weekday_zh": "周日",
+   "generated_at": "2026-12-13 17:51",
+   "lead_en": "",
+   "lead_zh": "",
+   "indices": [
+    {
+     "name_zh": "上证指数",
+     "name_en": "SSE Composite",
+     "market": "CN",
+     "value": 3629.1,
+     "chg_pct": -0.65
+    },
+    {
+     "name_zh": "深证成指",
+     "name_en": "SZSE Component",
+     "market": "CN",
+     "value": 10684.36,
+     "chg_pct": -1.03
+    },
+    {
+     "name_zh": "创业板指",
+     "name_en": "ChiNext",
+     "market": "CN",
+     "value": 2316.96,
+     "chg_pct": -0.96
+    },
+    {
+     "name_zh": "科创50",
+     "name_en": "STAR 50",
+     "market": "CN",
+     "value": 1347.97,
+     "chg_pct": -2.82
+    },
+    {
+     "name_zh": "恒生指数",
+     "name_en": "Hang Seng",
+     "market": "HK",
+     "value": 22227.41,
+     "chg_pct": -0.88
+    },
+    {
+     "name_zh": "道琼斯",
+     "name_en": "Dow Jones",
+     "market": "US",
+     "value": 48993.88,
+     "chg_pct": -0.31
+    },
+    {
+     "name_zh": "纳斯达克",
+     "name_en": "Nasdaq",
+     "market": "US",
+     "value": 23587.96,
+     "chg_pct": 1.09
+    },
+    {
+     "name_zh": "标普500",
+     "name_en": "S&P 500",
+     "market": "US",
+     "value": 7066.17,
+     "chg_pct": 0.28
+    }
+   ],
+   "items": [
+    {
+     "ts": 1797129293,
+     "source": "华尔街见闻",
+     "title_zh": "习近平离京赴迈阿密出席二十国集团领导人第二十一次峰会",
+     "body_zh": "12月13日上午，国家主席习近平乘专机离开北京，应美国总统特朗普邀请，赴迈阿密出席二十国集团领导人第二十一次峰会。陪同习近平出访的有：中共中央政治局常委、中央办公厅主任蔡奇，中共中央政治局委员、外交部部长王毅，中共中央政治局委员、国务院副总理何立峰等。（新华社）",
+     "url": "https://wallstreetcn.com/livenews/3214437",
+     "category": "macro",
+     "category_zh": "宏观",
+     "category_en": "Macro",
+     "time": "10:34",
+     "title_en": "Xi Jinping Leaves Beijing for Miami to Attend the 21st G20 Leaders' Summit.",
+     "body_en": "On the morning of December 13, President Xi Jinping departed from Beijing on a special flight, at the invitation of U.S. President Donald Trump, to attend the 21st Summit of the G20 Leaders in Miami. Xi Jinping was accompanied on his visit by Cai Qi, Member of the Standing Committee of the Political Bureau of the CPC Central Committee and Director of the General Office of the CPC Central Committee; Wang Yi, Member of the Political Bureau of the CPC Central Committee and Minister of Foreign Affairs; and He Lifeng, Member of the Political Bureau of the CPC Central Committee and Vice Premier of the State Council, among others. (Xinhua News Agency).",
+     "id": "wscn-3214437"
+    },
+    {
+     "ts": 1797022819,
+     "source": "华尔街见闻",
+     "title_zh": "纳斯达克100指数收涨将近1.3%，华尔街大行、地区银行先后陷入熊市",
+     "body_zh": "标普500指数收涨19.60点，涨幅0.28%，报7066.17点，本周累计下跌3.16%，整体处于下跌状态，12月10日（美国CPI通胀报告发布日、即美联储加息日的次日）显著扩大跌幅。标普500相等权重指数跌2.76%，报8579.10点，本周累跌3.57%。 道琼斯工业平均指数收跌154.71点，跌幅0.31%，报48993.88点，本周累跌3.48%。",
+     "url": "https://wallstreetcn.com/livenews/3214316",
+     "category": "hk_market",
+     "category_zh": "港股",
+     "category_en": "HK Markets",
+     "time": "05:00",
+     "title_en": "The Nasdaq 100 Index closed up nearly 1.3%, with major Wall Street banks and regional banks successively entering bear markets.",
+     "body_en": "The S&P 500 Index closed up 19.60 points, or 0.28%, at 7,066.17 points. It fell 3.16% cumulatively this week, remaining in a downtrend overall, with the decline significantly accelerating on December 10 (the day after the U.S. CPI inflation report was released, i.e., the day after the Federal Reserve's rate hike). The S&P 500 Equal Weight Index fell by 2.76% to 8579.10 points, with a cumulative decline of 3.57% this week. The Dow Jones Industrial Average closed down 154.71 points, or 0.31%, at 48,993.88 points, with a cumulative decline of 3.48% for the week.",
+     "id": "wscn-3214316"
+    },
+    {
+     "ts": 1797020445,
+     "source": "华尔街见闻",
+     "title_zh": "美元创特朗普2024年胜选以来最长连涨周数，通胀数据强化美联储来年加息预期",
+     "body_zh": "周五（12月11日）纽约尾盘，ICE美元指数跌0.15%，报105.514点，本周累计上涨0.58%，连续第七周上涨，交投区间为104.444-105.762点，12月10日（美国CPI通胀报告发布日、即美联储加息的次日）创2025年3月5日以来新高。",
+     "url": "https://wallstreetcn.com/livenews/3214301",
+     "category": "hk_market",
+     "category_zh": "港股",
+     "category_en": "HK Markets",
+     "time": "04:20",
+     "title_en": "The U.S. dollar has experienced its longest streak of weekly gains since Trump's 2024 election victory, with inflation data reinforcing expectations of Federal Reserve rate hikes next year.",
+     "body_en": "At the close of trading in New York on Friday (December 11), the ICE U.S. Dollar Index fell by 0.15% to 105.514 points. It rose by a cumulative 0.58% this week, marking its seventh consecutive week of gains, with a trading range of 104.444–105.762 points. On December 10 (the day the U.S. CPI inflation report was released, i.e., the day after the Federal Reserve raised interest rates), it reached its highest level since March 5, 2025.",
+     "id": "wscn-3214301"
+    },
+    {
+     "ts": 1797151341,
+     "source": "新浪财经",
+     "title_zh": "证监会出手！百亿A股公司遭立案",
+     "body_zh": "来源：资本秘闻 12月13日，冀中能源（000937）披露公告称，公司及公司关联方冀中能源峰峰集团有限公司（以下简称“峰峰集团”）均于12月12日收到证监会下发的《立案告知书》...",
+     "url": "https://finance.sina.com.cn/stock/s/2026-12-13/doc-inkcyuci3520729.shtml",
+     "category": "a_share",
+     "category_zh": "A股",
+     "category_en": "A-Shares",
+     "time": "16:42",
+     "title_en": "The CSRC has taken action! A-share company with a market cap of tens of billions investigated.",
+     "body_en": "Source: Capital News On December 13, Jizhong Energy (000937) disclosed in an announcement that both the company and its related party, Jizhong Energy Fengfeng Group Co., Ltd. (hereinafter referred to as \"Fengfeng Group\"), received the \"Notice of Case Filing\" issued by the CSRC on December 12...",
+     "id": "sina-comos:nkcyuci3520729"
+    },
+    {
+     "ts": 1797149594,
+     "source": "华尔街见闻",
+     "title_zh": "冀中能源",
+     "body_zh": "公司及关联方峰峰集团因涉嫌未按规定披露2025年度与关联方交易情况，于2026年12月12日分别收到中国证监会《立案告知书》，中国证监会决定对公司及峰峰集团立案。经自查，2025年度公司全资子公司与峰峰集团发生关联交易，公司未按规定进行信息披露。",
+     "url": "https://wallstreetcn.com/livenews/3214459",
+     "category": "a_share",
+     "category_zh": "A股",
+     "category_en": "A-Shares",
+     "time": "16:13",
+     "title_en": "Jizhong Energy.",
+     "body_en": "The Company and its related party, Fengfeng Group, received \"Notices of Case Filing\" from the CSRC on December 12, 2026, due to suspected failure to disclose related-party transactions for the year 2025 as required. The CSRC decided to file cases against the Company and Fengfeng Group. Upon self-inspection, it was found that the Company's wholly-owned subsidiaries engaged in related-party transactions with Fengfeng Group in 2025, and the Company failed to disclose the information as required.",
+     "id": "wscn-3214459"
+    },
+    {
+     "ts": 1797133800,
+     "source": "新浪财经",
+     "title_zh": "“摘星”！002305，周一停牌",
+     "body_zh": "内容来源：大众证券报 12月11日晚间，*ST南置（002305）发布公告称，公司股票自12月14日停牌一天，12月15日开市起撤销退市风险警示，简称变更为“ST南置”。",
+     "url": "https://finance.sina.com.cn/stock/relnews/2026-12-13/doc-inkcycfr3753859.shtml",
+     "category": "macro",
+     "category_zh": "宏观",
+     "category_en": "Macro",
+     "time": "11:50",
+     "title_en": "\"Delisting\"! 002305, suspended on Monday.",
+     "body_en": "Source: China Securities Journal On the evening of December 11, *ST NanZhi (002305) announced that its stock would be suspended for one day on December 14, and the delisting risk warning would be lifted from the opening of the market on December 15, with its stock ticker changing to \"ST NanZhi.\"",
+     "id": "sina-comos:nkcycfr3753859"
+    },
+    {
+     "ts": 1797027035,
+     "source": "华尔街见闻",
+     "title_zh": "特朗普政府以国家安全为由调查电池及其衍生品进口",
+     "body_zh": "特朗普政府在调查进口电池及电池衍生产品对国家安全的影响，包括外国政府控制相关材料的生产是否可能使美国产业面临风险。 根据周五公布的一份公告，美国商务部已于11月3日启动这项调查。调查涵盖用于电网、商业及工业储能、电动汽车和国防系统的高性能储能系统及其零部件。",
+     "url": "https://wallstreetcn.com/livenews/3214339",
+     "category": "us_market",
+     "category_zh": "美股",
+     "category_en": "US Markets",
+     "time": "06:10",
+     "title_en": "The Trump administration is investigating imports of batteries and their derivatives on national security grounds.",
+     "body_en": "The Trump administration is investigating the impact of imported batteries and battery-related products on national security, including whether foreign government control over the production of related materials could put U.S. industries at risk. According to an announcement released on Friday, the U.S. Department of Commerce initiated this investigation on November 3. The investigation covers high-performance energy storage systems and their components used in power grids, commercial and industrial energy storage, electric vehicles, and defense systems.",
+     "id": "wscn-3214339"
+    },
+    {
+     "ts": 1797019341,
+     "source": "华尔街见闻",
+     "title_zh": "美联储库克：FOMC紧缩力度仍不够，需再加息两到三次",
+     "body_zh": "美联储理事库克（Lisa Cook）表示，通胀居高不下且持续顽固，是她支持联储本周加息的原因。她并称，在就业市场相当稳定的情况下，需要采取进一步行动缓解经济中的物价压力。 库克在纽约商业经济协会的一场会议上表示，对美联储而言，“真正的关注重点”是通胀，以及通胀率已经连续五年多高于2%的目标这一事实。她说：“我们必须专注于降低通胀”，“还需要再加息两到三次”，这与美联储最新预测一致。",
+     "url": "https://wallstreetcn.com/livenews/3214297",
+     "category": "commodity",
+     "category_zh": "商品",
+     "category_en": "Commodities",
+     "time": "04:02",
+     "title_en": "Federal Reserve's Cook: The FOMC's tightening is still insufficient, and two to three more rate hikes are needed.",
+     "body_en": "Federal Reserve Board Member Lisa Cook stated that persistently high and stubborn inflation is the reason she supports the Fed's interest rate hike this week. She also stated that, with the labor market being fairly stable, further action is needed to alleviate inflationary pressures in the economy. At a meeting of the National Association for Business Economics in New York, Cook stated that the \"real focus\" for the Federal Reserve is inflation, and the fact that the inflation rate has been above the 2% target for over five years. \"We must focus on reducing inflation,\" she said. \"We need to raise interest rates two or three more times,\" which is consistent with the Federal Reserve's latest forecast.",
+     "id": "wscn-3214297"
+    },
+    {
+     "ts": 1797143599,
+     "source": "华尔街见闻",
+     "title_zh": "OpenAI连发12篇手稿，涉及黎曼猜想新证法、abc猜想等",
+     "body_zh": "当地时间12月12日，人工智能巨头OpenAI一口气在代码托管平台GitHub上公开了12篇数学研究手稿，涉及扩展黎曼猜想、abc猜想、Schanuel猜想等多项数学难题。OpenAI称，这些手稿及配套的证明材料均出自一款尚未公开的内部模型。OpenAI CEO山姆·奥特曼（Sam Altman）在社交平台X上转发相关帖子并配文称“enjoy!”（请欣赏！）。（澎湃）",
+     "url": "https://wallstreetcn.com/livenews/3214449",
+     "category": "macro",
+     "category_zh": "宏观",
+     "category_en": "Macro",
+     "time": "14:33",
+     "title_en": "OpenAI publishes 12 papers in succession, covering new proofs of the Riemann Hypothesis, the abc Conjecture, and more.",
+     "body_en": "On December 12th (local time), AI giant OpenAI simultaneously released 12 mathematical research papers on the code hosting platform GitHub, covering several mathematical challenges such as the Extended Riemann Hypothesis, the abc Conjecture, and the Schanuel Conjecture. OpenAI stated that these manuscripts and the accompanying supporting materials were all generated by an internal model that has not yet been publicly disclosed. OpenAI CEO Sam Altman retweeted the relevant post on the social media platform X with the caption \"enjoy!\"(Enjoy!) (The Paper).",
+     "id": "wscn-3214449"
+    },
+    {
+     "ts": 1797151341,
+     "source": "新浪财经",
+     "title_zh": "刚刚宣布，终止重大资产重组！",
+     "body_zh": "来源：资本秘闻 12月13日，华升股份（600156）披露公告称，公司终止发行股份及支付现金购买资产并募集配套资金暨关联交易事项并向上交所申请撤回本次交易相关的申请文件。",
+     "url": "https://finance.sina.com.cn/stock/s/2026-12-13/doc-inkcyuce4509387.shtml",
+     "category": "macro",
+     "category_zh": "宏观",
+     "category_en": "Macro",
+     "time": "16:42",
+     "title_en": "It has just been announced that the major asset restructuring has been terminated!",
+     "body_en": "Source: Capital Insider On December 13, Huasheng Group (600156) disclosed in an announcement that the company has terminated the issuance of shares and the payment of cash for the purchase of assets, as well as the raising of supporting funds and related transactions, and has applied to the Shanghai Stock Exchange to withdraw the application documents related to this transaction.",
+     "id": "sina-comos:nkcyuce4509387"
+    },
+    {
+     "ts": 1797026679,
+     "source": "华尔街见闻",
+     "title_zh": "报道：OpenAI着眼于明年初IPO",
+     "body_zh": "OpenAI已私下向IPO行业人士透露，公司对2027年上半年实现上市持乐观态度，并力争最早于2027年初做好上市准备。此前，OpenAI首席财务官萨拉·弗莱尔及总裁格雷格·布罗克曼均曾公开表示，公司可能于2027年上市。 目前，OpenAI的IPO募资规模及目标估值尚未确定，但公司可能需要超越最近一轮融资时1.25万亿美元的估值，以满足现有投资者的预期。",
+     "url": "https://wallstreetcn.com/livenews/3214335",
+     "category": "us_market",
+     "category_zh": "美股",
+     "category_en": "US Markets",
+     "time": "06:04",
+     "title_en": "Report: OpenAI is considering an IPO early next year.",
+     "body_en": "OpenAI has privately informed IPO industry insiders that the company is optimistic about going public in the first half of 2027 and is striving to be ready for an IPO as early as the beginning of 2027. Previously, both OpenAI Chief Financial Officer Sarah Flaherty and President Greg Brockman had publicly stated that the company might go public in 2027. Currently, the size of OpenAI's IPO and its target valuation have not been determined. However, the company may need to exceed the $1.25 trillion valuation from its most recent funding round to meet the expectations of existing investors.",
+     "id": "wscn-3214335"
+    },
+    {
+     "ts": 1797147324,
+     "source": "华尔街见闻",
+     "title_zh": "永福股份",
+     "body_zh": "2026年12月11日首次回购公司股份13.5万股，占当前总股本0.0720%，最高成交价16.48元/股，最低成交价16.41元/股，成交总金额222.28万元。（不含交易费用）",
+     "url": "https://wallstreetcn.com/livenews/3214456",
+     "category": "a_share",
+     "category_zh": "A股",
+     "category_en": "A-Shares",
+     "time": "15:35",
+     "title_en": "Yongfu Co., Ltd.",
+     "body_en": "On December 11, 2026, the company conducted its first share buyback of 135,000 shares, representing 0.0720% of the current total share capital. The highest transaction price was RMB 16.48 per share, and the lowest transaction price was RMB 16.41 per share, with a total transaction amount of RMB 2.2228 million. (Excluding transaction costs).",
+     "id": "wscn-3214456"
+    },
+    {
+     "ts": 1797021010,
+     "source": "华尔街见闻",
+     "title_zh": "美国商品期货交易委员会（CFTC）",
+     "body_zh": "12月8日当周，投机者所持COMEX黄金净多头头寸增加9,409手合约，至101,971手合约，创三周新高。 所持COMEX白银净空头头寸达到4,839手合约，创大约三年来新高。 所持COMEX铜净多头头寸增加至23,961手合约，创三周新高。 所持NYMEX铂金净空头头寸达到6,768手合约，创19个月新高。 所持NYMEX钯金净空头头寸降低至16,193手合约，创三周新低。",
+     "url": "https://wallstreetcn.com/livenews/3214304",
+     "category": "commodity",
+     "category_zh": "商品",
+     "category_en": "Commodities",
+     "time": "04:30",
+     "title_en": "Commodity Futures Trading Commission (CFTC).",
+     "body_en": "During the week of December 8, speculators' net long positions in COMEX gold increased by 9,409 contracts to 101,971 contracts, reaching a three-week high. Net short positions in COMEX silver reached 4,839 contracts, the highest in about three years. Net long positions in COMEX copper increased to 23,961 contracts, a three-week high. Net short positions in NYMEX platinum reached 6,768 contracts, a 19-month high. Net short positions in NYMEX palladium decreased to 16,193 contracts, a three-week low.",
+     "id": "wscn-3214304"
+    },
+    {
+     "ts": 1797026461,
+     "source": "华尔街见闻",
+     "title_zh": "国际金价周五反弹1.3%，本周累计跌幅收窄至约1.7%",
+     "body_zh": "周五（12月11日）纽约尾盘，现货黄金涨1.31%，报3731.87美元/盎司，本周累计下跌1.68%。 COMEX黄金期货累跌0.84%，报3751.70美元/盎司。 现货白银涨1.57%，报43.8317美元/盎司，本周累跌5.25%。 COMEX白银期货累跌4.81%，报43.905美元/盎司。 COMEX铜期货累跌2.95%，报5.4885美元/磅。",
+     "url": "https://wallstreetcn.com/livenews/3214334",
+     "category": "us_market",
+     "category_zh": "美股",
+     "category_en": "US Markets",
+     "time": "06:01",
+     "title_en": "International gold prices rebounded by 1.3% on Friday, narrowing the cumulative decline for the week to approximately 1.7%.",
+     "body_en": "At the close of trading in New York on Friday (December 11), spot gold rose by 1.31% to $3,731.87/oz, with a cumulative decline of 1.68% for the week. COMEX gold futures fell by 0.84% to $3,751.70/oz. Spot silver rose by 1.57% to $43.8317/oz, with a cumulative decline of 5.25% this week. COMEX silver futures fell by a cumulative 4.81%, closing at $43.905/oz. COMEX copper futures fell by a cumulative 2.95% to $5.4885/lb.",
+     "id": "wscn-3214334"
+    },
+    {
+     "ts": 1797147268,
+     "source": "华尔街见闻",
+     "title_zh": "冰山冷热：连续两日收盘价涨幅偏离值累计超20%，液冷相关产品2026年收入低于100万元",
+     "body_zh": "冰山冷热公告，2026年12月10日、12月11日连续两个交易日收盘价涨幅偏离值累计超20%。公司2026年截至目前冰雪场馆业务尚未确认收入，对公司2026年度营业收入、利润影响较小，公司产品不涉及造雪机；液冷相关业务主要处于研发试制、初步推广阶段，相关产品2026年收入低于100万元，营收占比极低。",
+     "url": "https://wallstreetcn.com/livenews/3214453",
+     "category": "a_share",
+     "category_zh": "A股",
+     "category_en": "A-Shares",
+     "time": "15:34",
+     "title_en": "BingShan Refrigeration: The cumulative deviation of the closing price increase over two consecutive days exceeded 20%. The revenue from liquid cooling-related products in 2026 will be less than RMB 1 million.",
+     "body_en": "Iceberg Refrigeration and Heating announced that the cumulative deviation of the closing price increase over two consecutive trading days, December 10 and December 11, 2026, exceeded 20%. As of now in 2026, the company has not yet recognized any revenue from its winter sports venue business, and the impact on the company's 2026 revenue and profit is minimal. The company's products do not include snowmaking machines. The liquid cooling-related business is primarily in the R&D and pilot production, as well as the initial promotion phase. The revenue from related products in 2026 is less than RMB 1 million, representing an extremely low proportion of total revenue.",
+     "id": "wscn-3214453"
+    },
+    {
+     "ts": 1796997444,
+     "source": "华尔街见闻",
+     "title_zh": "据美国纽约联储数据，上个交易日（12月10日，美国CPI通胀数据发布当天）担",
+     "body_zh": "据美国纽约联储数据，上个交易日（12月10日，美国CPI通胀数据发布当天）担保隔夜融资利率（SOFR）报4.15%，之前一天报3.91%。 上个交易日有效的联邦基金利率报4.14%，之前一天报3.89%。",
+     "url": "https://wallstreetcn.com/livenews/3214166",
+     "category": "bond",
+     "category_zh": "债券",
+     "category_en": "Bonds",
+     "time": "21:57",
+     "title_en": "According to data from the Federal Reserve Bank of New York, on the previous trading day (December 10, the day U.S. CPI inflation data was released),.",
+     "body_en": "According to data from the Federal Reserve Bank of New York, the Secured Overnight Financing Rate (SOFR) was 4.15% on the last trading day (December 10, the day the U.S. CPI inflation data was released), compared to 3.91% the previous day. The effective federal funds rate on the previous trading day was 4.14%, compared to 3.89% the day before.",
+     "id": "wscn-3214166"
+    },
+    {
+     "ts": 1797022263,
+     "source": "华尔街见闻",
+     "title_zh": "法国准备为NBM收购新喀里多尼亚镍交易提供支持",
+     "body_zh": "法国政府准备为“新电池金属”（New Battery Metals）财团收购托克集团（Trafigura Group）参股的镍生产商Prony Resources提供“重大支持”，该公司位于法国太平洋海外领地新喀里多尼亚。 法国财政部就这笔交易发表声明称：交易的具体条款将在1月底前敲定，这笔交易有助于加强法国和欧洲在关键金属领域的主权。",
+     "url": "https://wallstreetcn.com/livenews/3214311",
+     "category": "commodity",
+     "category_zh": "商品",
+     "category_en": "Commodities",
+     "time": "04:51",
+     "title_en": "France prepares to support NBM's acquisition of New Caledonia nickel deal.",
+     "body_en": "The French government is preparing to provide \"significant support\" to the New Battery Metals consortium for its acquisition of Prony Resources, a nickel producer in which Trafigura Group holds a stake. Prony Resources is located in New Caledonia, a French overseas territory in the Pacific. The French Ministry of Finance issued a statement regarding the deal, stating that the specific terms of the transaction will be finalized by the end of January. This deal will help strengthen France's and Europe's sovereignty in the critical metals sector.",
+     "id": "wscn-3214311"
+    },
+    {
+     "ts": 1797002628,
+     "source": "华尔街见闻",
+     "title_zh": "美银：短期国债赎回规模缩减将提前债务上限约束时间",
+     "body_zh": "美国银行策略师Mark Cabana和Katie Craig在一份报告中表示，12月份预计的短期国债（T-Bill）赎回规模存在缩小的风险，这可能会提前债务上限形成约束的时间点以及最终解决该问题的最后期限。 策略师目前预计，财政部可能在1月底或2月初触及债务上限，从而触发采取非常规措施的需要；这将把非常规措施耗尽的所谓“X日”从当前预测的11月提前至2027年10月底。",
+     "url": "https://wallstreetcn.com/livenews/3214206",
+     "category": "bond",
+     "category_zh": "债券",
+     "category_en": "Bonds",
+     "time": "23:23",
+     "title_en": "Bank of America: Reduction in the scale of short-term Treasury bond redemptions will bring forward the time of debt ceiling constraints.",
+     "body_en": "Bank of America strategists Mark Cabana and Katie Craig stated in a report that there is a risk of a smaller-than-expected redemption of Treasury bills (T-bills) in December, which could bring forward the point at which the debt ceiling becomes a constraint and the ultimate deadline for resolving the issue. Strategists currently expect that the Ministry of Finance may reach the debt ceiling in late January or early February, triggering the need for extraordinary measures. This would move the so-called \"X-Date,\" when extraordinary measures are exhausted, from the currently projected November to the end of October 2027.",
+     "id": "wscn-3214206"
+    }
+   ],
+   "story": {
+    "id": "morgan-1907",
+    "name_zh": "J.P. 摩根",
+    "name_en": "J.P. Morgan",
+    "era": "1907 · 纽约",
+    "title_zh": "把银行家锁进书房，直到他们答应救市",
+    "title_en": "The Night He Locked the Bankers In",
+    "body_zh": "一九〇七年十月纽约股市崩盘，没有央行兜底的美国眼看滑向恐慌。六十九岁的摩根把几十位银行总裁锁进书房，逼出两千五百万美元救市资金，凌晨签下协议，恐慌停了。五年后美联储成立。",
+    "body_en": "In October nineteen oh seven, New York was in panic. America had no central bank. J.P. Morgan, sixty-nine years old, summoned bank presidents to his library and locked the doors. The deal was signed after midnight. The panic stopped. Five years later, the Federal Reserve was born.",
+    "lines": [
+     {
+      "k": "narr",
+      "who": "Narrator",
+      "g": "N",
+      "en": "New York, October, nineteen oh seven. Depositors are lining up in the streets. America has no central bank, and the panic is spreading.",
+      "zh": "纽约，1907 年 10 月。储户在街头排起长队。美国没有央行，恐慌正在蔓延。"
+     },
+     {
+      "k": "narr",
+      "who": "Narrator",
+      "g": "N",
+      "en": "So the most powerful banker in America did something nobody would dare today.",
+      "zh": "于是，全美最有权势的银行家做了一件今天没人敢做的事。"
+     },
+     {
+      "k": "dial",
+      "who": "Morgan",
+      "g": "M2",
+      "en": "Gentlemen, you will all come to my library tonight. Bring your real numbers, not the ones for newspapers.",
+      "zh": "诸位，今晚都到我的书房来。带上真实的账目，别带给报纸看的那份。"
+     },
+     {
+      "k": "narr",
+      "who": "Narrator",
+      "g": "N",
+      "en": "He questioned each president one by one, behind closed doors, until the true holes were on the table.",
+      "zh": "他关门一个个逼问各位总裁，直到真实的窟窿全部摆上桌面。"
+     },
+     {
+      "k": "dial",
+      "who": "Morgan",
+      "g": "M2",
+      "en": "It is almost twelve o'clock. Nobody leaves this room until the papers are signed.",
+      "zh": "现在快十二点了。文件不签完，谁也别想出这个门。"
+     },
+     {
+      "k": "narr",
+      "who": "Narrator",
+      "g": "N",
+      "en": "After midnight, twenty-five million dollars was pledged. The panic stopped. Five years later, partly because of this night, the Federal Reserve was born.",
+      "zh": "午夜过后，两千五百万美元的救市资金凑齐了。恐慌停了。五年后，正因为这一夜，美联储诞生了。"
+     }
+    ]
+   },
+   "joke": {
+    "id": "rothschild-early",
+    "tag_zh": "金融世家心得",
+    "tag_en": "Banking Family Secret",
+    "title_zh": "我是靠卖得太早赚的钱",
+    "title_en": "I Made My Fortune by Selling Too Early",
+    "body_zh": "罗斯柴尔德家族的男爵说过一句反直觉的话：我是靠卖得太早，才赚到钱的。人人都怕卖早了少赚，可他偏偏说卖早是美德。背后的道理是：没人能卖在最高点，总想赚最后一分钱的人，往往连本带利还回去。留给读者一个问题：你手里的盈利，是因为贪心多等了几天，还是因为纪律提前落袋？",
+    "body_en": "Baron Rothschild said something that sounds backwards. I made my fortune by selling too early. Everyone fears selling too soon and missing the top. He called selling early a virtue. The logic is simple. Nobody sells at the exact peak. People who chase the last penny usually return everything, and more. So here is a question worth thinking about. Your last winning trade. Did you hold longer out of greed, or exit early out of discipline?"
+   },
+   "story_audio": {
+    "file": "story.mp3",
+    "segments": [
+     {
+      "start": 0.25,
+      "dur": 13.477,
+      "k": "narr",
+      "who": "Narrator",
+      "g": "N"
+     },
+     {
+      "start": 14.277,
+      "dur": 5.035,
+      "k": "narr",
+      "who": "Narrator",
+      "g": "N"
+     },
+     {
+      "start": 19.863,
+      "dur": 7.525,
+      "k": "dial",
+      "who": "Morgan",
+      "g": "M2"
+     },
+     {
+      "start": 27.938,
+      "dur": 8.526,
+      "k": "narr",
+      "who": "Narrator",
+      "g": "N"
+     },
+     {
+      "start": 37.014,
+      "dur": 5.869,
+      "k": "dial",
+      "who": "Morgan",
+      "g": "M2"
+     },
+     {
+      "start": 43.433,
+      "dur": 13.699,
+      "k": "narr",
+      "who": "Narrator",
+      "g": "N"
+     }
+    ]
+   },
+   "audio_ready": true,
+   "voice_plan": "intro-michael+items-michael-heart-alt-v2",
+   "audio_hashes": {
+    "intro.mp3": "1f229ef591a5",
+    "item-00.mp3": "aa93ba1f66ec",
+    "item-01.mp3": "5674c4ad0d3c",
+    "item-02.mp3": "add90075cb0e",
+    "item-03.mp3": "664e16030c82",
+    "item-04.mp3": "90477e3421e0",
+    "item-05.mp3": "db49aeee4bff",
+    "item-06.mp3": "e8a2d63e7c13",
+    "item-07.mp3": "6967ac54e11f",
+    "item-08.mp3": "2a3b496eb7d4",
+    "item-09.mp3": "ca50472bbb94",
+    "item-10.mp3": "2cda55a00afd",
+    "item-11.mp3": "b182d3868b2d",
+    "item-12.mp3": "c0300c3ca647",
+    "item-13.mp3": "0b81dbfc095c",
+    "item-14.mp3": "188ed9b674dc",
+    "item-15.mp3": "8113eaa3718c",
+    "item-16.mp3": "2310be1318ff",
+    "item-17.mp3": "b812bf23ed0c",
+    "story.mp3": "e965e6950383",
+    "joke.mp3": "45ac90111c46"
+   },
+   "story_plan": "storycast-v1(N-fable,M-adam,M2-michael,F-bella,F2-nicole,F3-heart)",
+   "broadcast": {
+    "file": "broadcast.mp3",
+    "segments": [
+     {
+      "file": "intro.mp3",
+      "start": 0.0,
+      "dur": 8.225
+     },
+     {
+      "file": "item-00.mp3",
+      "start": 9.125,
+      "dur": 56.243
+     },
+     {
+      "file": "item-01.mp3",
+      "start": 66.267,
+      "dur": 68.499
+     },
+     {
+      "file": "item-02.mp3",
+      "start": 135.666,
+      "dur": 60.417
+     },
+     {
+      "file": "item-03.mp3",
+      "start": 196.983,
+      "dur": 29.498
+     },
+     {
+      "file": "item-04.mp3",
+      "start": 227.381,
+      "dur": 43.168
+     },
+     {
+      "file": "item-05.mp3",
+      "start": 271.449,
+      "dur": 27.102
+     },
+     {
+      "file": "item-06.mp3",
+      "start": 299.451,
+      "dur": 49.835
+     },
+     {
+      "file": "item-07.mp3",
+      "start": 350.185,
+      "dur": 50.417
+     },
+     {
+      "file": "item-08.mp3",
+      "start": 401.503,
+      "dur": 55.888
+     },
+     {
+      "file": "item-09.mp3",
+      "start": 458.291,
+      "dur": 30.791
+     },
+     {
+      "file": "item-10.mp3",
+      "start": 489.981,
+      "dur": 56.247
+     },
+     {
+      "file": "item-11.mp3",
+      "start": 547.129,
+      "dur": 34.042
+     },
+     {
+      "file": "item-12.mp3",
+      "start": 582.071,
+      "dur": 51.831
+     },
+     {
+      "file": "item-13.mp3",
+      "start": 634.801,
+      "dur": 61.376
+     },
+     {
+      "file": "item-14.mp3",
+      "start": 697.077,
+      "dur": 72.179
+     },
+     {
+      "file": "item-15.mp3",
+      "start": 770.157,
+      "dur": 38.39
+     },
+     {
+      "file": "item-16.mp3",
+      "start": 809.447,
+      "dur": 42.702
+     },
+     {
+      "file": "item-17.mp3",
+      "start": 853.049,
+      "dur": 47.661
+     }
+    ]
+   }
+  },
   {
    "date": "2026-12-12",
    "weekday_en": "Saturday",
@@ -3355,562 +3911,6 @@ window.__BRIEF__ = {
       "file": "item-17.mp3",
       "start": 844.047,
       "dur": 29.644
-     }
-    ]
-   }
-  },
-  {
-   "date": "2026-12-06",
-   "weekday_en": "Sunday",
-   "weekday_zh": "周日",
-   "generated_at": "2026-12-06 11:37",
-   "lead_en": "",
-   "lead_zh": "",
-   "indices": [
-    {
-     "name_zh": "上证指数",
-     "name_en": "SSE Composite",
-     "market": "CN",
-     "value": 3618.69,
-     "chg_pct": -1.24
-    },
-    {
-     "name_zh": "深证成指",
-     "name_en": "SZSE Component",
-     "market": "CN",
-     "value": 10701.06,
-     "chg_pct": -3.03
-    },
-    {
-     "name_zh": "创业板指",
-     "name_en": "ChiNext",
-     "market": "CN",
-     "value": 2354.09,
-     "chg_pct": -4.48
-    },
-    {
-     "name_zh": "科创50",
-     "name_en": "STAR 50",
-     "market": "CN",
-     "value": 1361.08,
-     "chg_pct": -1.6
-    },
-    {
-     "name_zh": "恒生指数",
-     "name_en": "Hang Seng",
-     "market": "HK",
-     "value": 22272.52,
-     "chg_pct": -1.17
-    },
-    {
-     "name_zh": "道琼斯",
-     "name_en": "Dow Jones",
-     "market": "US",
-     "value": 50760.79,
-     "chg_pct": -0.77
-    },
-    {
-     "name_zh": "纳斯达克",
-     "name_en": "Nasdaq",
-     "market": "US",
-     "value": 24186.78,
-     "chg_pct": -2.37
-    },
-    {
-     "name_zh": "标普500",
-     "name_en": "S&P 500",
-     "market": "US",
-     "value": 7297.07,
-     "chg_pct": -1.47
-    }
-   ],
-   "items": [
-    {
-     "ts": 1796418130,
-     "source": "华尔街见闻",
-     "title_zh": "非农就业数据令Yardeni大跌眼镜：放弃美联储下周加息50基点的预测",
-     "body_zh": "华尔街策略师Ed Yardeni在美国11月就业报告公布后，放弃了此前对美联储将加息50个基点的预测。他称，这份报告是自己职业生涯中遇到的最大一次低于预判的情况。Yardeni在接受彭博采访时表示：“我惊呆了。我想所有人都大吃一惊。”现在预计美联储将在12月9日加息25基点，同时释放鸽派信号。他预计美联储主席沃什将表示，决策者可以等待更多经济数据，再决定下一步行动。",
-     "url": "https://wallstreetcn.com/livenews/3210884",
-     "category": "hk_market",
-     "category_zh": "港股",
-     "category_en": "HK Markets",
-     "time": "05:02",
-     "title_en": "The non-farm payrolls data surprised Yardeni: He has abandoned his forecast of a 50-basis-point rate hike by the Federal Reserve next week.",
-     "body_en": "Following the release of the U.S. November employment report, Wall Street strategist Ed Yardeni abandoned his earlier forecast that the Federal Reserve would raise interest rates by 50 basis points. He stated that this report represents the most significant instance of results falling short of expectations in his entire career. In an interview with Bloomberg, Yardeni said, \"I was stunned. I think everyone was taken aback.\"It is now expected that the Federal Reserve will raise interest rates by 25 basis points on December 9th, while also sending dovish signals. He expects Federal Reserve Chairman Kevin Warsh to say that policymakers can wait for more economic data before deciding on their next move.",
-     "id": "wscn-3210884"
-    },
-    {
-     "ts": 1796516396,
-     "source": "新浪财经",
-     "title_zh": "环球下周看点：美联储年内最后一次决议来袭 AI交易能否迎来转机？",
-     "body_zh": "展望下周，全球金融市场将迎来年内最后一轮重要政策与经济数据考验。美联储将公布2026年最后一次利率决议，美国11月CPI数据也将紧随其后。",
-     "url": "https://finance.sina.com.cn/stock/hkstock/hkstocknews/2026-12-06/doc-inkccyzy7494948.shtml",
-     "category": "macro",
-     "category_zh": "宏观",
-     "category_en": "Macro",
-     "time": "08:19",
-     "title_en": "Global Highlights for Next Week: The Federal Reserve's last decision of the year is coming. Will AI trading see a turnaround?",
-     "body_en": "Looking ahead to next week, global financial markets will face the last round of important policy and economic data tests of the year. The Federal Reserve will announce its final interest rate decision of 2024, followed closely by U.S. November CPI data.",
-     "id": "sina-comos:nkccyzy7494948"
-    },
-    {
-     "ts": 1796518531,
-     "source": "华尔街见闻",
-     "title_zh": "“算力金属”爆发，铟价格大涨350%",
-     "body_zh": "AI算力产业链带动“算力金属”需求。金属铟价格从2020年不到每吨100万元涨到目前450万元左右。有头部公司拿下一笔预计不低于6.01亿美元的磷化铟衬底海外订单，部分产品排产已排到未来数年。与此同时，用于给印刷电路板(PCB)钻孔的微型钻针企业，月产能从7000万支升至接近1.1亿支。（央视财经）",
-     "url": "https://wallstreetcn.com/livenews/3211049",
-     "category": "macro",
-     "category_zh": "宏观",
-     "category_en": "Macro",
-     "time": "08:55",
-     "title_en": "\"Computing Power Metal\" Booms, Indium Prices Surge by 350%.",
-     "body_en": "The AI computing power industry chain is driving demand for \"computing power metals.\" The price of indium metal has risen from less than RMB 1 million per ton in 2020 to around RMB 4.5 million currently. A leading company has secured an overseas order for indium phosphide substrates, estimated to be worth no less than $601 million. Production of some products has already been scheduled for the coming years. At the same time, companies producing micro-drills used for drilling holes in printed circuit boards (PCBs) have increased their monthly production capacity from 70 million units to nearly 110 million units. (CCTV Finance).",
-     "id": "wscn-3211049"
-    },
-    {
-     "ts": 1796474990,
-     "source": "新浪财经",
-     "title_zh": "突尼斯外汇储备降至仅够覆盖86天进口额",
-     "body_zh": "突尼斯央行周六发布的数据显示，该国外汇储备已降至仅能支付86天进口额的水平，创下多年来的新低；与此同时，该国贸易逆差也创下了历史纪录。",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkcaxre1446188.shtml",
-     "category": "macro",
-     "category_zh": "宏观",
-     "category_en": "Macro",
-     "time": "20:49",
-     "title_en": "Tunisia's foreign exchange reserves have fallen to a level sufficient to cover only 86 days of imports.",
-     "body_en": "According to data released by the PBOC on Saturday, Tunisia's foreign exchange reserves have dropped to a level that can only cover 86 days' worth of imports, reaching a multi-year low. Meanwhile, the country's trade deficit has also hit a historical record.",
-     "id": "sina-comos:nkcaxre1446188"
-    },
-    {
-     "ts": 1796464261,
-     "source": "新浪财经",
-     "title_zh": "菲律宾央行称12月仍有可能加息",
-     "body_zh": "菲律宾央行行长埃利·雷莫洛纳（Eli Remolona）周六表示，尽管目前的通胀预期已趋于稳定，但年内仍有可能再次加息。 雷莫洛纳在央行研讨会期间举行的新闻发布会上表示：“如...",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkcanzh4947617.shtml",
-     "category": "macro",
-     "category_zh": "宏观",
-     "category_en": "Macro",
-     "time": "17:51",
-     "title_en": "Philippines: The PBOC says an interest rate hike is still possible in December.",
-     "body_en": "On Saturday, Eli Remolona, Governor of the Philippine BSP, stated that despite the current stabilization of inflation expectations, there is still a possibility of another interest rate hike within the year. At a press conference held during the BSP seminar, Remolona stated: \"If...",
-     "id": "sina-comos:nkcanzh4947617"
-    },
-    {
-     "ts": 1796517100,
-     "source": "华尔街见闻",
-     "title_zh": "全球首座百吨级“稻米造血”工厂投产",
-     "body_zh": "据湖北日报，12月5日，武汉禾元生物科技股份有限公司年产120吨重组人白蛋白产业化基地投产。这是全球首座百吨级植物源重组人白蛋白智能工厂，达产后年产创新药奥福民约1200万支，预计可替代我国约五分之一的人血白蛋白进口量。当天，禾元生物还与浙江贝达等经销商签订合作协议，加快建成覆盖全国的销售网络。随着产能扩充、医保准入及临床应用范围拓展，更多患者有望用得上、用得起这一国产创新药。",
-     "url": "https://wallstreetcn.com/livenews/3211047",
-     "category": "a_share",
-     "category_zh": "A股",
-     "category_en": "A-Shares",
-     "time": "08:31",
-     "title_en": "The world's first 100-ton \"rice blood production\" plant goes into operation.",
-     "body_en": "According to Hubei Daily, on December 5, the industrialization base of Wuhan Heyuan Bio-Pharmaceutical Co., Ltd., with an annual production capacity of 120 tons of recombinant human albumin, was put into operation. This is the world's first smart factory for plant-derived recombinant human albumin with an annual production capacity of 100 tons. Once fully operational, it will produce approximately 12 million vials of the innovative drug OfoMin annually, expected to replace about one-fifth of China's human blood albumin imports. On the same day, Heyuan Biologics also signed cooperation agreements with distributors such as Zhejiang Betta Pharmaceuticals to accelerate the establishment of a nationwide sales network. With the expansion of production capacity, inclusion in medical insurance coverage, and the broadening of its clinical application scope, more patients are expected to have access to and be able to afford this domestically developed innovative drug.",
-     "id": "wscn-3211047"
-    },
-    {
-     "ts": 1796421779,
-     "source": "华尔街见闻",
-     "title_zh": "国际金价在非农日涨超1.5%，现货白银本周涨超5.7%",
-     "body_zh": "周五（12月4日）纽约尾盘，现货黄金涨1.54%，刷新日高至3794.36美元/盎司，北京时间21:30发布美国非农就业报告时从3640美元一线反弹至3700美元关口，之后持续走高，本周累计上涨3.88%。 COMEX黄金期货在非农日出现V形反转，本周累涨4.01%，报3815.70美元/盎司。 现货白银在非农日V形反转、涨0.73%，报46.2632美元/盎司，本周累涨5.72%。",
-     "url": "https://wallstreetcn.com/livenews/3210899",
-     "category": "hk_market",
-     "category_zh": "港股",
-     "category_en": "HK Markets",
-     "time": "06:02",
-     "title_en": "International gold prices rose by over 1.5% on Non-Farm Payrolls Day, and spot silver rose by over 5.7% this week.",
-     "body_en": "At the close of trading in New York on Friday (December 4), spot gold rose by 1.54%, reaching a new intraday high of $3,794.36/oz. When the U.S. Non-Farm Payrolls report was released at 21:30 Beijing time, it rebounded from around $3,640 to the $3,700 level, and continued to rise thereafter. For the week, it recorded a cumulative increase of 3.88%. COMEX gold futures experienced a V-shaped reversal on NFP day, rising 4.01% for the week to $3,815.70/oz. Spot silver also saw a V-shaped reversal on NFP day, rising 0.73% to $46.2632/oz, with a cumulative increase of 5.72% for the week.",
-     "id": "wscn-3210899"
-    },
-    {
-     "ts": 1796401808,
-     "source": "华尔街见闻",
-     "title_zh": "欧洲股市本周涨约2%，阿斯麦、意法半导体、ASM、诺基亚、Soitec至多跌超5.2%",
-     "body_zh": "欧洲STOXX 600指数收跌0.01%，报656.60点，本周累计上涨1.98%，整体持续走高。 欧元区STOXX 50指数收跌0.31%，报6201.54点，低开高走的行情中、在美国非农就业报告发布后迅速刷新日高，本周累涨1.84%，12月1-2日持续上涨。 富时泛欧绩优300指数收跌0.02%，报2617.95点。",
-     "url": "https://wallstreetcn.com/livenews/3210794",
-     "category": "commodity",
-     "category_zh": "商品",
-     "category_en": "Commodities",
-     "time": "00:30",
-     "title_en": "European stocks rose about 2% this week, with ASML, STMicroelectronics, ASM, Nokia, and Soitec falling by up to 5.2%.",
-     "body_en": "The European STOXX 600 Index closed down 0.01% at 656.60 points, with a cumulative increase of 1.98% this week, continuing its overall upward trend. The eurozone STOXX 50 Index closed down 0.31% at 6201.54 points. After opening lower and then rising, it quickly reached a new intraday high following the release of the U.S. non-farm payrolls report. It recorded a cumulative increase of 1.84% this week, with continued gains on December 1–2. The FTSEurofirst 300 Index closed down 0.02% at 2617.95 points.",
-     "id": "wscn-3210794"
-    },
-    {
-     "ts": 1796469445,
-     "source": "华尔街见闻",
-     "title_zh": "盐+煤热量接力，我国首个“零功率”上网项目投产",
-     "body_zh": "中国大唐集团消息，我国首个“零功率”上网项目，今天（5日）在唐山大唐王滩发电公司正式投产。“零功率”上网，是指火电机组发电先不送上电网，转换成热暂时储存起来，为风电光伏等新能源腾出空间，在无风或夜间等新能源发电能力不足的时段快速顶上，保障电网安全稳定运行。（央视新闻）",
-     "url": "https://wallstreetcn.com/livenews/3211023",
-     "category": "a_share",
-     "category_zh": "A股",
-     "category_en": "A-Shares",
-     "time": "19:17",
-     "title_en": "Salt + Coal Heat Relay: China's First \"Zero Power\" Grid-Connected Project Goes Into Operation.",
-     "body_en": "According to China Datang Group, China's first \"zero-power\" grid connection project was officially put into operation today (September 5) at Tangshan Datang Wangtan Power Generation Company. \"Zero-power\" grid connection refers to the practice of not immediately transmitting electricity generated by thermal power units to the grid, but instead converting it into heat for temporary storage. This creates space for new energy sources such as wind and solar power. During periods when new energy generation capacity is insufficient, such as when there is no wind or during nighttime, the stored heat can be quickly utilized to supplement the grid, ensuring its safe and stable operation. (CCTV News).",
-     "id": "wscn-3211023"
-    },
-    {
-     "ts": 1796418011,
-     "source": "华尔街见闻",
-     "title_zh": "纳指科技指数在非农日收跌3.5%，半导体指数收跌6.4%",
-     "body_zh": "标普500指数收跌108.91点，跌幅1.47%，报7297.07点，本周累计下跌0.01%，整体冲高回落。标普500相等权重指数涨0.20%，报8896.39点，本周累涨1.96%，整体持续走高。 道琼斯工业平均指数收跌396.08点，跌幅0.77%，报50760.79点，本周累跌0.03%。 纳斯达克综合指数（纳指）收跌586.24点，跌幅2.37%，报24186.779点，本周累涨0.24%。",
-     "url": "https://wallstreetcn.com/livenews/3210881",
-     "category": "commodity",
-     "category_zh": "商品",
-     "category_en": "Commodities",
-     "time": "05:00",
-     "title_en": "The Nasdaq Technology Index closed down 3.5% on NFP day, and the Semiconductor Index closed down 6.4%.",
-     "body_en": "The S&P 500 Index closed down 108.91 points, or 1.47%, at 7297.07 points. It fell 0.01% cumulatively this week, with an overall pattern of rising and then falling. The S&P 500 Equal Weight Index rose 0.20% to 8896.39 points, up 1.96% for the week, continuing its overall upward trend. The Dow Jones Industrial Average closed down 396.08 points, or 0.77%, at 50,760.79 points, down 0.03% for the week. The Nasdaq Composite Index (Nasdaq) closed down 586.24 points, or 2.37%, at 24,186.779 points, with a cumulative increase of 0.24% this week.",
-     "id": "wscn-3210881"
-    },
-    {
-     "ts": 1796432394,
-     "source": "华尔街见闻",
-     "title_zh": "中信证券首席经济学家明明：A股市场风险偏好有望持续改善",
-     "body_zh": "11月27日，国务院常务会议研究持续深化资本市场投融资综合改革工作，明确提出“资本市场事关经济发展大局”，并就持续完善资本市场稳市机制作出部署。 中信证券首席经济学家明明日前在接受记者专访时表示，此次会议释放的政策信号，对投资者信心有较强的提振作用。随着相关部署逐步落地，未来A股市场的内在稳定性与抵御外部冲击的韧性有望同步提升，资本市场风险偏好也有望持续改善。（中国证券报）",
-     "url": "https://wallstreetcn.com/livenews/3210932",
-     "category": "bond",
-     "category_zh": "债券",
-     "category_en": "Bonds",
-     "time": "08:59",
-     "title_en": "Ming Ming, Chief Economist at CITIC Securities: A-share market risk appetite is expected to continue to improve.",
-     "body_en": "On November 27, the State Council's Executive Meeting studied the ongoing deepening of comprehensive reforms in capital market investment and financing, explicitly stating that \"the capital market is crucial to the overall economic development,\" and made arrangements for the continuous improvement of mechanisms to stabilize the capital market. In a recent exclusive interview with reporters, Mingming, Chief Economist of CITIC Securities, stated that the policy signals conveyed at this meeting have had a strong positive impact on investor confidence. As the relevant measures are gradually implemented, the intrinsic stability of the A-share market and its resilience to external shocks are expected to improve simultaneously, and the risk appetite of the capital market is also expected to continue to improve. (China Securities Journal).",
-     "id": "wscn-3210932"
-    },
-    {
-     "ts": 1796404612,
-     "source": "华尔街见闻",
-     "title_zh": "两年期德债收益率跌6个基点，非农就业报告发布时显著扩大跌幅",
-     "body_zh": "周五（12月4日）欧市尾盘，德国10年期国债收益率跌7个基点，报3.229%，整体低开低走，本周累计下跌4个基点，整体冲高回落，交投于3.358%-3.219%区间。 两年期德债收益率跌6.1个基点，报3.042%，北京时间21:30发布美国非农就业报告时扩大跌幅——瞬间从3.074%跳水至3.039%，本周累计下跌1.7个基点，整体冲高回落，交投于3.158%-3.030%区间；",
-     "url": "https://wallstreetcn.com/livenews/3210813",
-     "category": "bond",
-     "category_zh": "债券",
-     "category_en": "Bonds",
-     "time": "01:16",
-     "title_en": "The yield on two-year German bonds fell by 6 basis points, with the decline significantly widening upon the release of the non-farm payrolls report.",
-     "body_en": "At the close of European trading hours on Friday (December 4), German 10-year Treasury yields fell by 7 basis points to 3.229%. They opened low and continued to trend downward. For the week, they declined by a cumulative 4 basis points, experiencing an overall rise followed by a pullback, trading within the range of 3.358%–3.219%. The yield on the two-year German government bond fell by 6.1 basis points to 3.042%. The decline accelerated when the U.S. non-farm payrolls report was released at 21:30 Beijing time — it plummeted from 3.074% to 3.039% in an instant. For the week, it fell by a cumulative 1.7 basis points, with an overall pattern of rising to a high and then falling back, trading within the range of 3.158%–3.030%.",
-     "id": "wscn-3210813"
-    },
-    {
-     "ts": 1796467403,
-     "source": "华尔街见闻",
-     "title_zh": "何立峰同法国经济、财政和工业、能源与数字主权部部长莱斯屈尔举行视频通话",
-     "body_zh": "中法高级别经济财金对话中方牵头人、国务院副总理何立峰5日应约同对话法方牵头人，法国经济、财政和工业、能源与数字主权部部长莱斯屈尔举行视频通话，就近期中法经济财金合作和双方共同关心的问题深入交换意见。 何立峰表示，在两国元首战略引领下，中法关系保持稳定发展势头。中方愿与法方一道，加强经济财金领域交流合作，为中法中欧经贸关系发展和全球经济增长持续注入稳定性和正能量。",
-     "url": "https://wallstreetcn.com/livenews/3211021",
-     "category": "a_share",
-     "category_zh": "A股",
-     "category_en": "A-Shares",
-     "time": "18:43",
-     "title_en": "He Lifeng Holds a Video Call with Bruno Le Maire, Minister of the Economy, Finance and Industry, Energy and Digital Sovereignty of France.",
-     "body_en": "On September 5, He Lifeng, China's lead for the China–France High-Level Economic and Financial Dialogue and Vice Premier of the State Council, held a video call with Bruno Le Maire, France's lead for the dialogue and Minister of the Economy, Finance, Industry, Energy, and Digital Sovereignty. The two sides engaged in an in-depth exchange of views on recent China–France economic and financial cooperation and issues of mutual concern. He Lifeng stated that under the strategic guidance of the heads of state of both countries, China-France relations have maintained a steady momentum of development. The Chinese side is willing to work with the French side to strengthen exchanges and cooperation in the economic and financial fields, and to continue to inject stability and positive energy into the development of economic and trade relations between China and France, as well as between China and Europe, and into global economic growth.",
-     "id": "wscn-3211021"
-    },
-    {
-     "ts": 1796415922,
-     "source": "华尔街见闻",
-     "title_zh": "美元指数在非农日跌0.1%，本周累计涨幅收窄至不到0.8%",
-     "body_zh": "周五（12月4日）纽约尾盘，ICE美元指数跌0.13%，报104.901点，美国非农就业报告发布前维持微幅上涨状态，数据发布后从105.15点附近跳水、北京时间21:38跌至104.65点刷新日低，本周累计上涨0.86%，整体持续走高。 彭博美元指数跌0.05%，报1254.22点，非农就业数据发布后也从1256.59点跳水、21:38刷新日低至1251.54点，本周累涨0.59%。",
-     "url": "https://wallstreetcn.com/livenews/3210872",
-     "category": "commodity",
-     "category_zh": "商品",
-     "category_en": "Commodities",
-     "time": "04:25",
-     "title_en": "The U.S. Dollar Index fell by 0.1% on Non-Farm Payrolls Day, with its cumulative gain for the week narrowing to less than 0.8%.",
-     "body_en": "At the close of trading in New York on Friday (December 4), the ICE U.S. Dollar Index fell by 0.13% to 104.901 points. It maintained a slight upward trend before the release of the U.S. Non-Farm Payrolls report. After the data was released, it plummeted from around 105.15 points and fell to 104.65 points at 21:38 Beijing time, hitting a new intraday low. For the week, it rose by a cumulative 0.86%, continuing its overall upward trend. The Bloomberg U.S. Dollar Index fell by 0.05% to 1254.22 points. Following the release of the non-farm payrolls data, it also dropped from 1256.59 points and hit a new intraday low of 1251.54 points at 21:38. For the week, it rose by a cumulative 0.59%.",
-     "id": "wscn-3210872"
-    },
-    {
-     "ts": 1796442091,
-     "source": "华尔街见闻",
-     "title_zh": "国泰海通上调摩尔线程2027年业绩指引至123亿元",
-     "body_zh": "国泰海通发布研报，给予摩尔线程“增持”评级，将2027年业绩指引上调至123.2亿元，主要得益于国产替代的确定性以及公司供应链支撑等。",
-     "url": "https://wallstreetcn.com/livenews/3210961",
-     "category": "a_share",
-     "category_zh": "A股",
-     "category_en": "A-Shares",
-     "time": "11:41",
-     "title_en": "Cathay Haitong Raises Moore Threads' 2027 Earnings Guidance to RMB 12.3 Billion.",
-     "body_en": "Cathay Securities released a research report, giving Moore Threads an \"Overweight\" rating and raising its 2027 earnings guidance to RMB 12.32 billion, mainly due to the certainty of domestic substitution and the company's supply chain support, among other factors.",
-     "id": "wscn-3210961"
-    },
-    {
-     "ts": 1796430879,
-     "source": "华尔街见闻",
-     "title_zh": "黄仁勋：美国政府向董事会保证，我不构成安全风险",
-     "body_zh": "Teter负责监督H200出口申请的提交。 白宫没有向我提过美国政府入股英伟达的事。",
-     "url": "https://wallstreetcn.com/livenews/3210924",
-     "category": "us_market",
-     "category_zh": "美股",
-     "category_en": "US Markets",
-     "time": "08:34",
-     "title_en": "Jensen Huang: The U.S. government has assured the board that I do not pose a security risk.",
-     "body_en": "Teter is responsible for overseeing the submission of H200 export applications. The White House has not mentioned to me the U.S. government taking a stake in Nvidia.",
-     "id": "wscn-3210924"
-    },
-    {
-     "ts": 1796431313,
-     "source": "华尔街见闻",
-     "title_zh": "英伟达CEO黄仁勋闭门作证记录显示，他在作证期间共说了138次“我不记得”和",
-     "body_zh": "英伟达CEO黄仁勋闭门作证记录显示，他在作证期间共说了138次“我不记得”和122次“我不知道”。",
-     "url": "https://wallstreetcn.com/livenews/3210925",
-     "category": "us_market",
-     "category_zh": "美股",
-     "category_en": "US Markets",
-     "time": "08:41",
-     "title_en": "Nvidia CEO Jensen Huang's closed-door testimony transcript shows that he said \"I don't remember\" a total of 138 times during his testimony and.",
-     "body_en": "A transcript of Nvidia CEO Jensen Huang's closed-door testimony shows that he said \"I don't remember\" 138 times and \"I don't know\" 122 times during his testimony.",
-     "id": "wscn-3210925"
-    },
-    {
-     "ts": 1796432504,
-     "source": "华尔街见闻",
-     "title_zh": "特朗普赞扬台积电在美国的投资",
-     "body_zh": "特朗普赞扬台积电在美国的投资",
-     "url": "https://wallstreetcn.com/livenews/3210936",
-     "category": "us_market",
-     "category_zh": "美股",
-     "category_en": "US Markets",
-     "time": "09:01",
-     "title_en": "Trump praises TSMC's investment in the United States.",
-     "body_en": "Trump praises TSMC's investment in the United States.",
-     "id": "wscn-3210936"
-    }
-   ],
-   "story": {
-    "id": "morgan-1907",
-    "name_zh": "J.P. 摩根",
-    "name_en": "J.P. Morgan",
-    "era": "1907 · 纽约",
-    "title_zh": "把银行家锁进书房，直到他们答应救市",
-    "title_en": "The Night He Locked the Bankers In",
-    "body_zh": "一九〇七年十月纽约股市崩盘，没有央行兜底的美国眼看滑向恐慌。六十九岁的摩根把几十位银行总裁锁进书房，逼出两千五百万美元救市资金，凌晨签下协议，恐慌停了。五年后美联储成立。",
-    "body_en": "In October nineteen oh seven, New York was in panic. America had no central bank. J.P. Morgan, sixty-nine years old, summoned bank presidents to his library and locked the doors. The deal was signed after midnight. The panic stopped. Five years later, the Federal Reserve was born.",
-    "lines": [
-     {
-      "k": "narr",
-      "who": "Narrator",
-      "g": "N",
-      "en": "New York, October, nineteen oh seven. Depositors are lining up in the streets. America has no central bank, and the panic is spreading.",
-      "zh": "纽约，1907 年 10 月。储户在街头排起长队。美国没有央行，恐慌正在蔓延。"
-     },
-     {
-      "k": "narr",
-      "who": "Narrator",
-      "g": "N",
-      "en": "So the most powerful banker in America did something nobody would dare today.",
-      "zh": "于是，全美最有权势的银行家做了一件今天没人敢做的事。"
-     },
-     {
-      "k": "dial",
-      "who": "Morgan",
-      "g": "M2",
-      "en": "Gentlemen, you will all come to my library tonight. Bring your real numbers, not the ones for newspapers.",
-      "zh": "诸位，今晚都到我的书房来。带上真实的账目，别带给报纸看的那份。"
-     },
-     {
-      "k": "narr",
-      "who": "Narrator",
-      "g": "N",
-      "en": "He questioned each president one by one, behind closed doors, until the true holes were on the table.",
-      "zh": "他关门一个个逼问各位总裁，直到真实的窟窿全部摆上桌面。"
-     },
-     {
-      "k": "dial",
-      "who": "Morgan",
-      "g": "M2",
-      "en": "It is almost twelve o'clock. Nobody leaves this room until the papers are signed.",
-      "zh": "现在快十二点了。文件不签完，谁也别想出这个门。"
-     },
-     {
-      "k": "narr",
-      "who": "Narrator",
-      "g": "N",
-      "en": "After midnight, twenty-five million dollars was pledged. The panic stopped. Five years later, partly because of this night, the Federal Reserve was born.",
-      "zh": "午夜过后，两千五百万美元的救市资金凑齐了。恐慌停了。五年后，正因为这一夜，美联储诞生了。"
-     }
-    ]
-   },
-   "joke": {
-    "id": "shoeshine-boy",
-    "tag_zh": "1929年的擦鞋童",
-    "tag_en": "The Shoeshine Boy, 1929",
-    "title_zh": "擦鞋童都在荐股的那天，他清仓离场",
-    "title_en": "When the Shoeshine Boy Gave Stock Tips",
-    "body_zh": "一九二九年，约瑟夫·肯尼迪让擦鞋童擦鞋，小孩却热心地给他推荐起股票来。他回到办公室立刻清仓。他的逻辑是：连擦鞋童都在荐股，说明最后一批买家已经进场，接下来只有卖盘了。没过多久，大崩盘来了。这个观察后来被称为擦鞋童理论：当所有人都在谈论某样东西时，往往意味着它已经不便宜了。",
-    "body_en": "New York, nineteen twenty-nine. Joseph Kennedy got his shoes polished, and the shoeshine boy happily gave him stock tips. Kennedy walked back to his office and sold everything. His logic was sharp. If the shoeshine boy is giving stock tips, the last buyers have already arrived. Who is left to buy? Soon after, the market crashed. People still call it the shoeshine boy theory. When everybody talks about something, it is usually no longer cheap."
-   },
-   "story_audio": {
-    "file": "story.mp3",
-    "segments": [
-     {
-      "start": 0.25,
-      "dur": 13.477,
-      "k": "narr",
-      "who": "Narrator",
-      "g": "N"
-     },
-     {
-      "start": 14.277,
-      "dur": 5.035,
-      "k": "narr",
-      "who": "Narrator",
-      "g": "N"
-     },
-     {
-      "start": 19.863,
-      "dur": 7.525,
-      "k": "dial",
-      "who": "Morgan",
-      "g": "M2"
-     },
-     {
-      "start": 27.938,
-      "dur": 8.526,
-      "k": "narr",
-      "who": "Narrator",
-      "g": "N"
-     },
-     {
-      "start": 37.014,
-      "dur": 5.869,
-      "k": "dial",
-      "who": "Morgan",
-      "g": "M2"
-     },
-     {
-      "start": 43.433,
-      "dur": 13.699,
-      "k": "narr",
-      "who": "Narrator",
-      "g": "N"
-     }
-    ]
-   },
-   "audio_ready": true,
-   "voice_plan": "intro-michael+items-michael-heart-alt-v2",
-   "audio_hashes": {
-    "intro.mp3": "944cf892fab7",
-    "item-00.mp3": "a95fed1bcebb",
-    "item-01.mp3": "1b4906350ade",
-    "item-02.mp3": "af5e3285364f",
-    "item-03.mp3": "f7c2496ddac2",
-    "item-04.mp3": "ec3933f8ceba",
-    "item-05.mp3": "9d1c3ca69ce0",
-    "item-06.mp3": "907f7727d5b3",
-    "item-07.mp3": "5a501b9ff5b4",
-    "item-08.mp3": "5aab9bd9b83d",
-    "item-09.mp3": "657d99f73f80",
-    "item-10.mp3": "f03145405190",
-    "item-11.mp3": "f87ce2204951",
-    "item-12.mp3": "366608fd5a94",
-    "item-13.mp3": "1364e739b066",
-    "item-14.mp3": "85a7d7704a8b",
-    "item-15.mp3": "275b33d313bf",
-    "item-16.mp3": "edc65452413b",
-    "item-17.mp3": "107547b4ab68",
-    "story.mp3": "e965e6950383",
-    "joke.mp3": "e017c25b2b4f"
-   },
-   "story_plan": "storycast-v1(N-fable,M-adam,M2-michael,F-bella,F2-nicole,F3-heart)",
-   "broadcast": {
-    "file": "broadcast.mp3",
-    "segments": [
-     {
-      "file": "intro.mp3",
-      "start": 0.0,
-      "dur": 8.203
-     },
-     {
-      "file": "item-00.mp3",
-      "start": 9.103,
-      "dur": 60.654
-     },
-     {
-      "file": "item-01.mp3",
-      "start": 70.657,
-      "dur": 26.254
-     },
-     {
-      "file": "item-02.mp3",
-      "start": 97.811,
-      "dur": 57.651
-     },
-     {
-      "file": "item-03.mp3",
-      "start": 156.362,
-      "dur": 24.665
-     },
-     {
-      "file": "item-04.mp3",
-      "start": 181.927,
-      "dur": 27.017
-     },
-     {
-      "file": "item-05.mp3",
-      "start": 209.843,
-      "dur": 71.073
-     },
-     {
-      "file": "item-06.mp3",
-      "start": 281.817,
-      "dur": 76.565
-     },
-     {
-      "file": "item-07.mp3",
-      "start": 359.281,
-      "dur": 62.202
-     },
-     {
-      "file": "item-08.mp3",
-      "start": 422.383,
-      "dur": 58.187
-     },
-     {
-      "file": "item-09.mp3",
-      "start": 481.471,
-      "dur": 73.547
-     },
-     {
-      "file": "item-10.mp3",
-      "start": 555.917,
-      "dur": 68.061
-     },
-     {
-      "file": "item-11.mp3",
-      "start": 624.879,
-      "dur": 74.704
-     },
-     {
-      "file": "item-12.mp3",
-      "start": 700.483,
-      "dur": 80.063
-     },
-     {
-      "file": "item-13.mp3",
-      "start": 781.446,
-      "dur": 78.56
-     },
-     {
-      "file": "item-14.mp3",
-      "start": 860.906,
-      "dur": 28.665
-     },
-     {
-      "file": "item-15.mp3",
-      "start": 890.471,
-      "dur": 18.554
-     },
-     {
-      "file": "item-16.mp3",
-      "start": 909.925,
-      "dur": 26.853
-     },
-     {
-      "file": "item-17.mp3",
-      "start": 937.679,
-      "dur": 7.64
      }
     ]
    }
