@@ -2,7 +2,7 @@
  "meta": {
   "site_zh": "英文财经早报",
   "site_en": "The Daily Brief",
-  "updated_at": "2026-12-16 00:21",
+  "updated_at": "2026-12-16 18:02",
   "latest": "2026-12-16",
   "count": 18,
   "mt_calls": 34
@@ -12,7 +12,7 @@
    "date": "2026-12-16",
    "weekday_en": "Wednesday",
    "weekday_zh": "周三",
-   "generated_at": "2026-12-16 00:21",
+   "generated_at": "2026-12-16 18:02",
    "lead_en": "",
    "lead_zh": "",
    "indices": [
@@ -20,306 +20,337 @@
      "name_zh": "上证指数",
      "name_en": "SSE Composite",
      "market": "CN",
-     "value": 3627.56,
-     "chg_pct": -0.14
+     "value": 3622.14,
+     "chg_pct": -0.15
     },
     {
      "name_zh": "深证成指",
      "name_en": "SZSE Component",
      "market": "CN",
-     "value": 10771.87,
-     "chg_pct": 0.21
+     "value": 10806.19,
+     "chg_pct": 0.32
     },
     {
      "name_zh": "创业板指",
      "name_en": "ChiNext",
      "market": "CN",
-     "value": 2329.16,
-     "chg_pct": 0.28
+     "value": 2359.21,
+     "chg_pct": 1.29
     },
     {
      "name_zh": "科创50",
      "name_en": "STAR 50",
      "market": "CN",
-     "value": 1343.8,
-     "chg_pct": 0.8
+     "value": 1343.79,
+     "chg_pct": 0.0
+    },
+    {
+     "name_zh": "恒生指数",
+     "name_en": "Hang Seng",
+     "market": "HK",
+     "value": 21956.81,
+     "chg_pct": -0.77
     },
     {
      "name_zh": "道琼斯",
      "name_en": "Dow Jones",
      "market": "US",
-     "value": 48077.06,
-     "chg_pct": -0.87
+     "value": 47713.51,
+     "chg_pct": -1.62
     },
     {
      "name_zh": "纳斯达克",
      "name_en": "Nasdaq",
      "market": "US",
-     "value": 23400.01,
-     "chg_pct": 0.39
+     "value": 23106.43,
+     "chg_pct": -0.87
     },
     {
      "name_zh": "标普500",
      "name_en": "S&P 500",
      "market": "US",
-     "value": 6965.69,
-     "chg_pct": -0.27
+     "value": 6893.46,
+     "chg_pct": -1.3
     }
    ],
    "items": [
     {
-     "ts": 1797342335,
+     "ts": 1797384214,
      "source": "华尔街见闻",
-     "title_zh": "周二美股盘前你需要了解的全球要闻",
-     "body_zh": "据新华社，《求是》杂志发表习近平总书记重要文章《扎扎实实建设现代化产业体系》。 中美同意延长关税暂停措施的期限？外交部：关于中美元首互动会适时发布消息。 新一代全国产超节点发布，提升我国算力供给能力。 做多利率债已成“一致预期”！10年期国债收益率跌破1.5%。 美国11月PPI同比增速放缓至5.7%，但核心PPI增速加快至4.9%，显示通胀压力仍存。 韩国“AI for All”服务正式上线，全民免费使用。",
-     "url": "https://wallstreetcn.com/livenews/3215653",
-     "category": "hk_market",
-     "category_zh": "港股",
-     "category_en": "HK Markets",
-     "time": "21:45",
-     "title_en": "What you need to know about global news in U.S. premarket trading on Tuesday.",
-     "body_en": "According to Xinhua News Agency, Qiushi Magazine published an important article by General Secretary Xi Jinping titled \"Building a Modernized Industrial System with Solid Efforts.\" Have China and the United States agreed to extend the tariff suspension measures? Ministry of Foreign Affairs: Information regarding the interaction between the leaders of China and the United States will be released in due course. The new generation of domestically produced supernodes has been launched, enhancing China's computing power supply capacity. Going long on interest rate bonds has become a \"consensus expectation\"! The 10-year Treasury yields have fallen below 1.5%. The year-on-year growth rate of the U.S. PPI in November slowed to 5.7%, but the growth rate of the core PPI accelerated to 4.9%, indicating that inflationary pressures still exist. South Korea's \"AI for All\" service has officially launched and is free for all citizens to use.",
-     "id": "wscn-3215653"
-    },
-    {
-     "ts": 1797317868,
-     "source": "华尔街见闻",
-     "title_zh": "MUFJ AM：美联储收紧政策及经济放缓担忧或将导致美债收益率曲线倒挂",
-     "body_zh": "Mitsubishi UFJ Asset Management认为，随着美联储继续收紧货币政策，未来几个月2年期与10年期美国国债收益率可能出现倒挂。该公司执行首席基金经理Kiyoshi Ishigane表示，近期收益率曲线趋平“反映出市场对美国经济放缓的担忧”，因数据中心建设面临限制，人工智能和半导体公司也遭遇融资问题。“我略微看涨”美国国债。美联储可能会进一步加息，但我认为随着油价下跌，明年通胀将开始放缓。",
-     "url": "https://wallstreetcn.com/livenews/3215389",
-     "category": "bond",
-     "category_zh": "债券",
-     "category_en": "Bonds",
-     "time": "14:57",
-     "title_en": "MUFJ AM: Federal Reserve policy tightening and concerns about an economic slowdown may lead to an inversion of the U.S. Treasury yield curve.",
-     "body_en": "Mitsubishi UFJ Asset Management believes that, as the Federal Reserve continues to tighten monetary policy, the 2-year and 10-year U.S. Treasury yields may invert in the coming months. Kiyoshi Ishigane, the company's Executive Chief Fund Manager, stated that the recent flattening of the yield curve \"reflects market concerns about a slowdown in the U.S. economy,\" as data center construction faces limitations, and AI and semiconductor companies are also encountering financing issues. “I am slightly bullish” on U.S. Treasuries. The Federal Reserve may raise interest rates further, but I believe that inflation will begin to slow next year as oil prices decline.",
-     "id": "wscn-3215389"
-    },
-    {
-     "ts": 1797339640,
-     "source": "华尔街见闻",
-     "title_zh": "盟升电子：筹划发行股份购买天箭惯性控股权，股票停牌",
-     "body_zh": "盟升电子公告，公司正在筹划以发行股份方式购买重庆天箭惯性科技股份有限公司控股权，初步确定的交易对方为四川发展引领资本管理有限公司、许吉金、许图等多个主体，已与标的公司主要股东签署《意向协议》。本次交易预计构成重大资产重组，构成关联交易，不构成重组上市。公司股票自2026年12月16日开市起停牌，预计停牌时间不超过10个交易日。",
-     "url": "https://wallstreetcn.com/livenews/3215629",
-     "category": "a_share",
-     "category_zh": "A股",
-     "category_en": "A-Shares",
-     "time": "21:00",
-     "title_en": "Mengsheng Electronics: Planning to issue shares to acquire a controlling stake in Tianjian Inertial Technology, shares suspended from trading.",
-     "body_en": "Mingsheng Electronics announced that the company is planning to acquire a controlling stake in Chongqing Tianjian Inertial Technology Co., Ltd. through the issuance of shares. The initially identified counterparties to the transaction include Sichuan Development Leading Capital Management Co., Ltd., Xu Jijin, Xu Tu, and several other entities. An \"Agreement of Intent\" has already been signed with the major shareholders of the target company. This transaction is expected to constitute a major asset restructuring and a related-party transaction, but not a back-door listing. The company's shares will be suspended from trading starting from the market opening on December 16, 2026, and the suspension is expected to last no more than 10 trading days.",
-     "id": "wscn-3215629"
-    },
-    {
-     "ts": 1797345362,
-     "source": "华尔街见闻",
-     "title_zh": "行业ETF中，半导体ETF美股盘初涨1.57%，全球航空业ETF涨1.24%",
-     "body_zh": "行业ETF中，半导体ETF美股盘初涨1.57%，全球航空业ETF涨1.24%，网络股指数ETF、科技行业ETF、可选消费ETF、全球科技股指数ETF至多涨0.8%，能源业ETF跌0.3%，医疗业ETF跌0.6%。 标普500指数的11个板块中，房地产板块涨1.1%，可选消费、电信、科技板块至少涨超0.7%。",
-     "url": "https://wallstreetcn.com/livenews/3215682",
-     "category": "a_share",
-     "category_zh": "A股",
-     "category_en": "A-Shares",
-     "time": "22:36",
-     "title_en": "Among industry ETFs, the Semiconductor ETF rose 1.57% at the start of U.S. trading, and the Global Airlines ETF rose 1.24%.",
-     "body_en": "Among sector ETFs, the Semiconductor ETF rose 1.57% at the start of U.S. trading, the Global Airlines ETF rose 1.24%, the Internet Stock Index ETF, Technology Sector ETF, Consumer Discretionary ETF, and Global Technology Stock Index ETF all rose by up to 0.8%, the Energy Sector ETF fell 0.3%, and the Healthcare Sector ETF fell 0.6%. Among the 11 sectors of the S&P 500 Index, the real estate sector rose by 1.1%, while the consumer discretionary, telecommunications, and technology sectors each rose by at least 0.7%.",
-     "id": "wscn-3215682"
-    },
-    {
-     "ts": 1797347871,
-     "source": "华尔街见闻",
-     "title_zh": "谈及“AI泡沫”与网络安全，瑞士Terra Quantum将35亿美元IPO计划推迟至2027年",
-     "body_zh": "瑞士-德国量子技术公司Terra Quantum表示，其计划中的 35亿美元美国上市目前预计将于2027年初进行，希望此次上市能受益于美国日益增长的网络安全需求。Terra Quantum表示，该公司与其合作伙伴——特殊目的收购公司（SPAC）Axiom Intelligence Acquisition Corp 1——已通过F-4表格保密提交注册声明草案，这是上市前的最后几步之一。",
-     "url": "https://wallstreetcn.com/livenews/3215699",
-     "category": "macro",
-     "category_zh": "宏观",
-     "category_en": "Macro",
-     "time": "23:17",
-     "title_en": "Regarding the \"AI bubble\" and cybersecurity, Swiss Terra Quantum has postponed its $3.5 billion IPO plan until 2027.",
-     "body_en": "Swiss-German quantum technology company Terra Quantum has stated that its planned $3.5 billion U.S. IPO is now expected to take place in early 2027, with the hope that the listing will benefit from the growing demand for cybersecurity in the United States. Terra Quantum stated that the company and its partner — the special purpose acquisition company (SPAC) Axiom Intelligence Acquisition Corp 1 — have confidentially submitted a draft registration statement via Form F-4, which is one of the final steps before going public.",
-     "id": "wscn-3215699"
-    },
-    {
-     "ts": 1797341579,
-     "source": "华尔街见闻",
-     "title_zh": "美国11月PPI数据公布后，美元指数、美股期货、美债收益率短线波动不大",
-     "body_zh": "美元指数短线波动不大，现报106.03。美股期货短线波动不大，纳斯达克100指数期货维持约1%的涨幅。美国10年期国债收益率短线波动不大，现报4.870%。现货黄金短线走低约10美元，现报3701.57美元/盎司。",
-     "url": "https://wallstreetcn.com/livenews/3215650",
-     "category": "hk_market",
-     "category_zh": "港股",
-     "category_en": "HK Markets",
-     "time": "21:32",
-     "title_en": "Following the release of U.S. November PPI data, the U.S. Dollar Index, U.S. stock futures, and U.S. Treasury yields experienced minimal short-term fluctuations.",
-     "body_en": "The U.S. Dollar Index has experienced minimal short-term fluctuations and is currently at 106.03. U.S. stock futures showed little short-term volatility, with Nasdaq 100 futures maintaining a gain of around 1%. U.S. 10-year Treasury yields showed little fluctuation in the short term, currently at 4.870%. Spot gold declined by about $10 in the short term, currently at $3,701.57 per ounce.",
-     "id": "wscn-3215650"
-    },
-    {
-     "ts": 1797351018,
-     "source": "华尔街见闻",
-     "title_zh": "Coinbase推美股永续合约挑战交易所",
-     "body_zh": "加密货币交易所Coinbase表示，将在其美国交易所上线部分股票和ETF的永续期货，此举将这一新型产品推向主流，并进一步进军传统交易所领域。该加密货币交易所将上线57种永续期货合约，标的涵盖美国上市的最大型股票，包括苹果、微软和英伟达，以及SPDR S&P 500 ETF和追踪纳斯达克100指数的Invesco QQQ Trust ETF。这些合约将在其美国交易所每周五天、每天24小时进行交易。",
-     "url": "https://wallstreetcn.com/livenews/3215712",
-     "category": "macro",
-     "category_zh": "宏观",
-     "category_en": "Macro",
-     "time": "00:10",
-     "title_en": "Coinbase Launches U.S. Stock Perpetual Contracts, Challenging Exchanges.",
-     "body_en": "Cryptocurrency exchange Coinbase has announced that it will list perpetual futures for certain stocks and ETFs on its U.S. exchange, a move that will bring this new product into the mainstream and further expand into the realm of traditional exchanges. The cryptocurrency exchange will list 57 perpetual futures contracts, with underlying assets covering the largest U.S.-listed stocks, including Apple, Microsoft, and Nvidia, as well as the SPDR S&P 500 ETF and the Invesco QQQ Trust ETF, which tracks the Nasdaq 100 Index. These contracts will be traded on its U.S. exchange five days a week, 24 hours a day.",
-     "id": "wscn-3215712"
-    },
-    {
-     "ts": 1797347868,
-     "source": "新浪财经",
-     "title_zh": "OpenAI阿尔特曼、布罗克曼赴华盛顿，试图影响美国人工智能监管立法进程",
-     "body_zh": "核心要点OpenAI 首席执行官山姆・阿尔特曼与总裁格雷格・布罗克曼，将于周二在华盛顿会见国会议员以及特朗普政府官员。OpenAI 发言人表示...",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-15/doc-inkefsxf2112331.shtml",
-     "category": "macro",
-     "category_zh": "宏观",
-     "category_en": "Macro",
-     "time": "23:17",
-     "title_en": "OpenAI's Altman and Brockman travel to Washington to try to influence the U.S. legislative process for AI regulation.",
-     "body_en": "Key Points: OpenAI CEO Sam Altman and President Greg Brockman will meet with members of Congress and officials from the Trump administration in Washington on Tuesday. An OpenAI spokesperson stated...",
-     "id": "sina-comos:nkefsxf2112331"
-    },
-    {
-     "ts": 1797324022,
-     "source": "华尔街见闻",
-     "title_zh": "消息人士称，印度正在审查铜生产商提出的一项申请，该申请寻求对阴极铜和铜线征收",
-     "body_zh": "消息人士称，印度正在审查铜生产商提出的一项申请，该申请寻求对阴极铜和铜线征收进口关税；而一家行业机构反对此举，称这可能损害更广泛的铜价值链。（路透）",
-     "url": "https://wallstreetcn.com/livenews/3215462",
+     "title_zh": "中国央行公开市场开展535亿元隔夜逆回购操作，操作利率1.25%",
+     "body_zh": "中国央行公开市场今日净回笼1,280亿元人民币。",
+     "url": "https://wallstreetcn.com/livenews/3215908",
      "category": "commodity",
      "category_zh": "商品",
      "category_en": "Commodities",
-     "time": "16:40",
-     "title_en": "According to sources, India is reviewing an application submitted by copper producers seeking to impose tariffs on cathode copper and copper wire.",
-     "body_en": "According to sources, India is reviewing an application from copper producers seeking to impose import duties on cathode copper and copper wire. However, an industry body opposes this move, arguing that it could harm the broader copper value chain. (Reuters).",
-     "id": "wscn-3215462"
+     "time": "09:23",
+     "title_en": "China: The PBOC conducts an overnight reverse share buyback operation of RMB 53.5 billion in the open market, with an operation rate of 1.25%.",
+     "body_en": "Today, the People's Bank of China (PBOC) withdrew a net amount of RMB 128 billion from the open market.",
+     "id": "wscn-3215908"
     },
     {
-     "ts": 1797350003,
-     "source": "新浪财经",
-     "title_zh": "G20峰会期间美俄高官再接触 万斯、鲁比奥与拉夫罗夫交谈",
-     "body_zh": "俄罗斯外交部长拉夫罗夫在G20峰会期间与美国副总统JD·万斯、国务卿马尔科·鲁比奥等人交谈，这是特朗普政府与遭其他西方国家排斥的俄罗斯官员开展接触的最新例证。",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-15/doc-inkefxff9472226.shtml",
-     "category": "macro",
-     "category_zh": "宏观",
-     "category_en": "Macro",
-     "time": "23:53",
-     "title_en": "U.S.-Russia High-Level Contacts Resume During G20 Summit: Vance, Rubio Meet with Lavrov.",
-     "body_en": "Russian Foreign Minister Sergey Lavrov spoke with U.S. Vice President JD Vance, Secretary of State Marco Rubio, and others during the G20 summit. This is the latest example of the Trump administration engaging with Russian officials who are ostracized by other Western countries.",
-     "id": "sina-comos:nkefxff9472226"
-    },
-    {
-     "ts": 1797349528,
-     "source": "新浪财经",
-     "title_zh": "BP公布新版战略，计划重启股票回购",
-     "body_zh": "内容概要：英国石油 BP 公布修订后的全新战略，目标向投资者返还更多现金，将核心油气业务放在优先位置。本次战略更新，是首席执行官梅格・奥尼尔第一次有机会深度塑造这家...",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-15/doc-inkefxfk1397733.shtml",
-     "category": "macro",
-     "category_zh": "宏观",
-     "category_en": "Macro",
-     "time": "23:45",
-     "title_en": "BP announces new strategy, plans to resume share buyback.",
-     "body_en": "Summary: BP has announced a revised new strategy aimed at returning more cash to investors and prioritizing its core oil and gas business. This strategic update is the first opportunity for CEO Meg O'Neill to significantly shape this...",
-     "id": "sina-comos:nkefxfk1397733"
-    },
-    {
-     "ts": 1797318836,
+     "ts": 1797395454,
      "source": "华尔街见闻",
-     "title_zh": "比特币跌破44,000美元 宏观不利因素加剧下行压力",
-     "body_zh": "比特币周二一度跌破44,000美元，随股市一同走低。投资者对数字资产安全性的担忧挥之不去之际，加息预期和经济增长放缓的前景加剧市场压力。比特币一度跌5.8%，伦敦早盘交易时段徘徊在43,800美元左右。以太币一度跌4.9%，位于1,360美元附近，其他小型代币也纷纷走弱。自12月2日以来，比特币价格已累计下跌超过20%，随着人工智能和量子计算技术的进步，市场对数字资产加密安全性的担忧日益加剧。",
-     "url": "https://wallstreetcn.com/livenews/3215413",
-     "category": "commodity",
-     "category_zh": "商品",
-     "category_en": "Commodities",
-     "time": "15:13",
-     "title_en": "Bitcoin Falls Below $44,000 as Macroeconomic Headwinds Intensify Downward Pressure.",
-     "body_en": "Bitcoin fell below $44,000 at one point on Tuesday, declining alongside the stock market. As investors' concerns about the security of digital assets persist, expectations of interest rate hikes and the prospect of slowing economic growth are intensifying market pressure. Bitcoin fell by as much as 5.8% and hovered around $43,800 during the early London trading session. Ethereum fell by as much as 4.9% to around $1,360, and other smaller tokens also weakened. Bitcoin's price has fallen by more than 20% since December 2, and concerns about the cryptographic security of digital assets have grown as artificial intelligence and quantum computing technologies advance.",
-     "id": "wscn-3215413"
-    },
-    {
-     "ts": 1797345694,
-     "source": "华尔街见闻",
-     "title_zh": "报道：刚果（金）海关暂时禁止45家生产商出口铜，未波及其最大的几家铜生产商",
-     "body_zh": "刚果民主共和国海关部门因石油产品消费相关问题，暂时限制了45家铜生产商的出口活动。这项命令由刚果（金）东南部上加丹加省（Haut Katanga）海关与消费税总局办公室于12月10日发布，理由是涉及石油产品消费方面的问题。通知称，受影响企业的金属货物“必须暂扣”在该机构的场所内，直至相关问题得到解决，但未提供任何额外信息。",
-     "url": "https://wallstreetcn.com/livenews/3215683",
-     "category": "a_share",
-     "category_zh": "A股",
-     "category_en": "A-Shares",
-     "time": "22:41",
-     "title_en": "Report: The Democratic Republic of the Congo's customs authorities have temporarily banned 45 producers from exporting copper, but this does not affect its largest copper producers.",
-     "body_en": "The Democratic Republic of the Congo's customs authorities have temporarily restricted the export activities of 45 copper producers due to issues related to the consumption of petroleum products. The order was issued on December 10 by the Office of the General Directorate of Customs and Excise in Haut-Katanga Province, in the southeast of the Democratic Republic of the Congo (DRC), citing issues related to the consumption of petroleum products. The notice stated that the metal cargoes of the affected companies \"must be temporarily detained\" at the agency's premises until the relevant issues are resolved, but no additional information was provided.",
-     "id": "wscn-3215683"
-    },
-    {
-     "ts": 1797345877,
-     "source": "华尔街见闻",
-     "title_zh": "Anthropic涨5.2%，该公司美国IPO以来首个限售股解禁窗口开启",
-     "body_zh": "Anthropic涨5.2%，该公司美国IPO以来首个限售股解禁窗口开启",
-     "url": "https://wallstreetcn.com/livenews/3215684",
-     "category": "a_share",
-     "category_zh": "A股",
-     "category_en": "A-Shares",
-     "time": "22:44",
-     "title_en": "Anthropic rises 5.2% as the company opens its first lock-up period since its U.S. IPO.",
-     "body_en": "Anthropic rises 5.2% as the company opens its first lock-up period since its U.S. IPO.",
-     "id": "wscn-3215684"
-    },
-    {
-     "ts": 1797305562,
-     "source": "华尔街见闻",
-     "title_zh": "银银间市场回购定盘利率",
-     "body_zh": "FDR001报1.2500%，持平上日； FDR007报1.2800%，持平上日； FDR014报1.2900%，较上日涨1.99个基点。",
-     "url": "https://wallstreetcn.com/livenews/3215323",
-     "category": "bond",
-     "category_zh": "债券",
-     "category_en": "Bonds",
-     "time": "11:32",
-     "title_en": "Interbank market share buyback fixed rate.",
-     "body_en": "FDR001 was at 1.2500%, unchanged from the previous day; FDR007 was at 1.2800%, unchanged from the previous day; FDR014 was at 1.2900%, up 1.99 basis points from the previous day.",
-     "id": "wscn-3215323"
-    },
-    {
-     "ts": 1797309331,
-     "source": "华尔街见闻",
-     "title_zh": "早间要闻汇总：创业板指半日跌0.57%，机器人概念股集体走强",
-     "body_zh": "创业板指半日跌0.57%，机器人概念股集体走强。 恒指半日跌1.2%，恒生科技指数跌1.6%，壁仞科技跌超6%，宁德时代跌4%。 中国11月社零同比增0.5%，线上及服务消费持续发力，汽车仍是最大拖累。 中国11月规模以上工业增加值同比 4.6%，装备制造业贡献突出。 中国1-11月份城镇固定资产投资下降8.9%，信息服务业增长19.9%。",
-     "url": "https://wallstreetcn.com/livenews/3215331",
-     "category": "commodity",
-     "category_zh": "商品",
-     "category_en": "Commodities",
-     "time": "12:35",
-     "title_en": "Morning News Roundup: The ChiNext Index fell 0.57% in the first half of the day, and robot-related stocks strengthened across the board.",
-     "body_en": "The ChiNext Index fell 0.57% in the morning session, while robotics stocks collectively strengthened. The Hang Seng Index fell by 1.2% in the morning session, the Hang Seng Tech Index fell by 1.6%, Moreh Technology fell by over 6%, and CATL fell by 4%. China's total retail sales increased by 0.5% year-on-year in November, with online and service consumption continuing to gain momentum, while automobiles remained the biggest drag. In November, China's value-added industrial output above designated size increased by 4.6% year-on-year, with the equipment manufacturing industry making a significant contribution. From January to November, China's urban fixed asset investment declined by 8.9%, while the information services sector grew by 19.9%.",
-     "id": "wscn-3215331"
-    },
-    {
-     "ts": 1797350799,
-     "source": "华尔街见闻",
-     "title_zh": "戴姆勒卡车",
-     "body_zh": "从Ballyvesey Holdings手中收购Midlands Truck & Van，该交易将增强其英国零售业务布局。",
-     "url": "https://wallstreetcn.com/livenews/3215711",
+     "title_zh": "早间要闻汇总：习近平出席美国总统特朗普举行的晚宴",
+     "body_zh": "习近平出席美国总统特朗普举行的晚宴。 国家发改委主任郑栅洁在《求是》刊文：要加强关键核心技术攻关，关键核心技术是要不来、买不来、讨不来的。 深交所：突出稳字当头，全力维护市场平稳运行。 高盛现预计美联储将于2027年1月加息25个基点，此前预测为3月加息。 高盛上调台积电目标价，因其技术领先且当前估值具有吸引力。 纽约时报：黄仁勋承认更多涉外国女性的婚外情。",
+     "url": "https://wallstreetcn.com/livenews/3215991",
      "category": "us_market",
      "category_zh": "美股",
      "category_en": "US Markets",
-     "time": "00:06",
-     "title_en": "Daimler Trucks.",
-     "body_en": "The acquisition of Midlands Truck & Van from Ballyvesey Holdings will strengthen its UK retail business footprint.",
-     "id": "wscn-3215711"
+     "time": "12:30",
+     "title_en": "Morning News Roundup: Xi Jinping Attends Dinner Hosted by U.S. President Trump.",
+     "body_en": "Xi Jinping attended a dinner hosted by U.S. President Trump. Zheng Shanjie, Director of the National Development and Reform Commission (NDRC), wrote in Qiushi: We must intensify research on key core technologies, as key core technologies cannot be obtained, bought, or begged for. Shenzhen Stock Exchange: Prioritize stability and make every effort to maintain the smooth operation of the market. Goldman Sachs now expects the Federal Reserve to raise interest rates by 25 basis points in January 2027, compared to its previous forecast of a March rate hike. Goldman Sachs has raised TSMC's target price due to its technological leadership and attractive current valuation. The New York Times: Jensen Huang admits to more extramarital affairs involving foreign women.",
+     "id": "wscn-3215991"
     },
     {
-     "ts": 1797346787,
+     "ts": 1797412712,
      "source": "华尔街见闻",
-     "title_zh": "西班牙银行桑坦德",
-     "body_zh": "预计2026年基础利润将突破150亿欧元（折合161亿美元），近期在英国和美国的多笔交易将支持这样的预期。",
-     "url": "https://wallstreetcn.com/livenews/3215690",
+     "title_zh": "李强在安徽、河南调研时强调，把“三农”工作放在中国式现代化全局中推进，持续筑牢农业农村发展基础更好促进农民增收",
+     "body_zh": "中共中央政治局常委、国务院总理李强12月14日至16日在安徽、河南调研。他说，农业企业根在农业、贵在惠农，要适应农业新质生产力发展趋势和消费需求变化，加强产学研协同，积极开拓市场，完善联农带农机制，促进农民更多受益。他指出，要提升新型农业经营主体发展质量，促进农业社会化服务扩面延链，激励更多人才在乡村施展才华，更好带动小农户进入现代农业轨道。（新华社）",
+     "url": "https://wallstreetcn.com/livenews/3216136",
+     "category": "macro",
+     "category_zh": "宏观",
+     "category_en": "Macro",
+     "time": "17:18",
+     "title_en": "During his inspection tour of Anhui and Henan, Li Qiang emphasized the importance of advancing \"agriculture, rural areas, and farmers\" within the overall framework of Chinese-style modernization, continuously strengthening the foundation for agricultural and rural development to better promote increased incomes for farmers.",
+     "body_en": "Li Qiang, a member of the Standing Committee of the Political Bureau of the CPC Central Committee and Premier of the State Council, conducted research in Anhui and Henan from December 14 to 16. He stated that agricultural enterprises are rooted in agriculture and their value lies in benefiting farmers. They must adapt to the development trends of new quality productive forces in agriculture and changes in consumer demand, strengthen collaboration among industry, academia, and research, actively expand markets, improve mechanisms for connecting with and supporting farmers, and enable farmers to benefit more. He pointed out that it is necessary to improve the quality of development of new types of agricultural businesses, promote the expansion and extension of agricultural socialization services, encourage more talented individuals to apply their skills in rural areas, and better facilitate the transition of smallholder farmers into modern agriculture. (Xinhua News Agency).",
+     "id": "wscn-3216136"
+    },
+    {
+     "ts": 1797413746,
+     "source": "新浪财经",
+     "title_zh": "英伟达芯片租赁计划或将压低短期营收、推高折旧费用",
+     "body_zh": "会计领域专家表示，英伟达计划向部分新兴云厂商改为出租 AI 芯片、不再直接售卖，该举措最主要的影响是会减少公司短期可获得的现金流入，这项调整已于上周对外公布。",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkeimhu4644841.shtml",
+     "category": "macro",
+     "category_zh": "宏观",
+     "category_en": "Macro",
+     "time": "17:35",
+     "title_en": "Nvidia's chip leasing program may lower short-term revenue and increase depreciation expenses.",
+     "body_en": "Accounting experts have indicated that Nvidia plans to lease AI chips to certain emerging cloud providers instead of selling them directly. The most significant impact of this move is a reduction in the company's short-term cash inflows. This adjustment was publicly announced last week.",
+     "id": "sina-comos:nkeimhu4644841"
+    },
+    {
+     "ts": 1797414700,
+     "source": "华尔街见闻",
+     "title_zh": "品浩：美债收益率曲线趋于倒挂是美联储公信力的体现",
+     "body_zh": "品浩(PIMCO)总裁Stracke称，美国国债收益率曲线趋于倒挂是一个积极信号，表明美联储意识到通胀比预期更令人担忧，并正采取相应措施，这有助于稳定收益率曲线的中段。他表示，美联储有必要进一步加息，1月可能再次行动，但3月及之后是否会再进一步加息则是未知数。他还表示，如果油价维持在当前水平，整体通胀率将降至2%以下。",
+     "url": "https://wallstreetcn.com/livenews/3216164",
+     "category": "macro",
+     "category_zh": "宏观",
+     "category_en": "Macro",
+     "time": "17:51",
+     "title_en": "Pinhao: The inversion of the U.S. Treasury yield curve reflects the credibility of the Federal Reserve.",
+     "body_en": "PIMCO CEO Stracke stated that the inversion of the U.S. Treasury yield curve is a positive signal, indicating that the Federal Reserve recognizes that inflation is more concerning than anticipated and is taking appropriate measures, which helps stabilize the middle segment of the yield curve. He stated that the Federal Reserve needs to raise interest rates further, and another hike is likely in January. However, whether there will be additional rate increases in March and beyond remains uncertain. He also stated that if oil prices remain at their current levels, overall inflation will fall below 2%.",
+     "id": "wscn-3216164"
+    },
+    {
+     "ts": 1797371537,
+     "source": "华尔街见闻",
+     "title_zh": "周二（12月15日）纽约尾盘，现货黄金涨1.1%，报3705.50美元/盎司",
+     "body_zh": "周二（12月15日）纽约尾盘，现货黄金涨1.1%，报3705.50美元/盎司，北京时间21:30发布美国PPI批发通胀数据之际回吐涨幅。 现货白银涨2.17%，报42.8430美元/盎司。 COMEX铜期货涨0.08%，报5.3130美元/磅，日内主要维持微幅震荡状态，但美股盘初尖锐地冲高回落——从5.2830美元涨至5.4240美元刷新日高。",
+     "url": "https://wallstreetcn.com/livenews/3215837",
+     "category": "commodity",
+     "category_zh": "商品",
+     "category_en": "Commodities",
+     "time": "05:52",
+     "title_en": "At the close of trading in New York on Tuesday (December 15), spot gold rose 1.1% to $3,705.50/oz.",
+     "body_en": "At the close of trading in New York on Tuesday (December 15), spot gold rose by 1.1% to $3,705.50/oz, giving up its gains when the U.S. PPI wholesale inflation data was released at 21:30 Beijing time. Spot silver rose by 2.17% to $42.8430/oz. COMEX copper futures rose by 0.08% to $5.3130/lb, largely maintaining a state of slight fluctuation throughout the day. However, at the start of U.S. trading, they experienced a sharp surge followed by a pullback — rising from $5.2830 to $5.4240, setting a new intraday high.",
+     "id": "wscn-3215837"
+    },
+    {
+     "ts": 1797410168,
+     "source": "华尔街见闻",
+     "title_zh": "得益于AI业大规模并购、投资 华尔街今年撮合的企业交易逼近历史纪录",
+     "body_zh": "AI迅猛且仍然基本未坠的扩张势头造就了又一个并购大年，使得华尔街2026年做的企业交易总额逼近历史纪录。从Marvell Technology Inc.与Lumentum Holdings Inc.、Dominion Energy Inc.与NextEra Energy Inc.的巨型并购，到进入OpenAI和Anthropic PBC的巨额投资，各方争相打造能够建设并支撑繁荣AI生态系统的企业，成为了这类交易活动的…",
+     "url": "https://wallstreetcn.com/livenews/3216100",
      "category": "us_market",
      "category_zh": "美股",
      "category_en": "US Markets",
-     "time": "22:59",
-     "title_en": "Banco Santander.",
-     "body_en": "Underlying profit is expected to exceed €15 billion (equivalent to $16.1 billion) in 2026, and several recent transactions in the UK and the US will support this expectation.",
-     "id": "wscn-3215690"
+     "time": "16:36",
+     "title_en": "Thanks to large-scale mergers and acquisitions in the AI industry and investments, the number of corporate deals facilitated by Wall Street this year is approaching a historical record.",
+     "body_en": "The rapid and still largely unabated expansion of AI has ushered in another major year for mergers and acquisitions, bringing the total value of corporate deals on Wall Street in 2026 close to a historical record. From Marvell Technology Inc.and Lumentum Holdings Inc.,Dominion Energy Inc. and NextEra Energy Inc.to massive investments in OpenAI and Anthropic PBC, parties are vying to build companies capable of creating and sustaining a thriving AI ecosystem, making this type of deal activity...",
+     "id": "wscn-3216100"
+    },
+    {
+     "ts": 1797393973,
+     "source": "华尔街见闻",
+     "title_zh": "高盛现预计美联储将于2027年1月加息25个基点，此前预测为3月加息",
+     "body_zh": "高盛现预计美联储将于2027年1月加息25个基点，此前预测为3月加息",
+     "url": "https://wallstreetcn.com/livenews/3215978",
+     "category": "us_market",
+     "category_zh": "美股",
+     "category_en": "US Markets",
+     "time": "12:06",
+     "title_en": "Goldman Sachs now expects the Federal Reserve to raise interest rates by 25 basis points in January 2027, compared to its previous forecast of a rate hike in March.",
+     "body_en": "Goldman Sachs now expects the Federal Reserve to raise interest rates by 25 basis points in January 2027, compared to its previous forecast of a rate hike in March.",
+     "id": "wscn-3215978"
+    },
+    {
+     "ts": 1797413456,
+     "source": "新浪财经",
+     "title_zh": "台积电选定得克萨斯州，斥资226亿美元新建美国芯片工厂",
+     "body_zh": "这座新工厂是这家中国台湾半导体巨头在美国扩大产能的又一重大举措。 得克萨斯州州长格雷格・阿博特于周二对外公布，台积电已选定该州布拉索斯县...",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkeimhs1307284.shtml",
+     "category": "macro",
+     "category_zh": "宏观",
+     "category_en": "Macro",
+     "time": "17:30",
+     "title_en": "TSMC chooses Texas, invests $22.6 billion to build a new chip factory in the United States.",
+     "body_en": "This new plant represents another significant step by the Taiwanese semiconductor giant to expand its production capacity in the United States. Texas Governor Greg Abbott announced on Tuesday that TSMC has selected Brazos County in the state...",
+     "id": "sina-comos:nkeimhs1307284"
+    },
+    {
+     "ts": 1797377718,
+     "source": "华尔街见闻",
+     "title_zh": "华尔街见闻早餐 | 2026年12月16日",
+     "body_zh": "美股三大指数全线收跌，道指抹去年内全部涨幅，黄金、美债齐涨，原油下挫。 中国国家主席在二十国集团领导人迈阿密峰会发表关于“能源富足”议题和“创新”议题的讲话。 《求是》杂志发表中共中央总书记重要文章《扎扎实实建设现代化产业体系》。 中国11月社零同比增0.5%，线上及服务消费持续发力，汽车仍是最大拖累。11月规上工业增加值同比增4.6%，装备制造业贡献突出。",
+     "url": "https://wallstreetcn.com/livenews/3215869",
+     "category": "hk_market",
+     "category_zh": "港股",
+     "category_en": "HK Markets",
+     "time": "07:35",
+     "title_en": "Wall Street Journal Breakfast | December 16, 2026.",
+     "body_en": "The three major U.S. stock indices all closed down, with the Dow erasing all of its gains for the year. Gold and U.S. Treasury bonds both rose, while crude oil fell. The Chinese President delivered speeches on the topics of \"Energy Abundance\" and \"Innovation\" at the G20 Leaders' Summit in Miami. Qiushi Journal published an important article by the General Secretary of the Communist Party of China Central Committee titled \"Conscientiously Building a Modernized Industrial System.\" China's total retail sales increased by 0.5% year-on-year in November. Online and service consumption continued to gain momentum, while automobiles remained the biggest drag. In November, the value-added of industrial enterprises above designated size increased by 4.6% year-on-year, with the equipment manufacturing industry making a significant contribution.",
+     "id": "wscn-3215869"
+    },
+    {
+     "ts": 1797412857,
+     "source": "华尔街见闻",
+     "title_zh": "ST派瑞",
+     "body_zh": "控股股东西安电力电子技术研究所有限公司拟自公告披露之日起6个月内增持公司股份，金额不低于1000万元且不超过2000万元，资金来源为股票增持专项贷款及自有资金，浦发银行出具贷款承诺函，贷款金额不超过1800万元、期限不超过3年。",
+     "url": "https://wallstreetcn.com/livenews/3216139",
+     "category": "a_share",
+     "category_zh": "A股",
+     "category_en": "A-Shares",
+     "time": "17:20",
+     "title_en": "ST Perry.",
+     "body_en": "The controlling shareholder, Xi'an Power Electronics Research Institute Co., Ltd., plans to increase its holdings of the company's shares within 6 months from the date of disclosure of the announcement, with an amount not less than RMB 10 million and not exceeding RMB 20 million. The source of funds is a special loan for shareholding increase and own funds. Shanghai Pudong Development Bank has issued a loan commitment letter, with a loan amount not exceeding RMB 18 million and a term not exceeding 3 years.",
+     "id": "wscn-3216139"
+    },
+    {
+     "ts": 1797409489,
+     "source": "华尔街见闻",
+     "title_zh": "光大证券获证监会批复发行短期公司债券面值余额不超过150亿元",
+     "body_zh": "光大证券获证监会批复发行短期公司债券面值余额不超过150亿元",
+     "url": "https://wallstreetcn.com/livenews/3216089",
+     "category": "bond",
+     "category_zh": "债券",
+     "category_en": "Bonds",
+     "time": "16:24",
+     "title_en": "Everbright Securities has received approval from the CSRC to issue short-term corporate bonds with a par value balance not exceeding RMB 15 billion.",
+     "body_en": "Everbright Securities has received approval from the CSRC to issue short-term corporate bonds with a par value balance not exceeding RMB 15 billion.",
+     "id": "wscn-3216089"
+    },
+    {
+     "ts": 1797408619,
+     "source": "华尔街见闻",
+     "title_zh": "恒生指数收盘跌0.77%，恒生科技指数跌1.1%",
+     "body_zh": "地产股下跌，佳兆业集团跌约8%，远洋集团跌约7%。汽车股下跌，吉利汽车跌约4%，比亚迪股份跌约4%，蔚来跌约4%，理想汽车跌约4%。大模型股上涨，MINIMAX涨约6%，智谱涨约3%。",
+     "url": "https://wallstreetcn.com/livenews/3216077",
+     "category": "hk_market",
+     "category_zh": "港股",
+     "category_en": "HK Markets",
+     "time": "16:10",
+     "title_en": "The Hang Seng Index closed down 0.77%, and the Hang Seng Tech Index fell 1.1%.",
+     "body_en": "Real estate stocks fell, with Kaisa Group dropping by about 8% and Sino-Ocean Group by about 7%. Automobile stocks declined, with Geely Automobile down about 4%, BYD shares down about 4%, NIO down about 4%, and Li Auto down about 4%. Large model stocks rose, with MINIMAX up about 6% and Zhipu up about 3%.",
+     "id": "wscn-3216077"
+    },
+    {
+     "ts": 1797414776,
+     "source": "华尔街见闻",
+     "title_zh": "塞力医疗：回购专用证券账户出售207万股，第一次回购股份已全部出售完毕",
+     "body_zh": "塞力医疗公告，公司回购专用证券账户于2026年11月27日通过集中竞价方式出售回购股份207万股，占公司总股本的0.92%，减持价格区间为13.53元/股至13.53元/股，减持总金额2800.71万元（未扣除交易费用、税金等）。本次减持后，该账户持有公司股份190.77万股，持股比例为0.84%。",
+     "url": "https://wallstreetcn.com/livenews/3216166",
+     "category": "a_share",
+     "category_zh": "A股",
+     "category_en": "A-Shares",
+     "time": "17:52",
+     "title_en": "Sile Medical: The special securities account for share buyback sold 2.07 million shares, and all shares from the first share buyback have been sold.",
+     "body_en": "Sailike Medical announced that the company's share buyback special securities account sold 2.07 million share buyback shares through centralized bidding on November 27, 2026, accounting for 0.92% of the company's total share capital. The share reduction price range was from RMB 13.53/share to RMB 13.53/share, with a total share reduction amount of RMB 28.0071 million (excluding transaction fees, taxes, etc.). Following this reduction, the account holds 1.9077 million shares of the company, representing a shareholding percentage of 0.84%.",
+     "id": "wscn-3216166"
+    },
+    {
+     "ts": 1797393000,
+     "source": "华尔街见闻",
+     "title_zh": "中国财政部发行63天期债券，规模300亿元，发行利率0.9401%，边际利率",
+     "body_zh": "中国财政部发行63天期债券，规模300亿元，发行利率0.9401%，边际利率0.9808%，预期1.0500%，投标倍数3.91倍，边际倍数44.00倍； 中国财政部发行91天期债券，规模600亿元，发行利率0.9811%，边际利率1.0375%，预期1.0800%，投标倍数2.77倍，边际倍数1.03倍；",
+     "url": "https://wallstreetcn.com/livenews/3215971",
+     "category": "bond",
+     "category_zh": "债券",
+     "category_en": "Bonds",
+     "time": "11:50",
+     "title_en": "China's Ministry of Finance issues 63-day bonds worth RMB 30 billion, with an issuance interest rate of 0.9401% and a marginal interest rate of.",
+     "body_en": "The Chinese Ministry of Finance issued 63-day bonds with a total value of RMB 30 billion, an issuance rate of 0.9401%, a marginal rate of 0.9808%, an expected rate of 1.0500%, a bid-to-cover ratio of 3.91x, and a marginal bid-to-cover ratio of 44.00x. The Chinese Ministry of Finance issued 91-day bonds with a total value of RMB 60 billion, an issuance rate of 0.9811%, a marginal rate of 1.0375%, an expected rate of 1.0800%, a bid-to-cover ratio of 2.77x, and a marginal bid-to-cover ratio of 1.03x.",
+     "id": "wscn-3215971"
+    },
+    {
+     "ts": 1797392991,
+     "source": "华尔街见闻",
+     "title_zh": "国家发改委主任郑栅洁在《求是》刊文：要加强关键核心技术攻关，关键核心技术是要不来、买不来、讨不来的",
+     "body_zh": "国家发展改革委主任郑栅洁在《求是》杂志刊文称，持续用力加快建设现代化产业体系。文章称，必须清醒看到，我国制造业大而不强的问题尚未根本改变，关键核心技术受制于人的局面尚未完全扭转。巩固壮大实体经济，必须把发展经济的着力点放在实体经济上，保持制造业合理比重，大力发展先进制造业，加快建设制造强国、质量强国、航天强国、交通强国、网络强国、数字中国。",
+     "url": "https://wallstreetcn.com/livenews/3215970",
+     "category": "commodity",
+     "category_zh": "商品",
+     "category_en": "Commodities",
+     "time": "11:49",
+     "title_en": "Zheng Shijie, Director of the National Development and Reform Commission (NDRC), wrote in Qiushi: We must strengthen research on key core technologies. Key core technologies cannot be obtained, bought, or begged for.",
+     "body_en": "In an article published in Qiushi Journal, Zheng Shijie, Director of the National Development and Reform Commission, stated that continuous efforts should be made to accelerate the development of a modern industrial system. The article states that we must clearly recognize that the fundamental issue of China's manufacturing sector being large but not strong has not yet been resolved, and the situation where key core technologies are controlled by others has not been completely reversed. To consolidate and strengthen the real economy, we must focus on developing the real economy, maintain a reasonable proportion of manufacturing, vigorously develop advanced manufacturing, and accelerate the construction of a manufacturing powerhouse, a quality powerhouse, an aerospace powerhouse, a transportation powerhouse, a cyber powerhouse, and a digital China.",
+     "id": "wscn-3215970"
+    },
+    {
+     "ts": 1797414238,
+     "source": "华尔街见闻",
+     "title_zh": "广宇集团",
+     "body_zh": "连续2个交易日涨幅累计偏离21.13%；外骨骼机器人系公司曾经代理销售的第三方产品，代理协议已于2025年12月31日终止，代理期间对外销售4台、收入4.7万元；分药机器人为对外采购使用，公司目前不涉及机器人产品的研发与生产。",
+     "url": "https://wallstreetcn.com/livenews/3216157",
+     "category": "a_share",
+     "category_zh": "A股",
+     "category_en": "A-Shares",
+     "time": "17:43",
+     "title_en": "Guangyu Group.",
+     "body_en": "The cumulative deviation in the increase over two consecutive trading days was 21.13%. The exoskeleton robot was a third-party product that the company previously sold as an agent. The agency agreement terminated on December 31, 2023. During the agency period, four units were sold externally, generating revenue of RMB 47,000. The medication dispensing robot was procured externally for use. Currently, the company is not involved in the research and development or production of robot products.",
+     "id": "wscn-3216157"
+    },
+    {
+     "ts": 1797413283,
+     "source": "华尔街见闻",
+     "title_zh": "陇神戎发",
+     "body_zh": "因甘肃省白银市会宁县发生5.8级地震，公司及控股子公司甘肃普安制药股份有限公司向受灾地区共捐赠价值70.67万元的自产药品，其中公司捐赠价值49.87万元的止痛类药品，普安制药捐赠价值20.8万元的止咳类药品。本次捐赠不会对公司当期及未来经营业绩构成重大影响。",
+     "url": "https://wallstreetcn.com/livenews/3216143",
+     "category": "a_share",
+     "category_zh": "A股",
+     "category_en": "A-Shares",
+     "time": "17:28",
+     "title_en": "Longshenrongfa.",
+     "body_en": "Due to a 5.8-magnitude earthquake in Huining County, Baiyin City, Gansu Province, the Company and its subsidiary, Gansu Pu'an Pharmaceutical Co., Ltd., donated a total of RMB 706,700 worth of self-produced medicines to the affected areas. Of this amount, the Company donated RMB 498,700 worth of pain-relief medicines, and Pu'an Pharmaceutical donated RMB 208,000 worth of cough medicines. This donation will not have a material impact on the Company's current and future operating performance.",
+     "id": "wscn-3216143"
     }
    ],
+   "voice_plan": "intro-michael+items-michael-heart-alt-v2",
+   "audio_hashes": {
+    "intro.mp3": "2c89fdd3272e",
+    "item-00.mp3": "5885a30d35a9",
+    "item-01.mp3": "89b3c5418f4c",
+    "item-02.mp3": "1378551376bb",
+    "item-03.mp3": "098f3ba8bc5d",
+    "item-04.mp3": "d402e5397112",
+    "item-05.mp3": "595fa3a196b3",
+    "item-06.mp3": "5baf9d91fb18",
+    "item-07.mp3": "9edcc7cd396d",
+    "item-08.mp3": "bb6fdeb74fd1",
+    "item-09.mp3": "668d736e604e",
+    "item-10.mp3": "62c31bc40b7e",
+    "item-11.mp3": "c990a7abf5b4",
+    "item-12.mp3": "f95342b1f512",
+    "item-13.mp3": "897cfd35e66f",
+    "item-14.mp3": "56d19fcfbdc1",
+    "item-15.mp3": "64d71fe7fc87",
+    "item-16.mp3": "2503d368ba4d",
+    "item-17.mp3": "9b734e351977",
+    "story.mp3": "ef89641d4425",
+    "joke.mp3": "30d525cc0c92"
+   },
    "story": {
     "id": "graham-1929",
     "name_zh": "本杰明·格雷厄姆",
@@ -390,6 +421,107 @@
     "body_zh": "一位年轻银行家在大银行干满一年就辞职了。朋友都问他为什么，他只说了一句：我失去了利息。这个笑话妙在双关。英文里利息和兴趣是同一个词。对银行家来说，这两样东西缺一样都干不下去。所以下次见到闷闷不乐的银行家，你可以关心地问一句：是利息的问题，还是兴趣的问题？",
     "body_en": "A young banker worked at a big bank for exactly one year. Then he quit. His friends all asked why. He gave them a one line answer. I lost interest. The joke works in two ways. In English, the money a bank pays you, and the feeling of caring, are the same word. A banker cannot survive without either one. So next time you meet a sad banker, ask politely. Is it the interest, or the interest?"
    },
+   "broadcast": {
+    "file": "broadcast.mp3",
+    "segments": [
+     {
+      "file": "intro.mp3",
+      "start": 0.0,
+      "dur": 8.331
+     },
+     {
+      "file": "item-00.mp3",
+      "start": 9.231,
+      "dur": 24.1
+     },
+     {
+      "file": "item-01.mp3",
+      "start": 34.231,
+      "dur": 60.513
+     },
+     {
+      "file": "item-02.mp3",
+      "start": 95.644,
+      "dur": 95.161
+     },
+     {
+      "file": "item-03.mp3",
+      "start": 191.705,
+      "dur": 24.604
+     },
+     {
+      "file": "item-04.mp3",
+      "start": 217.209,
+      "dur": 51.863
+     },
+     {
+      "file": "item-05.mp3",
+      "start": 269.972,
+      "dur": 62.749
+     },
+     {
+      "file": "item-06.mp3",
+      "start": 333.621,
+      "dur": 51.723
+     },
+     {
+      "file": "item-07.mp3",
+      "start": 386.243,
+      "dur": 24.592
+     },
+     {
+      "file": "item-08.mp3",
+      "start": 411.735,
+      "dur": 26.379
+     },
+     {
+      "file": "item-09.mp3",
+      "start": 439.015,
+      "dur": 63.553
+     },
+     {
+      "file": "item-10.mp3",
+      "start": 503.468,
+      "dur": 39.335
+     },
+     {
+      "file": "item-11.mp3",
+      "start": 543.703,
+      "dur": 21.507
+     },
+     {
+      "file": "item-12.mp3",
+      "start": 566.109,
+      "dur": 37.329
+     },
+     {
+      "file": "item-13.mp3",
+      "start": 604.339,
+      "dur": 58.783
+     },
+     {
+      "file": "item-14.mp3",
+      "start": 664.021,
+      "dur": 72.511
+     },
+     {
+      "file": "item-15.mp3",
+      "start": 737.433,
+      "dur": 69.283
+     },
+     {
+      "file": "item-16.mp3",
+      "start": 807.616,
+      "dur": 45.094
+     },
+     {
+      "file": "item-17.mp3",
+      "start": 853.61,
+      "dur": 41.793
+     }
+    ]
+   },
+   "story_plan": "storycast-v1(N-fable,M-adam,M2-michael,F-bella,F2-nicole,F3-heart)",
    "story_audio": {
     "file": "story.mp3",
     "segments": [
@@ -444,132 +576,7 @@
      }
     ]
    },
-   "audio_ready": true,
-   "voice_plan": "intro-michael+items-michael-heart-alt-v2",
-   "audio_hashes": {
-    "intro.mp3": "2c89fdd3272e",
-    "item-00.mp3": "c43e04037203",
-    "item-01.mp3": "615eb47fe519",
-    "item-02.mp3": "deec6bb31c18",
-    "item-03.mp3": "c49cc6be5206",
-    "item-04.mp3": "e20e4f7ce9d2",
-    "item-05.mp3": "a17d1c9b3569",
-    "item-06.mp3": "619ee9d0629d",
-    "item-07.mp3": "f687553ca9a4",
-    "item-08.mp3": "6faebd768fe5",
-    "item-09.mp3": "171f845db802",
-    "item-10.mp3": "b71a008a22ad",
-    "item-11.mp3": "c3198a9408ae",
-    "item-12.mp3": "bf3f3bcef1a4",
-    "item-13.mp3": "623aaa7defd1",
-    "item-14.mp3": "57090d85e3b4",
-    "item-15.mp3": "684cfdc5f5fb",
-    "item-16.mp3": "d09e961b8dba",
-    "item-17.mp3": "7e9a36b97464",
-    "story.mp3": "ef89641d4425",
-    "joke.mp3": "30d525cc0c92"
-   },
-   "story_plan": "storycast-v1(N-fable,M-adam,M2-michael,F-bella,F2-nicole,F3-heart)",
-   "broadcast": {
-    "file": "broadcast.mp3",
-    "segments": [
-     {
-      "file": "intro.mp3",
-      "start": 0.0,
-      "dur": 8.331
-     },
-     {
-      "file": "item-00.mp3",
-      "start": 9.231,
-      "dur": 76.377
-     },
-     {
-      "file": "item-01.mp3",
-      "start": 86.508,
-      "dur": 56.397
-     },
-     {
-      "file": "item-02.mp3",
-      "start": 143.805,
-      "dur": 65.622
-     },
-     {
-      "file": "item-03.mp3",
-      "start": 210.327,
-      "dur": 61.393
-     },
-     {
-      "file": "item-04.mp3",
-      "start": 272.619,
-      "dur": 51.744
-     },
-     {
-      "file": "item-05.mp3",
-      "start": 325.263,
-      "dur": 50.288
-     },
-     {
-      "file": "item-06.mp3",
-      "start": 376.451,
-      "dur": 58.333
-     },
-     {
-      "file": "item-07.mp3",
-      "start": 435.684,
-      "dur": 23.487
-     },
-     {
-      "file": "item-08.mp3",
-      "start": 460.071,
-      "dur": 31.049
-     },
-     {
-      "file": "item-09.mp3",
-      "start": 492.019,
-      "dur": 26.273
-     },
-     {
-      "file": "item-10.mp3",
-      "start": 519.193,
-      "dur": 22.915
-     },
-     {
-      "file": "item-11.mp3",
-      "start": 543.008,
-      "dur": 57.927
-     },
-     {
-      "file": "item-12.mp3",
-      "start": 601.835,
-      "dur": 60.085
-     },
-     {
-      "file": "item-13.mp3",
-      "start": 662.82,
-      "dur": 16.263
-     },
-     {
-      "file": "item-14.mp3",
-      "start": 679.983,
-      "dur": 28.239
-     },
-     {
-      "file": "item-15.mp3",
-      "start": 709.121,
-      "dur": 67.099
-     },
-     {
-      "file": "item-16.mp3",
-      "start": 777.12,
-      "dur": 9.219
-     },
-     {
-      "file": "item-17.mp3",
-      "start": 787.239,
-      "dur": 15.901
-     }
-    ]
-   }
+   "audio_ready": true
   },
   {
    "date": "2026-12-14",
