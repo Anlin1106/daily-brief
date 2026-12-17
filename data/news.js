@@ -3,12 +3,561 @@ window.__BRIEF__ = {
  "meta": {
   "site_zh": "英文财经早报",
   "site_en": "The Daily Brief",
-  "updated_at": "2026-12-16 18:02",
-  "latest": "2026-12-16",
+  "updated_at": "2026-12-17 11:04",
+  "latest": "2026-12-17",
   "count": 18,
-  "mt_calls": 34
+  "mt_calls": 105
  },
  "editions": [
+  {
+   "date": "2026-12-17",
+   "weekday_en": "Thursday",
+   "weekday_zh": "周四",
+   "generated_at": "2026-12-17 11:04",
+   "lead_en": "",
+   "lead_zh": "",
+   "indices": [
+    {
+     "name_zh": "上证指数",
+     "name_en": "SSE Composite",
+     "market": "CN",
+     "value": 3620.08,
+     "chg_pct": -0.06
+    },
+    {
+     "name_zh": "深证成指",
+     "name_en": "SZSE Component",
+     "market": "CN",
+     "value": 10861.66,
+     "chg_pct": 0.51
+    },
+    {
+     "name_zh": "创业板指",
+     "name_en": "ChiNext",
+     "market": "CN",
+     "value": 2375.99,
+     "chg_pct": 0.71
+    },
+    {
+     "name_zh": "科创50",
+     "name_en": "STAR 50",
+     "market": "CN",
+     "value": 1344.23,
+     "chg_pct": 0.03
+    },
+    {
+     "name_zh": "道琼斯",
+     "name_en": "Dow Jones",
+     "market": "US",
+     "value": 47916.42,
+     "chg_pct": 0.43
+    },
+    {
+     "name_zh": "纳斯达克",
+     "name_en": "Nasdaq",
+     "market": "US",
+     "value": 23448.5,
+     "chg_pct": 1.48
+    },
+    {
+     "name_zh": "标普500",
+     "name_en": "S&P 500",
+     "market": "US",
+     "value": 6974.08,
+     "chg_pct": 1.17
+    }
+   ],
+   "items": [
+    {
+     "ts": 1797452346,
+     "source": "华尔街见闻",
+     "title_zh": "贝森特称美联储在“看后视镜”，暗示其正在冲击股市",
+     "body_zh": "美国财政部长斯科特·贝森特表示，美联储在设定利率时没有采取前瞻性的方法，并且对过度加息的担忧加剧了近期的股市抛售。 贝森特周三在迈阿密举行的一场活动上表示：“我希望美联储不要过度收紧政策，因为我们现在看到的是，经济的某些部门——汽车、房地产，这些对利率敏感的行业——开始显现出一些放缓的迹象。”“市场一直在做出反应。”贝森特表示，他认为股市暴跌有两个原因。",
+     "url": "https://wallstreetcn.com/livenews/3216437",
+     "category": "hk_market",
+     "category_zh": "港股",
+     "category_en": "HK Markets",
+     "time": "04:19",
+     "title_en": "",
+     "body_en": "",
+     "id": "wscn-3216437"
+    },
+    {
+     "ts": 1797470569,
+     "source": "华尔街见闻",
+     "title_zh": "中国央行进行2,625亿元人民币隔夜逆回购操作，操作利率1.25%",
+     "body_zh": "中国央行公开市场今日净投放2,090亿元人民币。",
+     "url": "https://wallstreetcn.com/livenews/3216541",
+     "category": "a_share",
+     "category_zh": "A股",
+     "category_en": "A-Shares",
+     "time": "09:22",
+     "title_en": "",
+     "body_en": "",
+     "id": "wscn-3216541"
+    },
+    {
+     "ts": 1797472909,
+     "source": "华尔街见闻",
+     "title_zh": "整点回顾",
+     "body_zh": "市场早间高开震荡，创业板指涨超1%，消费电子、软件开发、算力硬件、半导体等方向领涨，光伏、房地产、民航机场、银行等板块下挫，个股涨多跌少，沪深京三市超3100股飘红，开盘半小时成交4525亿，较上日此时放量近400亿。",
+     "url": "https://wallstreetcn.com/livenews/3216560",
+     "category": "a_share",
+     "category_zh": "A股",
+     "category_en": "A-Shares",
+     "time": "10:01",
+     "title_en": "The Whole Point Review.",
+     "body_en": "",
+     "id": "wscn-3216560"
+    },
+    {
+     "ts": 1797464108,
+     "source": "华尔街见闻",
+     "title_zh": "华尔街见闻早餐 | 2026年12月17日",
+     "body_zh": "道指终结五连跌，标普500、纳指涨超1%；与苹果达成85亿美元合作协议后，美光收涨近8%，带动存储芯片股大涨，闪迪涨超10%；原油强劲反弹，布油一度涨超4%；黄金期货收跌近3%。 中美元首G20迈阿密峰会期间晚宴达成重要共识。 油价下跌掩盖美国消费韧性：11月零售销售环比零增长，剔除汽油后增0.7%，“控制组”同比增6.1%创逾四年增速新高。",
+     "url": "https://wallstreetcn.com/livenews/3216503",
+     "category": "us_market",
+     "category_zh": "美股",
+     "category_en": "US Markets",
+     "time": "07:35",
+     "title_en": "",
+     "body_en": "",
+     "id": "wscn-3216503"
+    },
+    {
+     "ts": 1797454613,
+     "source": "华尔街见闻",
+     "title_zh": "报道：SpaceX正与博通合作开发内部AI芯片",
+     "body_zh": "据知情人士透露，马斯克旗下太空探索公SpaceX正与博通合作开发一款人工智能（AI）芯片，此举可能会降低SpaceX对英伟达的依赖。 SpaceX计划最早于2028年年初完成该芯片的设计，最早在2028年年中生产这款芯片。但SpaceX和博通也可能要到2029年才能完成芯片设计并准备好进行晶圆制造。 SpaceX计划由台积电制造该芯片。（路透）",
+     "url": "https://wallstreetcn.com/livenews/3216449",
+     "category": "hk_market",
+     "category_zh": "港股",
+     "category_en": "HK Markets",
+     "time": "04:56",
+     "title_en": "",
+     "body_en": "",
+     "id": "wscn-3216449"
+    },
+    {
+     "ts": 1797473783,
+     "source": "新浪财经",
+     "title_zh": "欢创科技早盘涨超13% 公司获三星电子智能机器人传感器产品订单",
+     "body_zh": "欢创科技（06802）早盘涨超13%。截至发稿，股价上涨13.14%，现报133.50港元，成交额6797.55万港元。 12月7日，欢创科技发布公告，公司获得三星电子智能机器人传感器产品订...",
+     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-17/doc-inkemcrs6522484.shtml",
+     "category": "macro",
+     "category_zh": "宏观",
+     "category_en": "Macro",
+     "time": "10:16",
+     "title_en": "",
+     "body_en": "",
+     "id": "sina-comos:nkemcrs6522484"
+    },
+    {
+     "ts": 1797475197,
+     "source": "新浪财经",
+     "title_zh": "马斯克否认SpaceX与博通合作研发AI芯片的报道",
+     "body_zh": "埃隆·马斯克在 X 平台上回复一篇引用报道称 SpaceX 正在与博通公司合作开发自主人工智能芯片的帖子时表示：“这不属实”。",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkemcrr1589254.shtml",
+     "category": "macro",
+     "category_zh": "宏观",
+     "category_en": "Macro",
+     "time": "10:39",
+     "title_en": "",
+     "body_en": "",
+     "id": "sina-comos:nkemcrr1589254"
+    },
+    {
+     "ts": 1797471056,
+     "source": "华尔街见闻",
+     "title_zh": "创业板指涨超1%，沪指涨0.12%，深成指涨0.55%，算力硬件、消费电子、",
+     "body_zh": "创业板指涨超1%，沪指涨0.12%，深成指涨0.55%，算力硬件、消费电子、油气、半导体等方向领涨，沪深京三市上涨个股近4100只。",
+     "url": "https://wallstreetcn.com/livenews/3216549",
+     "category": "macro",
+     "category_zh": "宏观",
+     "category_en": "Macro",
+     "time": "09:30",
+     "title_en": "",
+     "body_en": "",
+     "id": "wscn-3216549"
+    },
+    {
+     "ts": 1797472202,
+     "source": "新浪财经",
+     "title_zh": "业聚医疗复牌大涨超66% 获Halo Bidco提私有化建议",
+     "body_zh": "业聚医疗（06929）12月3日起停牌，今早复牌大涨66.32%，现报6.32港元，成交额922.84万港元。 业聚医疗发布公告称，获Halo Bidco Limited提出私有化建议...",
+     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-17/doc-inkekxkf7435958.shtml",
+     "category": "macro",
+     "category_zh": "宏观",
+     "category_en": "Macro",
+     "time": "09:50",
+     "title_en": "",
+     "body_en": "",
+     "id": "sina-comos:nkekxkf7435958"
+    },
+    {
+     "ts": 1797461733,
+     "source": "华尔街见闻",
+     "title_zh": "美国：与哥伦比亚完成对等贸易协议磋商",
+     "body_zh": "哥伦比亚将对美方农产品出口撤销非关税壁垒。 哥伦比亚承诺简化美国药品和医疗器械出口的监管审批流程。",
+     "url": "https://wallstreetcn.com/livenews/3216495",
+     "category": "us_market",
+     "category_zh": "美股",
+     "category_en": "US Markets",
+     "time": "06:55",
+     "title_en": "",
+     "body_en": "",
+     "id": "wscn-3216495"
+    },
+    {
+     "ts": 1797461283,
+     "source": "华尔街见闻",
+     "title_zh": "支付牌照缩至150张，年内13家机构“离场”",
+     "body_zh": "经记者梳理，自2011年5月央行签发首批第三方支付牌照以来，央行累计核发271张支付业务许可证；截至12月16日，国内持牌第三方支付机构数量已缩减至150家，历史累计注销牌照121张，2026年年内已有13家机构完成牌照注销程序。从注销结构来看，原预付卡发行与受理业务（新规框架下对应储值账户运营Ⅱ类）是退出主力。（证券日报）",
+     "url": "https://wallstreetcn.com/livenews/3216493",
+     "category": "bond",
+     "category_zh": "债券",
+     "category_en": "Bonds",
+     "time": "06:48",
+     "title_en": "",
+     "body_en": "",
+     "id": "wscn-3216493"
+    },
+    {
+     "ts": 1797458745,
+     "source": "华尔街见闻",
+     "title_zh": "德科斯正式获任欧洲央行新任行长",
+     "body_zh": "德科斯（Pablo Hernández de Cos）已获得欧盟领导人的最终批准，将于2027年2月8日正式接替克里斯蒂娜·拉加德出任欧洲央行（ECB）行长。作为欧洲央行历史上首位西班牙籍行长，德科斯将执掌欧元区21个成员国、3.5亿人口的货币政策。12月16日，欧洲理事会在布鲁塞尔举行的峰会上任命德科斯，任期为不可连任的八年。这位目前担任国际清算银行（BIS）负责人的西班牙人。",
+     "url": "https://wallstreetcn.com/livenews/3216477",
+     "category": "bond",
+     "category_zh": "债券",
+     "category_en": "Bonds",
+     "time": "06:05",
+     "title_en": "",
+     "body_en": "",
+     "id": "wscn-3216477"
+    },
+    {
+     "ts": 1797470940,
+     "source": "华尔街见闻",
+     "title_zh": "半导体板块开盘领涨，电科芯片3连板，赛微电子、灿瑞科技、安凯微、沐曦股份、大",
+     "body_zh": "半导体板块开盘领涨，电科芯片3连板，赛微电子、灿瑞科技、安凯微、沐曦股份、大普微纷纷高开。",
+     "url": "https://wallstreetcn.com/livenews/3216544",
+     "category": "a_share",
+     "category_zh": "A股",
+     "category_en": "A-Shares",
+     "time": "09:29",
+     "title_en": "",
+     "body_en": "",
+     "id": "wscn-3216544"
+    },
+    {
+     "ts": 1797473503,
+     "source": "华尔街见闻",
+     "title_zh": "卓创资讯：焦炭供需阶段性收紧，焦炭提涨趋势性不强",
+     "body_zh": "卓创资讯称，本周内焦化厂对焦炭价格提涨50-55元/吨，目前主流钢厂已经接受涨价，将于本周五落地执行。本轮焦炭价格反弹主要受以下两方面支撑：一是成本端，年底焦煤供应有收紧预期，叠加降雪影响拉运，焦化厂补库需求有增量释放，焦煤价格稳中趋强，焦炭成本端支撑增加；第二，西北铁路发运持续偏紧，批车困难，且受降雪影响汽运发货也受限，河北唐山地区焦炭到货不佳，钢厂焦炭库存下降明显。",
+     "url": "https://wallstreetcn.com/livenews/3216565",
+     "category": "commodity",
+     "category_zh": "商品",
+     "category_en": "Commodities",
+     "time": "10:11",
+     "title_en": "",
+     "body_en": "",
+     "id": "wscn-3216565"
+    },
+    {
+     "ts": 1797461587,
+     "source": "华尔街见闻",
+     "title_zh": "哥伦比亚总统Abelardo de la Espriella",
+     "body_zh": "美国将对我国鲜花等某些商品取消12.5%的关税。",
+     "url": "https://wallstreetcn.com/livenews/3216494",
+     "category": "us_market",
+     "category_zh": "美股",
+     "category_en": "US Markets",
+     "time": "06:53",
+     "title_en": "",
+     "body_en": "",
+     "id": "wscn-3216494"
+    },
+    {
+     "ts": 1797474120,
+     "source": "华尔街见闻",
+     "title_zh": "努力稳住房地产市场，全国多地拟适时研究出台支持政策",
+     "body_zh": "全国多地将优化政策储备，适时研究出台支持政策，稳定市场预期。其中，珠海市围绕“推动房地产发展新模式基础制度平稳落地，努力稳住房地产市场”有关要求，正加快配套制度落地。《珠海市住房和城乡建设局等四部门关于贯彻落实〈关于完善商品住房销售制度的通知〉的实施意见》计划2026年底前正式印发。青岛市将加强市场分析研判，会同相关职能部门进一步完善和优化政策储备，用好房地产政策工具箱，适时出台相关政策措施，并及时予以发布。",
+     "url": "https://wallstreetcn.com/livenews/3216570",
+     "category": "a_share",
+     "category_zh": "A股",
+     "category_en": "A-Shares",
+     "time": "10:22",
+     "title_en": "",
+     "body_en": "",
+     "id": "wscn-3216570"
+    },
+    {
+     "ts": 1797466187,
+     "source": "华尔街见闻",
+     "title_zh": "生态环境部：“十四五”我国移动源污染物排放总量下降22%",
+     "body_zh": "生态环境部近日发布《中国移动源环境管理年报（2026年）》。年报显示，2025年，全国移动源污染物排放总量比2020年下降22%。移动源，即移动空气污染源，是指位置可移动并向大气排放污染物的设备或交通工具，主要包括汽车、船舶、飞机、工程机械等。",
+     "url": "https://wallstreetcn.com/livenews/3216516",
+     "category": "commodity",
+     "category_zh": "商品",
+     "category_en": "Commodities",
+     "time": "08:09",
+     "title_en": "",
+     "body_en": "",
+     "id": "wscn-3216516"
+    },
+    {
+     "ts": 1797443501,
+     "source": "华尔街见闻",
+     "title_zh": "LME期铜收涨36美元，报11638美元/吨",
+     "body_zh": "LME期铝收跌34美元，报2644美元/吨。 LME期锌收涨12美元，报3392美元/吨。 LME期铅收涨6美元，报1876美元/吨。 LME期镍收跌142美元，报14887美元/吨。 LME期锡收跌316美元，报40288美元/吨。 LME期钴收平，报49585美元/吨。",
+     "url": "https://wallstreetcn.com/livenews/3216398",
+     "category": "commodity",
+     "category_zh": "商品",
+     "category_en": "Commodities",
+     "time": "01:51",
+     "title_en": "",
+     "body_en": "",
+     "id": "wscn-3216398"
+    }
+   ],
+   "story": {
+    "id": "munger-invert",
+    "name_zh": "查理·芒格",
+    "name_en": "Charlie Munger",
+    "era": "美国 · 伯克希尔副手",
+    "title_zh": "倒过来想，总是倒过来想",
+    "title_en": "Invert, Always Invert",
+    "body_zh": "芒格不喜欢问怎么成功，他喜欢问怎么失败。有人问他怎么把投资做好，他说：先列出所有让人亏钱的方法，然后一辈子别碰。巴菲特说，是芒格把他从捡烟蒂变成了买好公司。",
+    "body_en": "Charlie Munger rarely asked how to succeed. He asked how to fail. List every way to lose money, then avoid all of it, forever. Buffett said Munger moved him from cheap stocks to great businesses.",
+    "lines": [
+     {
+      "k": "narr",
+      "who": "Narrator",
+      "g": "N",
+      "en": "Every year, thousands of investors make the pilgrimage to Omaha. Most of them come for two men, not one.",
+      "zh": "每年都有成千上万的投资者去奥马哈朝圣。他们大多是为两个人来的，不是一个人。"
+     },
+     {
+      "k": "dial",
+      "who": "Shareholder",
+      "g": "F2",
+      "en": "Mr. Munger, how do I become a great investor?",
+      "zh": "芒格先生，我怎样才能成为优秀的投资者？"
+     },
+     {
+      "k": "dial",
+      "who": "Munger",
+      "g": "M2",
+      "en": "Wrong question. Ask me how to be a terrible one.",
+      "zh": "问题就问错了。你应该问我，怎么变成一个糟糕的投资者。"
+     },
+     {
+      "k": "dial",
+      "who": "Shareholder",
+      "g": "F2",
+      "en": "All right then. How do I lose all my money?",
+      "zh": "行吧，那我怎么才能把钱全亏光？"
+     },
+     {
+      "k": "dial",
+      "who": "Munger",
+      "g": "M2",
+      "en": "Easy. Use leverage. Chase rumors. Buy what is hot. Pretend you understand. Then avoid all of it, forever.",
+      "zh": "太简单了。加杠杆、听消息、追热门、不懂装懂。然后一辈子都别碰这些。"
+     },
+     {
+      "k": "narr",
+      "who": "Narrator",
+      "g": "N",
+      "en": "Buffett once said Munger pushed him from cheap stocks to wonderful businesses. Cheap is not enough. A cheap, wonderful business is the goal.",
+      "zh": "巴菲特说，是芒格把他从捡烟蒂推向了买好公司。便宜不是终点，便宜的好生意才是。"
+     }
+    ]
+   },
+   "joke": {
+    "id": "truman-recession",
+    "tag_zh": "总统的定义",
+    "tag_en": "A President's Definition",
+    "title_zh": "邻居失业叫衰退，自己失业叫萧条",
+    "title_en": "A Recession Is When Your Neighbor Loses His Job",
+    "body_zh": "据说杜鲁门总统这样区分经济术语：邻居失业，叫衰退；自己失业，才叫萧条。一句话戳破了宏大叙事——经济数据再漂亮，落到每个具体的人身上，感受是完全不同的。这也提醒我们读新闻时留个心眼：报表上的百分比，都是别人的人生。理解经济，要从理解一个具体的人开始。",
+    "body_en": "President Truman supposedly explained economic terms this way. A recession is when your neighbor loses his job. A depression is when you lose yours. One sentence, and all the big words collapse. Growth rates look beautiful on paper. But every percentage point is somebody's real life. It is a good habit when reading the news. Behind every statistic, there is a person. Economics starts with people, not charts."
+   },
+   "story_audio": {
+    "file": "story.mp3",
+    "segments": [
+     {
+      "start": 0.25,
+      "dur": 9.872,
+      "k": "narr",
+      "who": "Narrator",
+      "g": "N"
+     },
+     {
+      "start": 10.672,
+      "dur": 5.257,
+      "k": "dial",
+      "who": "Shareholder",
+      "g": "F2"
+     },
+     {
+      "start": 16.479,
+      "dur": 3.949,
+      "k": "dial",
+      "who": "Munger",
+      "g": "M2"
+     },
+     {
+      "start": 20.979,
+      "dur": 4.013,
+      "k": "dial",
+      "who": "Shareholder",
+      "g": "F2"
+     },
+     {
+      "start": 25.542,
+      "dur": 11.281,
+      "k": "dial",
+      "who": "Munger",
+      "g": "M2"
+     },
+     {
+      "start": 37.373,
+      "dur": 11.702,
+      "k": "narr",
+      "who": "Narrator",
+      "g": "N"
+     }
+    ]
+   },
+   "audio_ready": true,
+   "voice_plan": "intro-michael+items-michael-heart-alt-v2",
+   "audio_hashes": {
+    "intro.mp3": "dd9583d6bd1f",
+    "item-00.mp3": "5b515bb760d5",
+    "item-01.mp3": "01798bd20dbb",
+    "item-02.mp3": "4eb73e5dd1ef",
+    "item-03.mp3": "bf169bdf4657",
+    "item-04.mp3": "cd656a9c4d75",
+    "item-05.mp3": "65a09751171b",
+    "item-06.mp3": "7daaa20d4403",
+    "item-07.mp3": "9ff09de028e7",
+    "item-08.mp3": "0966a6d7015a",
+    "item-09.mp3": "3089a298d381",
+    "item-10.mp3": "2bef25d200bf",
+    "item-11.mp3": "7856a4b7fef8",
+    "item-12.mp3": "fbdbdcda9d02",
+    "item-13.mp3": "4591e4f99b63",
+    "item-14.mp3": "40ff22a06780",
+    "item-15.mp3": "b8869812c0c0",
+    "item-16.mp3": "11f841ac7c1a",
+    "item-17.mp3": "8fed1245e690",
+    "story.mp3": "0d13ca7c8a77",
+    "joke.mp3": "2cc05a0246f5"
+   },
+   "story_plan": "storycast-v1(N-fable,M-adam,M2-michael,F-bella,F2-nicole,F3-heart)",
+   "broadcast": {
+    "file": "broadcast.mp3",
+    "segments": [
+     {
+      "file": "intro.mp3",
+      "start": 0.0,
+      "dur": 8.459
+     },
+     {
+      "file": "item-00.mp3",
+      "start": 9.359,
+      "dur": 20.843
+     },
+     {
+      "file": "item-01.mp3",
+      "start": 31.103,
+      "dur": 22.727
+     },
+     {
+      "file": "item-02.mp3",
+      "start": 54.73,
+      "dur": 1.601
+     },
+     {
+      "file": "item-03.mp3",
+      "start": 57.231,
+      "dur": 11.713
+     },
+     {
+      "file": "item-04.mp3",
+      "start": 69.843,
+      "dur": 15.175
+     },
+     {
+      "file": "item-05.mp3",
+      "start": 85.919,
+      "dur": 23.041
+     },
+     {
+      "file": "item-06.mp3",
+      "start": 109.859,
+      "dur": 18.113
+     },
+     {
+      "file": "item-07.mp3",
+      "start": 128.872,
+      "dur": 21.953
+     },
+     {
+      "file": "item-08.mp3",
+      "start": 151.725,
+      "dur": 18.731
+     },
+     {
+      "file": "item-09.mp3",
+      "start": 171.356,
+      "dur": 15.218
+     },
+     {
+      "file": "item-10.mp3",
+      "start": 187.474,
+      "dur": 16.342
+     },
+     {
+      "file": "item-11.mp3",
+      "start": 204.716,
+      "dur": 13.398
+     },
+     {
+      "file": "item-12.mp3",
+      "start": 219.014,
+      "dur": 27.179
+     },
+     {
+      "file": "item-13.mp3",
+      "start": 247.093,
+      "dur": 19.229
+     },
+     {
+      "file": "item-14.mp3",
+      "start": 267.222,
+      "dur": 8.449
+     },
+     {
+      "file": "item-15.mp3",
+      "start": 276.571,
+      "dur": 20.395
+     },
+     {
+      "file": "item-16.mp3",
+      "start": 297.866,
+      "dur": 23.474
+     },
+     {
+      "file": "item-17.mp3",
+      "start": 322.24,
+      "dur": 13.441
+     }
+    ]
+   }
+  },
   {
    "date": "2026-12-16",
    "weekday_en": "Wednesday",
@@ -3348,562 +3897,6 @@ window.__BRIEF__ = {
       "file": "item-17.mp3",
       "start": 868.139,
       "dur": 27.001
-     }
-    ]
-   }
-  },
-  {
-   "date": "2026-12-09",
-   "weekday_en": "Wednesday",
-   "weekday_zh": "周三",
-   "generated_at": "2026-12-09 15:20",
-   "lead_en": "",
-   "lead_zh": "",
-   "indices": [
-    {
-     "name_zh": "上证指数",
-     "name_en": "SSE Composite",
-     "market": "CN",
-     "value": 3635.07,
-     "chg_pct": -0.12
-    },
-    {
-     "name_zh": "深证成指",
-     "name_en": "SZSE Component",
-     "market": "CN",
-     "value": 10667.45,
-     "chg_pct": -0.94
-    },
-    {
-     "name_zh": "创业板指",
-     "name_en": "ChiNext",
-     "market": "CN",
-     "value": 2304.29,
-     "chg_pct": -1.35
-    },
-    {
-     "name_zh": "科创50",
-     "name_en": "STAR 50",
-     "market": "CN",
-     "value": 1381.0,
-     "chg_pct": 1.09
-    },
-    {
-     "name_zh": "恒生指数",
-     "name_en": "Hang Seng",
-     "market": "HK",
-     "value": 22426.3,
-     "chg_pct": -0.56
-    },
-    {
-     "name_zh": "道琼斯",
-     "name_en": "Dow Jones",
-     "market": "US",
-     "value": 50738.8,
-     "chg_pct": 0.63
-    },
-    {
-     "name_zh": "纳斯达克",
-     "name_en": "Nasdaq",
-     "market": "US",
-     "value": 24026.1,
-     "chg_pct": 0.84
-    },
-    {
-     "name_zh": "标普500",
-     "name_en": "S&P 500",
-     "market": "US",
-     "value": 7257.08,
-     "chg_pct": 0.48
-    }
-   ],
-   "items": [
-    {
-     "ts": 1796790651,
-     "source": "华尔街见闻",
-     "title_zh": "早间要闻汇总：创业板指半日跌1.81%，全市场下跌个股超4800只",
-     "body_zh": "创业板指半日跌1.81%，全市场下跌个股超4800只。 恒指半日跌近1%，恒生科技指数跌1.4%，中际旭创跌超7%，立讯精密跌超6%。 中国11月CPI同比增长0.6%，PPI同比增长5.3%。 特朗普助手Harp向美联储理事会成员发送电子邮件，要求降息。 新加坡交易所计划推出亚洲首个预测市场。 新西兰联储将基准利率上调25基点至3%，符合预期。 阿里巴巴成立企业AI事业部，整合千问办公、钉钉、Qoder、瓴羊团队。",
-     "url": "https://wallstreetcn.com/livenews/3212549",
-     "category": "us_market",
-     "category_zh": "美股",
-     "category_en": "US Markets",
-     "time": "12:30",
-     "title_en": "Morning News Roundup: The ChiNext Index fell by 1.81% in the first half of the trading day, with over 4,800 stocks across the entire market experiencing declines.",
-     "body_en": "The ChiNext Index fell by 1.81% in the morning session, with over 4,800 stocks across the entire market experiencing declines. The Hang Seng Index fell nearly 1% in the morning session, the Hang Seng TECH Index fell 1.4%, Zhongji Innolight fell over 7%, and Luxshare Precision fell over 6%. China's November CPI rose by 0.6% year-on-year, and its PPI rose by 5.3% year-on-year. Trump's aide, Harp, sent an email to members of the Federal Reserve Board requesting an interest rate cut. The Singapore Exchange plans to launch Asia's first prediction market. The Reserve Bank of New Zealand raised its benchmark interest rate by 25 basis points to 3%, in line with expectations. Alibaba has established an Enterprise AI Division, integrating the teams from Qianwen Office, DingTalk, Qoder, and Lingyang.",
-     "id": "wscn-3212549"
-    },
-    {
-     "ts": 1796779288,
-     "source": "华尔街见闻",
-     "title_zh": "中国央行进行2,425亿元人民币隔夜逆回购操作，操作利率1.25%",
-     "body_zh": "中国央行公开市场今日净投放570亿元人民币。",
-     "url": "https://wallstreetcn.com/livenews/3212469",
-     "category": "bond",
-     "category_zh": "债券",
-     "category_en": "Bonds",
-     "time": "09:21",
-     "title_en": "China: The PBOC conducted an overnight reverse share buyback operation of RMB 242.5 billion, with an operation rate of 1.25%.",
-     "body_en": "Today, the People's Bank of China (PBOC) injected a net RMB 57 billion into the open market.",
-     "id": "wscn-3212469"
-    },
-    {
-     "ts": 1796800753,
-     "source": "新浪财经",
-     "title_zh": "特朗普要求大幅降息，美联储却或迎来次加息，通胀与就业困境加剧政策分歧",
-     "body_zh": "北京时间12月10日凌晨3：00，美联储将公布今年最后一次利率决议。尽管美国总统特朗普近期多次公开要求美联储大幅降息，但面对持续高企的通胀...",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcppkn5542986.shtml",
-     "category": "macro",
-     "category_zh": "宏观",
-     "category_en": "Macro",
-     "time": "15:19",
-     "title_en": "Trump calls for a significant interest rate cut, but the Federal Reserve may be on the verge of a second rate hike, with inflation and employment challenges exacerbating policy disagreements.",
-     "body_en": "At 3:00 a.m. Beijing time on December 10, the Federal Reserve will announce its final interest rate decision of the year. Although U.S. President Trump has recently made repeated public calls for the Federal Reserve to significantly lower interest rates, in the face of persistently high inflation...",
-     "id": "sina-comos:nkcppkn5542986"
-    },
-    {
-     "ts": 1796771728,
-     "source": "华尔街见闻",
-     "title_zh": "华尔街见闻早餐 | 2026年12月9日",
-     "body_zh": "部分科技股力挺三大美股指反弹，IBM涨近7%、微软涨4%，英伟达五连跌。 市场完全定价美联储本周加息25基点预期。 美国政府放宽401(k)退休金投资限制，华尔街另类资产管理机构迎来新机遇。 欧盟首次把AWS、Azure等云计算纳入《数字市场法》，要求亚马逊和微软六个月内整改客户锁定问题。",
-     "url": "https://wallstreetcn.com/livenews/3212425",
-     "category": "us_market",
-     "category_zh": "美股",
-     "category_en": "US Markets",
-     "time": "07:15",
-     "title_en": "Wall Street Journal Breakfast | December 9, 2026.",
-     "body_en": "Some tech stocks strongly supported the rebound of the three major U.S. stock indices, with IBM rising nearly 7%, Microsoft rising 4%, and Nvidia declining for five consecutive days. The market has fully priced in the expectation of a 25 basis point rate hike by the Federal Reserve this week. The U.S. government has eased 401(k) retirement plan investment restrictions, presenting new opportunities for Wall Street alternative asset management firms. For the first time, the EU has included cloud computing services such as AWS and Azure in the Digital Markets Act, requiring Amazon and Microsoft to rectify customer lock-in issues within six months.",
-     "id": "wscn-3212425"
-    },
-    {
-     "ts": 1796800294,
-     "source": "新浪财经",
-     "title_zh": "标普警示：韩国AI受益行业与其他产业信用差距或将持续扩大",
-     "body_zh": "标普全球评级预计，受人工智能相关出口增速放缓、国内复苏前景不明等因素影响，韩国明年经济增速将低于韩国央行；同时警示，本轮由半导体带动的景气行情...",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcpiam2794643.shtml",
-     "category": "macro",
-     "category_zh": "宏观",
-     "category_en": "Macro",
-     "time": "15:11",
-     "title_en": "S&P Warning: The credit gap between South Korea's AI-benefiting sectors and other industries is likely to continue widening.",
-     "body_en": "S&P Global Ratings expects South Korea's economic growth to be lower than that of the PBOC next year, due to factors such as a slowdown in AI-related exports and an uncertain outlook for domestic recovery. At the same time, it warns that this round of buoyant conditions driven by semiconductors...",
-     "id": "sina-comos:nkcpiam2794643"
-    },
-    {
-     "ts": 1796800154,
-     "source": "新浪财经",
-     "title_zh": "特朗普要求美联储给出“任何国家最低”利率，市场等待利率决议",
-     "body_zh": "在美联储政策决定公布前，特朗普要求美国获得“任何国家最低”的利率。市场普遍预期美联储将加息25个基点，将联邦基金利率目标区间提高至4%至4.25%，以抑制高于目标的通胀。",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcpiam2791967.shtml",
-     "category": "macro",
-     "category_zh": "宏观",
-     "category_en": "Macro",
-     "time": "15:09",
-     "title_en": "Trump demands the Federal Reserve set interest rates at \"the lowest of any country\"; markets await the interest rate decision.",
-     "body_en": "Ahead of the Federal Reserve's policy decision, Trump demanded that the United States secure the \"lowest interest rate of any country.\" The market generally expects the Federal Reserve to raise interest rates by 25 basis points, increasing the target range for the federal funds rate to 4%–4.25% in order to curb inflation that is above the target.",
-     "id": "sina-comos:nkcpiam2791967"
-    },
-    {
-     "ts": 1796799564,
-     "source": "华尔街见闻",
-     "title_zh": "法国财政部长",
-     "body_zh": "预计2026年GDP增长0.2%，2027年增长0.5%。 2026年占GDP 5.4%的赤字目标是有保障的。",
-     "url": "https://wallstreetcn.com/livenews/3212603",
-     "category": "macro",
-     "category_zh": "宏观",
-     "category_en": "Macro",
-     "time": "14:59",
-     "title_en": "Minister of Finance of France.",
-     "body_en": "GDP is expected to grow by 0.2% in 2026 and 0.5% in 2027. The deficit target of 5.4% of GDP in 2026 is assured.",
-     "id": "wscn-3212603"
-    },
-    {
-     "ts": 1796779851,
-     "source": "华尔街见闻",
-     "title_zh": "中国11月CPI同比增长0.6%，前值0.7%",
-     "body_zh": "中国11月CPI环比下降0.2%。 中国11月PPI同比增长5.3%，前值5.7%。 中国11月PPI环比下降0.3%。",
-     "url": "https://wallstreetcn.com/livenews/3212478",
-     "category": "hk_market",
-     "category_zh": "港股",
-     "category_en": "HK Markets",
-     "time": "09:30",
-     "title_en": "China's November CPI up 0.6% year-on-year, previous value 0.7%.",
-     "body_en": "China's CPI fell by 0.2% month-on-month in November. China's PPI rose 5.3% year-on-year in November, compared to the previous figure of 5.7%. China's PPI fell by 0.3% month-on-month in November.",
-     "id": "wscn-3212478"
-    },
-    {
-     "ts": 1796772452,
-     "source": "华尔街见闻",
-     "title_zh": "港股上市公司积极回购，机构建议保持均衡配置",
-     "body_zh": "Wind数据显示，截至12月7日，2026年以来共有393家港股上市公司合计回购了121.81亿股，回购金额超1400亿港元；腾讯控股、友邦保险、小米集团-W等个股多次进行大手笔回购。分析人士认为，美联储议息落地后扰动有望减弱，港股指数下行空间有限，短期或震荡筑底，基本面反转仍需等待。短期配置上可维持相对均衡。（中证报）",
-     "url": "https://wallstreetcn.com/livenews/3212429",
-     "category": "a_share",
-     "category_zh": "A股",
-     "category_en": "A-Shares",
-     "time": "07:27",
-     "title_en": "Hong Kong-listed companies are actively repurchasing shares, and institutions recommend maintaining a balanced allocation.",
-     "body_en": "According to Wind data, as of December 7, a total of 393 Hong Kong-listed companies have repurchased 12.181 billion shares since 2023, with the total share buyback amount exceeding HK$140 billion. Individual stocks such as Tencent Holdings, AIA Group, and Xiaomi Group-W have carried out large-scale share buybacks on multiple occasions. Analysts believe that after the Federal Reserve's interest rate decision is implemented, the market turbulence is expected to weaken. The downside potential of Hong Kong stock indices is limited, and they may experience short-term fluctuations as they establish a bottom. However, a reversal in fundamentals is still pending. In the short term, allocations can remain relatively balanced. (China Securities Journal).",
-     "id": "wscn-3212429"
-    },
-    {
-     "ts": 1796768102,
-     "source": "华尔街见闻",
-     "title_zh": "德银：资产负债表特别工作组结论将是市场“关键焦点”",
-     "body_zh": "德意志银行策略师Matthew Raskin、Steven Zeng和Andrew Fu在一份报告中表示，美联储的资产负债表预计将在2027年“重回焦点”。资产负债表特别工作组可能会在明年年初提交其结论和建议，随后联邦公开市场委员会（FOMC）将召开多次会议对这些建议进行审议。",
-     "url": "https://wallstreetcn.com/livenews/3212405",
-     "category": "hk_market",
-     "category_zh": "港股",
-     "category_en": "HK Markets",
-     "time": "06:15",
-     "title_en": "Deutsche Bank: The conclusions of the Balance Sheet Task Force will be a \"key focus\" for the market.",
-     "body_en": "In a report, Deutsche Bank strategists Matthew Raskin, Steven Zeng, and Andrew Fu stated that the Federal Reserve's balance sheet is expected to \"return to the spotlight\" in 2027. The Balance Sheet Task Force is likely to submit its findings and recommendations early next year, after which the Federal Open Market Committee (FOMC) will hold several meetings to consider these recommendations.",
-     "id": "wscn-3212405"
-    },
-    {
-     "ts": 1796779232,
-     "source": "华尔街见闻",
-     "title_zh": "提醒：北京时间09",
-     "body_zh": "30将公布中国11月CPI和PPI。",
-     "url": "https://wallstreetcn.com/livenews/3212466",
-     "category": "bond",
-     "category_zh": "债券",
-     "category_en": "Bonds",
-     "time": "09:20",
-     "title_en": "Reminder: 09:00 Beijing Time.",
-     "body_en": "China's November CPI and PPI will be released on the 30th.",
-     "id": "wscn-3212466"
-    },
-    {
-     "ts": 1796780405,
-     "source": "华尔街见闻",
-     "title_zh": "国家统计局称，11月同比看，黄金饰品价格由上月上涨4.5%转为下降8.5%，",
-     "body_zh": "国家统计局称，11月同比看，黄金饰品价格由上月上涨4.5%转为下降8.5%，为2022年3月以来首次转降，影响CPI同比下降约0.05个百分点。",
-     "url": "https://wallstreetcn.com/livenews/3212485",
-     "category": "commodity",
-     "category_zh": "商品",
-     "category_en": "Commodities",
-     "time": "09:40",
-     "title_en": "According to the National Bureau of Statistics, year-on-year in November, the price of gold jewelry shifted from a 4.5% increase in the previous month to an 8.5% decrease.",
-     "body_en": "According to the National Bureau of Statistics, compared to the same month last year, the price of gold jewelry shifted from a 4.5% increase in the previous month to an 8.5% decrease in November. This marks the first decline since March 2022, impacting the CPI with a year-on-year decrease of approximately 0.05 percentage points.",
-     "id": "wscn-3212485"
-    },
-    {
-     "ts": 1796800538,
-     "source": "新浪财经",
-     "title_zh": "兴化股份（002109）、海越能源（600387）投资者索赔案持续推进",
-     "body_zh": "上海久诚律师事务所股票索赔律师许峰律师代理的兴化股份（002109）投资者索赔案已获得西安市中级人民法院立案，目前正在等待法院的下一步安排...",
-     "url": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-09/doc-inkcppkn5540206.shtml",
-     "category": "a_share",
-     "category_zh": "A股",
-     "category_en": "A-Shares",
-     "time": "15:15",
-     "title_en": "Investor claims against Xinghua Co., Ltd. (002109) and Haiyue Energy Co., Ltd. (600387) continue to progress.",
-     "body_en": "The investor claim case for Xinghua Shares (002109), represented by Attorney Xu Feng of Shanghai Jiucheng Law Firm, has been accepted by the Xi'an Intermediate People's Court. It is currently awaiting the court's next steps...",
-     "id": "sina-comos:nkcppkn5540206"
-    },
-    {
-     "ts": 1796800480,
-     "source": "新浪财经",
-     "title_zh": "农尚环境（300536）、聆达股份（300125）投资者索赔案期已有胜诉",
-     "body_zh": "上海久诚律师事务所股票索赔律师许峰律师提示，农尚环境（300536）虚假陈述引发的投资者索赔案已开庭，律师团队目前还在继续推进后续案件的立案工作...",
-     "url": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-09/doc-inkcpias2447276.shtml",
-     "category": "a_share",
-     "category_zh": "A股",
-     "category_en": "A-Shares",
-     "time": "15:14",
-     "title_en": "Investors have already won claims in cases against Nongshang Environment (300536) and Lingda Group (300125).",
-     "body_en": "Xu Feng, a securities litigation lawyer at Shanghai Jiucheng Law Firm, has indicated that the investor claim arising from the misrepresentation by Nongshang Environment (300536) has been heard in court. The legal team is currently continuing to advance the filing of subsequent cases...",
-     "id": "sina-comos:nkcpias2447276"
-    },
-    {
-     "ts": 1796792795,
-     "source": "华尔街见闻",
-     "title_zh": "日本已就美国要求为核能小型模块化反应堆和关键矿产项目提供资金一事提出正式抗议",
-     "body_zh": "日本经济产业大臣赤泽亮正已向美国商务部长卢特尼克发出信函，要求美方撤回其资金要求。（英国金融时报）",
-     "url": "https://wallstreetcn.com/livenews/3212554",
-     "category": "us_market",
-     "category_zh": "美股",
-     "category_en": "US Markets",
-     "time": "13:06",
-     "title_en": "Japan has lodged a formal protest against the U.S. request for funding for small modular nuclear reactors and critical mineral projects.",
-     "body_en": "Japan's Minister of Economy, Trade and Industry, Ryosei Akazawa, has sent a letter to U.S. Secretary of Commerce Gina Raimondo, requesting that the U.S. withdraw its funding request. (Financial Times).",
-     "id": "wscn-3212554"
-    },
-    {
-     "ts": 1796780260,
-     "source": "华尔街见闻",
-     "title_zh": "国家统计局：11月PPI由上月上涨0.7%转为下降0.3%",
-     "body_zh": "从环比看，全国PPI由上月上涨0.7%转为下降0.3%。本月PPI环比运行的主要特点：一是输入性因素影响相关行业价格回落。国际有色金属、原油价格下行影响国内相关行业价格下降或涨幅回落。有色金属冶炼和压延加工业价格下降2.2%，降幅比上月扩大2.1个百分点；",
-     "url": "https://wallstreetcn.com/livenews/3212482",
-     "category": "commodity",
-     "category_zh": "商品",
-     "category_en": "Commodities",
-     "time": "09:37",
-     "title_en": "National Bureau of Statistics: The PPI fell by 0.3% in November, reversing the 0.7% increase from the previous month.",
-     "body_en": "On a month-on-month basis, the national PPI shifted from a 0.7% increase last month to a 0.3% decline. The main characteristics of the PPI's month-on-month performance this month are as follows: Firstly, imported factors have led to a decline in prices in related industries. The decline in international non-ferrous metal and crude oil prices has led to a drop in prices or a slowdown in price increases in related domestic industries. Prices in the non-ferrous metal smelting and rolling processing industry fell by 2.2%, a decrease of 2.1 percentage points from the previous month.",
-     "id": "wscn-3212482"
-    },
-    {
-     "ts": 1796798607,
-     "source": "华尔街见闻",
-     "title_zh": "特斯拉中国区原高管孔艳双出任小米汽车零售运营负责人",
-     "body_zh": "从小米汽车获悉，近日，特斯拉中国区域原总经理孔艳双出任小米汽车销交服部零售运营部负责人，向汽车销交服部总经理夏志国汇报。公开资料显示，孔艳双曾担任特斯拉中国华南大区总经理、中国区域总经理，长期负责区域销售管理及渠道网络布局。2024年5月，随着特斯拉管理层调整，孔艳双被调往上海大区，继续负责区域销售相关工作。（中证金牛座）",
-     "url": "https://wallstreetcn.com/livenews/3212596",
-     "category": "a_share",
-     "category_zh": "A股",
-     "category_en": "A-Shares",
-     "time": "14:43",
-     "title_en": "Former Tesla China Executive Kong Yanshuang Appointed Head of Retail Operations at Xiaomi Automobile.",
-     "body_en": "According to information from Xiaomi Automobile, Kong Yanshuang, formerly the General Manager of Tesla China, has recently been appointed as the Head of the Retail Operations Department within Xiaomi Automobile's Sales, Delivery, and Service Department. She will report to Xia Zhiguo, the General Manager of the Sales, Delivery, and Service Department. Publicly available information shows that Kong Yanshuang previously served as Tesla's General Manager for the South China Region and General Manager for the China Region, where she was responsible for regional sales management and channel network development for an extended period. In May 2024, as part of Tesla's management reshuffle, Kong Yanshuang was transferred to the Shanghai region, where she continued to oversee regional sales operations. (CSI Taurus).",
-     "id": "wscn-3212596"
-    },
-    {
-     "ts": 1796780836,
-     "source": "华尔街见闻",
-     "title_zh": "日本内阁官房长官木原稔",
-     "body_zh": "不对汇率走势置评，汇率走势由多种因素决定。 正以高度紧迫感密切关注汇率走势。 日本央行的货币政策并非以外汇市场为目标。 期待日本央行在与政府密切合作的情况下实施适当的货币政策，以可持续且稳定地实现2%的通胀目标。 将依据日美联合声明监测外汇市场走势。 货币政策的具体内容应由日本央行自行决定。",
-     "url": "https://wallstreetcn.com/livenews/3212489",
-     "category": "commodity",
-     "category_zh": "商品",
-     "category_en": "Commodities",
-     "time": "09:47",
-     "title_en": "Minoru Kihara, Chief Cabinet Secretary of Japan.",
-     "body_en": "We will not comment on exchange rate trends, as they are determined by a variety of factors. We are closely monitoring exchange rate movements with a heightened sense of urgency. The Bank of Japan's monetary policy is not targeted at the foreign exchange market. We expect the Bank of Japan to implement an appropriate monetary policy in close cooperation with the government to achieve the 2% inflation target in a sustainable and stable manner. Foreign exchange market trends will be monitored in accordance with the Japan–U.S. Joint Statement. The specific details of monetary policy should be determined by the Bank of Japan itself.",
-     "id": "wscn-3212489"
-    }
-   ],
-   "story": {
-    "id": "munger-invert",
-    "name_zh": "查理·芒格",
-    "name_en": "Charlie Munger",
-    "era": "美国 · 伯克希尔副手",
-    "title_zh": "倒过来想，总是倒过来想",
-    "title_en": "Invert, Always Invert",
-    "body_zh": "芒格不喜欢问怎么成功，他喜欢问怎么失败。有人问他怎么把投资做好，他说：先列出所有让人亏钱的方法，然后一辈子别碰。巴菲特说，是芒格把他从捡烟蒂变成了买好公司。",
-    "body_en": "Charlie Munger rarely asked how to succeed. He asked how to fail. List every way to lose money, then avoid all of it, forever. Buffett said Munger moved him from cheap stocks to great businesses.",
-    "lines": [
-     {
-      "k": "narr",
-      "who": "Narrator",
-      "g": "N",
-      "en": "Every year, thousands of investors make the pilgrimage to Omaha. Most of them come for two men, not one.",
-      "zh": "每年都有成千上万的投资者去奥马哈朝圣。他们大多是为两个人来的，不是一个人。"
-     },
-     {
-      "k": "dial",
-      "who": "Shareholder",
-      "g": "F2",
-      "en": "Mr. Munger, how do I become a great investor?",
-      "zh": "芒格先生，我怎样才能成为优秀的投资者？"
-     },
-     {
-      "k": "dial",
-      "who": "Munger",
-      "g": "M2",
-      "en": "Wrong question. Ask me how to be a terrible one.",
-      "zh": "问题就问错了。你应该问我，怎么变成一个糟糕的投资者。"
-     },
-     {
-      "k": "dial",
-      "who": "Shareholder",
-      "g": "F2",
-      "en": "All right then. How do I lose all my money?",
-      "zh": "行吧，那我怎么才能把钱全亏光？"
-     },
-     {
-      "k": "dial",
-      "who": "Munger",
-      "g": "M2",
-      "en": "Easy. Use leverage. Chase rumors. Buy what is hot. Pretend you understand. Then avoid all of it, forever.",
-      "zh": "太简单了。加杠杆、听消息、追热门、不懂装懂。然后一辈子都别碰这些。"
-     },
-     {
-      "k": "narr",
-      "who": "Narrator",
-      "g": "N",
-      "en": "Buffett once said Munger pushed him from cheap stocks to wonderful businesses. Cheap is not enough. A cheap, wonderful business is the goal.",
-      "zh": "巴菲特说，是芒格把他从捡烟蒂推向了买好公司。便宜不是终点，便宜的好生意才是。"
-     }
-    ]
-   },
-   "joke": {
-    "id": "truman-recession",
-    "tag_zh": "总统的定义",
-    "tag_en": "A President's Definition",
-    "title_zh": "邻居失业叫衰退，自己失业叫萧条",
-    "title_en": "A Recession Is When Your Neighbor Loses His Job",
-    "body_zh": "据说杜鲁门总统这样区分经济术语：邻居失业，叫衰退；自己失业，才叫萧条。一句话戳破了宏大叙事——经济数据再漂亮，落到每个具体的人身上，感受是完全不同的。这也提醒我们读新闻时留个心眼：报表上的百分比，都是别人的人生。理解经济，要从理解一个具体的人开始。",
-    "body_en": "President Truman supposedly explained economic terms this way. A recession is when your neighbor loses his job. A depression is when you lose yours. One sentence, and all the big words collapse. Growth rates look beautiful on paper. But every percentage point is somebody's real life. It is a good habit when reading the news. Behind every statistic, there is a person. Economics starts with people, not charts."
-   },
-   "story_audio": {
-    "file": "story.mp3",
-    "segments": [
-     {
-      "start": 0.25,
-      "dur": 9.872,
-      "k": "narr",
-      "who": "Narrator",
-      "g": "N"
-     },
-     {
-      "start": 10.672,
-      "dur": 5.257,
-      "k": "dial",
-      "who": "Shareholder",
-      "g": "F2"
-     },
-     {
-      "start": 16.479,
-      "dur": 3.949,
-      "k": "dial",
-      "who": "Munger",
-      "g": "M2"
-     },
-     {
-      "start": 20.979,
-      "dur": 4.013,
-      "k": "dial",
-      "who": "Shareholder",
-      "g": "F2"
-     },
-     {
-      "start": 25.542,
-      "dur": 11.281,
-      "k": "dial",
-      "who": "Munger",
-      "g": "M2"
-     },
-     {
-      "start": 37.373,
-      "dur": 11.702,
-      "k": "narr",
-      "who": "Narrator",
-      "g": "N"
-     }
-    ]
-   },
-   "audio_ready": true,
-   "voice_plan": "intro-michael+items-michael-heart-alt-v2",
-   "audio_hashes": {
-    "intro.mp3": "40e82d4cb5a7",
-    "item-00.mp3": "a3731d61250e",
-    "item-01.mp3": "6b3835cf0e3f",
-    "item-02.mp3": "0d2752772cb5",
-    "item-03.mp3": "2fc456cc82b5",
-    "item-04.mp3": "7ba0231518fd",
-    "item-05.mp3": "9e085ed87798",
-    "item-06.mp3": "8fdbbe05add5",
-    "item-07.mp3": "5a8eb584ef76",
-    "item-08.mp3": "aea2a7625619",
-    "item-09.mp3": "c0821a7253a5",
-    "item-10.mp3": "920395624459",
-    "item-11.mp3": "e8d56b48cb92",
-    "item-12.mp3": "c6338b5a72b3",
-    "item-13.mp3": "31b1fce04a70",
-    "item-14.mp3": "8be76980ab00",
-    "item-15.mp3": "024161e68f20",
-    "item-16.mp3": "f2c1370c2220",
-    "item-17.mp3": "bc51af1dbc6b",
-    "story.mp3": "0d13ca7c8a77",
-    "joke.mp3": "2cc05a0246f5"
-   },
-   "story_plan": "storycast-v1(N-fable,M-adam,M2-michael,F-bella,F2-nicole,F3-heart)",
-   "broadcast": {
-    "file": "broadcast.mp3",
-    "segments": [
-     {
-      "file": "intro.mp3",
-      "start": 0.0,
-      "dur": 8.523
-     },
-     {
-      "file": "item-00.mp3",
-      "start": 9.423,
-      "dur": 81.359
-     },
-     {
-      "file": "item-01.mp3",
-      "start": 91.682,
-      "dur": 20.388
-     },
-     {
-      "file": "item-02.mp3",
-      "start": 112.97,
-      "dur": 35.491
-     },
-     {
-      "file": "item-03.mp3",
-      "start": 149.361,
-      "dur": 52.943
-     },
-     {
-      "file": "item-04.mp3",
-      "start": 203.205,
-      "dur": 32.059
-     },
-     {
-      "file": "item-05.mp3",
-      "start": 236.164,
-      "dur": 30.858
-     },
-     {
-      "file": "item-06.mp3",
-      "start": 267.922,
-      "dur": 19.446
-     },
-     {
-      "file": "item-07.mp3",
-      "start": 288.268,
-      "dur": 25.001
-     },
-     {
-      "file": "item-08.mp3",
-      "start": 314.169,
-      "dur": 70.465
-     },
-     {
-      "file": "item-09.mp3",
-      "start": 385.534,
-      "dur": 31.994
-     },
-     {
-      "file": "item-10.mp3",
-      "start": 418.428,
-      "dur": 9.929
-     },
-     {
-      "file": "item-11.mp3",
-      "start": 429.257,
-      "dur": 37.329
-     },
-     {
-      "file": "item-12.mp3",
-      "start": 467.486,
-      "dur": 31.318
-     },
-     {
-      "file": "item-13.mp3",
-      "start": 499.704,
-      "dur": 33.139
-     },
-     {
-      "file": "item-14.mp3",
-      "start": 533.743,
-      "dur": 27.221
-     },
-     {
-      "file": "item-15.mp3",
-      "start": 561.864,
-      "dur": 53.189
-     },
-     {
-      "file": "item-16.mp3",
-      "start": 615.953,
-      "dur": 69.193
-     },
-     {
-      "file": "item-17.mp3",
-      "start": 686.045,
-      "dur": 45.673
      }
     ]
    }
