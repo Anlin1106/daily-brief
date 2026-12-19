@@ -2,12 +2,568 @@
  "meta": {
   "site_zh": "英文财经早报",
   "site_en": "The Daily Brief",
-  "updated_at": "2026-12-18 09:53",
-  "latest": "2026-12-18",
+  "updated_at": "2026-12-19 09:48",
+  "latest": "2026-12-19",
   "count": 18,
-  "mt_calls": 36
+  "mt_calls": 35
  },
  "editions": [
+  {
+   "date": "2026-12-19",
+   "weekday_en": "Saturday",
+   "weekday_zh": "周六",
+   "generated_at": "2026-12-19 09:48",
+   "lead_en": "",
+   "lead_zh": "",
+   "indices": [
+    {
+     "name_zh": "上证指数",
+     "name_en": "SSE Composite",
+     "market": "CN",
+     "value": 3619.74,
+     "chg_pct": 0.1
+    },
+    {
+     "name_zh": "深证成指",
+     "name_en": "SZSE Component",
+     "market": "CN",
+     "value": 10722.55,
+     "chg_pct": -0.84
+    },
+    {
+     "name_zh": "创业板指",
+     "name_en": "ChiNext",
+     "market": "CN",
+     "value": 2338.39,
+     "chg_pct": -1.19
+    },
+    {
+     "name_zh": "科创50",
+     "name_en": "STAR 50",
+     "market": "CN",
+     "value": 1343.9,
+     "chg_pct": 0.28
+    },
+    {
+     "name_zh": "恒生指数",
+     "name_en": "Hang Seng",
+     "market": "HK",
+     "value": 22006.64,
+     "chg_pct": 0.61
+    },
+    {
+     "name_zh": "道琼斯",
+     "name_en": "Dow Jones",
+     "market": "US",
+     "value": 49574.63,
+     "chg_pct": 1.23
+    },
+    {
+     "name_zh": "纳斯达克",
+     "name_en": "Nasdaq",
+     "market": "US",
+     "value": 24888.18,
+     "chg_pct": 1.92
+    },
+    {
+     "name_zh": "标普500",
+     "name_en": "S&P 500",
+     "market": "US",
+     "value": 7301.33,
+     "chg_pct": 1.46
+    }
+   ],
+   "items": [
+    {
+     "ts": 1797635186,
+     "source": "新浪财经",
+     "title_zh": "特朗普召集贝森特和卢特尼克开会化解纷争 称会议成果是“团结”",
+     "body_zh": "美国总统唐纳德·特朗普表示，他周五与财政部长斯科特·贝森特和商务部长霍华德·卢特尼克举行了会晤，以化解英伟达芯片出口管控这一争议引发的内阁纷争。",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerffy0382888.shtml",
+     "category": "macro",
+     "category_zh": "宏观",
+     "category_en": "Macro",
+     "time": "07:06",
+     "title_en": "Trump convenes a meeting with Bessent and Lutnick to resolve disputes, calling the outcome of the meeting \"unity.\"",
+     "body_en": "U.S. President Donald Trump said he met on Friday with Treasury Secretary Scott Bessent and Commerce Secretary Howard Lutnick to resolve a cabinet dispute sparked by controversy over Nvidia chip export controls.",
+     "id": "sina-comos:nkerffy0382888"
+    },
+    {
+     "ts": 1797634848,
+     "source": "华尔街见闻",
+     "title_zh": "斯泰兰蒂斯Stellantis NV计划明年上调其美国全系车型的价格，原因是",
+     "body_zh": "斯泰兰蒂斯Stellantis NV计划明年上调其美国全系车型的价格，原因是用于人工智能（AI）和汽车的存储芯片需求推高了成本。据知情人士透露，此次涨价将从1月开始，涨幅至少为2%，但具体形式尚不明确。除了改变车窗标签（window sticker）上的标价外，汽车制造商还有多种选择，例如提高交付费用或调整选装包。 在Stellantis面临未售汽车积压以及大宗商品和投入成本上升等问题的同时，计划中的涨价也接踵而至。",
+     "url": "https://wallstreetcn.com/livenews/3217879",
+     "category": "a_share",
+     "category_zh": "A股",
+     "category_en": "A-Shares",
+     "time": "07:00",
+     "title_en": "Stellantis NV plans to raise prices for its entire lineup of vehicles in the United States next year because.",
+     "body_en": "Stellantis NV plans to raise prices across its entire U.S. model lineup next year due to increased costs driven by demand for memory chips used in artificial intelligence (AI) and automobiles. According to sources, the price increase will take effect in January, with a minimum increase of 2%, although the exact form of the increase remains unclear. In addition to changing the listed price on the window sticker, automakers have several options, such as increasing delivery fees or adjusting optional packages. The planned price increase comes at a time when Stellantis is grappling with a backlog of unsold vehicles and rising costs for commodities and inputs.",
+     "id": "wscn-3217879"
+    },
+    {
+     "ts": 1797602421,
+     "source": "华尔街见闻",
+     "title_zh": "周五美股盘前你需要了解的全球要闻",
+     "body_zh": "国常会：研究预算管理制度改革有关工作，部署防灾减灾救灾和安全生产工作。 中国证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件。 证监会：积极助力稳就业、稳企业、稳市场、稳预期。 据澎湃，中美正拟议在中国提炼美国原油协议？外交部：互利合作符合两国共同利益。 美国纽约联储主席威廉姆斯：需求走强意味着利率将有所上升，人工智能将提高生产率和中性利率。",
+     "url": "https://wallstreetcn.com/livenews/3217694",
+     "category": "hk_market",
+     "category_zh": "港股",
+     "category_en": "HK Markets",
+     "time": "22:00",
+     "title_en": "What you need to know about global news in U.S. premarket trading on Friday.",
+     "body_en": "State Council Executive Meeting: Discussed work related to the reform of the budget management system and made arrangements for disaster prevention, mitigation, relief, and workplace safety. China's CSRC has taken stringent measures to investigate and punish major violations by Zhonghao Xinying, Tianpu Group, and related entities. CSRC: Actively supporting the stabilization of employment, enterprises, markets, and expectations. According to The Paper, are China and the United States proposing an agreement to refine U.S. crude oil in China? Ministry of Foreign Affairs: Mutually beneficial cooperation serves the common interests of both countries. John Williams, President of the Federal Reserve Bank of New York: Stronger demand means interest rates will rise, and artificial intelligence will boost productivity and the neutral interest rate.",
+     "id": "wscn-3217694"
+    },
+    {
+     "ts": 1797636935,
+     "source": "新浪财经",
+     "title_zh": "AI推高芯片成本 Stellantis计划上调美国车型售价",
+     "body_zh": "Stellantis计划在明年上调美国全部车型售价，人工智能与汽车领域对存储芯片的需求抬升了这家吉普品牌车企的成本。 知情人士透露，调价将于1月启动，涨幅至少2%...",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkermps5526135.shtml",
+     "category": "macro",
+     "category_zh": "宏观",
+     "category_en": "Macro",
+     "time": "07:35",
+     "title_en": "AI drives up chip costs, Stellantis plans to raise prices of U.S. models.",
+     "body_en": "Stellantis plans to raise the prices of all its U.S. models next year, as the demand for memory chips in the fields of artificial intelligence and automotive has increased the costs for this Jeep brand automaker. According to sources, the price adjustment will take effect in January, with an increase of at least 2%...",
+     "id": "sina-comos:nkermps5526135"
+    },
+    {
+     "ts": 1797590677,
+     "source": "华尔街见闻",
+     "title_zh": "中国证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件",
+     "body_zh": "今年以来，中国证监会对上市公司天普股份及收购人中昊芯英等相关主体在上市公司控制权变更交易中严重违反证券法规的行为立案调查。经查，相关主体涉嫌财务造假、未按规定披露重大事项和内幕交易。一是收购人中昊芯英涉嫌严重虚增收入和利润，在收购报告书中披露的信息严重不实，不具备收购人资格。二是天普股份及中昊芯英等相关各方未如实披露控制权变更后上市公司原有资产、业务和人员的重要安排，信息披露存在重大遗漏。",
+     "url": "https://wallstreetcn.com/livenews/3217569",
+     "category": "bond",
+     "category_zh": "债券",
+     "category_en": "Bonds",
+     "time": "18:44",
+     "title_en": "China: The CSRC Strictly Investigates and Handles Major Violations by Zhonghaoxinying, Tianpu Shares, and Related Entities.",
+     "body_en": "Since the beginning of this year, the CSRC in China has opened an investigation into serious violations of securities regulations by listed company Tianpu Co., Ltd. and its acquirer, Zhonghaoxin Ying, and other related parties in a transaction involving a change in control of the listed company. Upon investigation, the relevant parties were found to be suspected of financial fraud, failure to disclose material matters as required, and insider trading. First, the acquirer, Zhonghao Xinying, is suspected of seriously inflating revenue and profits, and the information disclosed in the acquisition report is seriously false, making it ineligible to be an acquirer. Secondly, relevant parties such as Tianpu Co., Ltd. and Zhonghao Xinying failed to truthfully disclose important arrangements regarding the listed company's original assets, business, and personnel following the change in control, resulting in significant omissions in information disclosure.",
+     "id": "wscn-3217569"
+    },
+    {
+     "ts": 1797642895,
+     "source": "新浪财经",
+     "title_zh": "全球基金押注“新印度” 寻找AI之外的增长机会",
+     "body_zh": "多年来，全球投资者通过软件出口商、银行以及必需消费品企业布局印度增长红利。如今，另一批公司在其投资组合中愈发重要。",
+     "url": "https://finance.sina.com.cn/world/2026-12-19/doc-inkermps5605406.shtml",
+     "category": "macro",
+     "category_zh": "宏观",
+     "category_en": "Macro",
+     "time": "09:14",
+     "title_en": "Global funds are betting on \"New India\" in search of growth opportunities beyond AI.",
+     "body_en": "For many years, global investors have been positioning themselves to benefit from India's growth through software exporters, banks, and consumer staples companies. Today, another group of companies is becoming increasingly important in their investment portfolios.",
+     "id": "sina-comos:nkermps5605406"
+    },
+    {
+     "ts": 1797627667,
+     "source": "华尔街见闻",
+     "title_zh": "美国众议院民主党领袖公布新一届国会议程",
+     "body_zh": "12月18日获悉，美国国会众议院民主党领袖杰弗里斯公布了新一届国会开始运作后首个100小时的议程，包括撤销共和党对医疗补助计划的削减措施、结束对伊朗战事以及废除美政府实施的关税措施等。 杰弗里斯预计将于2027年1月3日新一届国会开启后出任众议院议长。他表示，民主党掌控众议院后首月的工作重点还包括恢复《平价医疗法案》下的医保税收抵免、推进人工智能“权利法案”等。",
+     "url": "https://wallstreetcn.com/livenews/3217834",
+     "category": "hk_market",
+     "category_zh": "港股",
+     "category_en": "HK Markets",
+     "time": "05:01",
+     "title_en": "U.S. House Democratic Leader Unveils New Congressional Agenda.",
+     "body_en": "On December 18, it was learned that U.S. House Democratic Leader Hakeem Jeffries unveiled the agenda for the first 100 hours after the new Congress begins its work. This includes reversing Republican cuts to Medicaid, ending the war with Iran, and repealing tariffs imposed by the U.S. government, among other measures. Jeffries is expected to become Speaker of the House on January 3, 2027, when the new Congress convenes. He stated that the Democrats' priorities for the first month after taking control of the House of Representatives also include restoring health insurance tax credits under the Affordable Care Act and advancing an \"AI Bill of Rights.\"",
+     "id": "wscn-3217834"
+    },
+    {
+     "ts": 1797638311,
+     "source": "新浪财经",
+     "title_zh": "赛诺菲投资的生物科技公司Diagonal Therapeutics递交美国IPO申请",
+     "body_zh": "由赛诺菲支持的生物科技企业 Diagonal Therapeutics 提交美国首次公开发行申请，这家药企有望成为新年首批上市企业之一。",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkermpr0881945.shtml",
+     "category": "macro",
+     "category_zh": "宏观",
+     "category_en": "Macro",
+     "time": "07:58",
+     "title_en": "Diagonal Therapeutics, a biotech company invested in by Sanofi, files for a U.S. IPO.",
+     "body_en": "Diagonal Therapeutics, a biotech company backed by Sanofi, has filed for an initial public offering (IPO) in the United States. The pharmaceutical company is expected to be one of the first companies to go public in the new year.",
+     "id": "sina-comos:nkermpr0881945"
+    },
+    {
+     "ts": 1797633943,
+     "source": "华尔街见闻",
+     "title_zh": "美股标普500半导体及其设备指数收涨0.59%，报8976.49点，本周累计",
+     "body_zh": "美股标普500半导体及其设备指数收涨0.59%，报8976.49点，本周累计上涨10.92%，12月17日显著高开。 周五当天，成分股德州仪器收涨3.1%，思佳讯涨2.96%，英伟达涨2.5%表现第三，泰瑞达跌3.81%跌幅第二大，美光科技跌6.22%。",
+     "url": "https://wallstreetcn.com/livenews/3217876",
+     "category": "a_share",
+     "category_zh": "A股",
+     "category_en": "A-Shares",
+     "time": "06:45",
+     "title_en": "The U.S. S&P 500 Semiconductors & Semiconductor Equipment Index closed up 0.59% at 8,976.49 points, with a cumulative increase of [X]% this week.",
+     "body_en": "The U.S. S&P 500 Semiconductors & Semiconductor Equipment Index closed up 0.59% at 8976.49 points, with a cumulative increase of 10.92% this week, and opened significantly higher on December 17. On Friday, among the constituent stocks, Texas Instruments closed up 3.1%, Skyworks Solutions rose 2.96%, Nvidia rose 2.5%, ranking third in performance, Teradyne fell 3.81%, ranking second in terms of decline, and Micron Technology fell 6.22%.",
+     "id": "wscn-3217876"
+    },
+    {
+     "ts": 1797633648,
+     "source": "华尔街见闻",
+     "title_zh": "Diagonal Therapeutics申请美国IPO，生物科技上市潮再添新军",
+     "body_zh": "临床阶段生物制药公司Diagonal Therapeutics于周五提交了在美国首次公开募股（IPO）的申请，尽管整体市场波动加剧，但生物技术公司IPO仍源源不断。 Diagonal在其IPO招股说明书中表示，该公司正在开发多特异性簇集抗体， 这是一类旨在解决严重疾病根本病因的新型生物药。该公司的主要候选药物是DIAG723，这是一种实验性抗体，旨在恢复正常的血管信号传导，用于治疗遗传性出血性毛细血管扩张症。",
+     "url": "https://wallstreetcn.com/livenews/3217875",
+     "category": "a_share",
+     "category_zh": "A股",
+     "category_en": "A-Shares",
+     "time": "06:40",
+     "title_en": "Diagonal Therapeutics files for U.S. IPO, adding to the biotech listing wave.",
+     "body_en": "Clinical-stage biopharmaceutical company Diagonal Therapeutics filed for an initial public offering (IPO) in the United States on Friday. Despite increased volatility in the overall market, IPOs from biotech companies continue to flow steadily. In its IPO prospectus, Diagonal stated that the company is developing multispecific cluster antibodies, a new class of biologics designed to address the root causes of serious diseases. The company's leading drug candidate is DIAG723, an investigational antibody designed to restore normal vascular signaling for the treatment of hereditary hemorrhagic telangiectasia.",
+     "id": "wscn-3217875"
+    },
+    {
+     "ts": 1797632918,
+     "source": "华尔街见闻",
+     "title_zh": "15年内禁止引入中国汽车，美保护主义禁令被广泛批评，美国网民直言：美国人更想买中国车了",
+     "body_zh": "美国参众两院通过针对中国电动汽车的法案，禁止中国汽车进入美国到至少2042年。制定法案的美议员声称，中国汽车进入美国，可能会在美国市场赢得很大份额，迫使美国国内工厂关闭。此外，“国家安全”也成为这些议员攻击中国汽车、推进禁令的借口。 这项反市场的保护主义禁令引发美国舆论广泛批评。这些声音认为，禁令将让美国消费者失去更多选择，实际保护的是美国汽车巨头的利益。",
+     "url": "https://wallstreetcn.com/livenews/3217871",
+     "category": "us_market",
+     "category_zh": "美股",
+     "category_en": "US Markets",
+     "time": "06:28",
+     "title_en": "The U.S. protectionist ban on the import of Chinese cars for 15 years has been widely criticized. American netizens have openly stated that Americans are more inclined to buy Chinese cars.",
+     "body_en": "The U.S. Senate and House of Representatives have passed a bill targeting Chinese electric vehicles, banning Chinese cars from entering the U.S. until at least 2042. The U.S. lawmakers who drafted the bill claimed that if Chinese cars entered the U.S. market, they could gain a significant share, forcing domestic U.S. factories to shut down. In addition, \"national security\" has also become an excuse for these lawmakers to attack Chinese cars and push for the ban. This anti-market, protectionist ban has sparked widespread criticism from U.S. public opinion. These voices argue that the ban will deprive American consumers of more choices and, in reality, serves to protect the interests of U.S. automotive giants.",
+     "id": "wscn-3217871"
+    },
+    {
+     "ts": 1797631258,
+     "source": "华尔街见闻",
+     "title_zh": "国际金价周五跌约1%，本周累跌约2%",
+     "body_zh": "周五（12月18日）纽约尾盘，现货黄金跌0.97%，报3657.35美元/盎司，本周累计下跌1.99%，12月14日亚太盘初转跌，之后维持下跌状态，12月17日北京时间00:30曾跌至3613.67美元。 COMEX黄金期货累跌1.89%，报3673.10美元/盎司，12月14-17日呈现出W形走势，18日回撤。 现货白银跌1.23%，报42.8820美元/盎司，本周累跌2.14%。",
+     "url": "https://wallstreetcn.com/livenews/3217863",
+     "category": "commodity",
+     "category_zh": "商品",
+     "category_en": "Commodities",
+     "time": "06:00",
+     "title_en": "International gold prices fell by about 1% on Friday, with a cumulative decline of about 2% this week.",
+     "body_en": "At the close of trading in New York on Friday (December 18), spot gold fell by 0.97% to $3,657.35/oz, down 1.99% for the week. It turned lower at the start of the Asia-Pacific session on December 14 and remained in a downward trend thereafter, dropping to $3,613.67 at 00:30 Beijing time on December 17. COMEX gold futures fell by 1.89% to $3,673.10/oz, showing a W-shaped trend from December 14–17 and retreating on the 18th. Spot silver fell by 1.23% to $42.8820/oz, with a cumulative decline of 2.14% for the week.",
+     "id": "wscn-3217863"
+    },
+    {
+     "ts": 1797582247,
+     "source": "华尔街见闻",
+     "title_zh": "广期所发布2027年部分节假日休市安排",
+     "body_zh": "广州期货交易所12月18日公告称，根据中国证监会有关通知精神，现就我所2027年部分节假日休市安排通知如下： 一、元 旦：1月1日（周五）至1月3日（周日）休市，1月4日（周一）起照常开市。",
+     "url": "https://wallstreetcn.com/livenews/3217432",
+     "category": "commodity",
+     "category_zh": "商品",
+     "category_en": "Commodities",
+     "time": "16:24",
+     "title_en": "Guangzhou Futures Exchange Announces Partial Holiday Closure Arrangements for 2027.",
+     "body_en": "The Guangzhou Futures Exchange announced on December 18 that, in accordance with the relevant notice from the CSRC of China, the following holiday trading schedule for 2027 is hereby notified: 1. New Year's Day: The market will be closed from January 1 (Friday) to January 3 (Sunday), and will reopen as usual on January 4 (Monday).",
+     "id": "wscn-3217432"
+    },
+    {
+     "ts": 1797633467,
+     "source": "华尔街见闻",
+     "title_zh": "周五（12月18日），美股存储芯片与硬件供应链指数跌3.33%，报141.0",
+     "body_zh": "周五（12月18日），美股存储芯片与硬件供应链指数跌3.33%，报141.06点，本周累计上涨9.95%，12月14-15日持续下挫、16-17日持续上涨。 周五当天，成分股美光科技收跌6.22%表现最差，闪迪跌4.38%、西部数据跌3.93%、泰瑞达跌3.81%、SK海力士ADR跌3.33%紧随其后，Rambus涨2.01%。",
+     "url": "https://wallstreetcn.com/livenews/3217872",
+     "category": "a_share",
+     "category_zh": "A股",
+     "category_en": "A-Shares",
+     "time": "06:37",
+     "title_en": "On Friday (December 18), the US stock index for memory chips and hardware supply chains fell by 3.33% to 141.0.",
+     "body_en": "On Friday (December 18), the U.S. Memory Chip and Hardware Supply Chain Index fell by 3.33% to 141.06 points. It rose by a cumulative 9.95% this week, with continuous declines on December 14-15 and continuous rises on December 16-17. On Friday, Micron Technology, a constituent stock, was the worst performer, closing down 6.22%. It was followed by SanDisk, down 4.38%; Western Digital, down 3.93%; Teradyne, down 3.81%; and SK Hynix ADR, down 3.33%. Rambus rose 2.01%.",
+     "id": "wscn-3217872"
+    },
+    {
+     "ts": 1797619848,
+     "source": "华尔街见闻",
+     "title_zh": "洲际交易所（ICE）",
+     "body_zh": "12月15日当周，投机者所持布伦特原油净多头头寸减少至100,557手合约，创逾五个月新低。 所持柴油净多头头寸创11个月新低。 所持罗布斯塔咖啡净空头头寸创六年新高。",
+     "url": "https://wallstreetcn.com/livenews/3217803",
+     "category": "commodity",
+     "category_zh": "商品",
+     "category_en": "Commodities",
+     "time": "02:50",
+     "title_en": "Intercontinental Exchange (ICE).",
+     "body_en": "During the week of December 15, speculators' net long positions in Brent crude oil decreased to 100,557 contracts, the lowest level in over five months. Net long positions in diesel hit an 11-month low. Net short positions in Robusta coffee reached a six-year high.",
+     "id": "wscn-3217803"
+    },
+    {
+     "ts": 1797638169,
+     "source": "华尔街见闻",
+     "title_zh": "凯雷集团（Carlyle Group Inc.）授予首席执行官Harvey",
+     "body_zh": "凯雷集团（Carlyle Group Inc.）授予首席执行官Harvey Schwartz新的薪酬计划，希望其能留任至2032年。",
+     "url": "https://wallstreetcn.com/livenews/3217890",
+     "category": "us_market",
+     "category_zh": "美股",
+     "category_en": "US Markets",
+     "time": "07:56",
+     "title_en": "Carlyle Group Inc. Granted to CEO Harvey.",
+     "body_en": "Carlyle Group Inc. CEO Harvey Schwartz has been granted a new compensation plan, with the hope that he will remain in his position until 2032.",
+     "id": "wscn-3217890"
+    },
+    {
+     "ts": 1797634610,
+     "source": "华尔街见闻",
+     "title_zh": "美国士兵押注掳走马杜罗获利40万美元，被裁定犯电信欺诈罪",
+     "body_zh": "美国特种部队士兵Gannon Van Dyke因被控利用有关强行掳走委内瑞拉总统尼古拉斯·马杜罗行动的情报在Polymarket赢得40万美元，于周五被裁定犯有电信欺诈罪，陪审团作出部分有罪、部分无罪的裁决。不过，陪审团裁定Van Dyke利用机密信息谋取私利以及另外三项指控不成立。",
+     "url": "https://wallstreetcn.com/livenews/3217878",
+     "category": "us_market",
+     "category_zh": "美股",
+     "category_en": "US Markets",
+     "time": "06:56",
+     "title_en": "U.S. soldier convicted of wire fraud for betting $400,000 on Maduro's kidnapping.",
+     "body_en": "U.S. Special Forces soldier Gannon Van Dyke was found guilty of wire fraud on Friday after being accused of using information about a plot to forcibly abduct Venezuelan President Nicolás Maduro to win $400,000 on Polymarket. The jury returned a verdict that was partly guilty and partly not guilty. However, the jury found Van Dyke not guilty of using classified information for personal gain, as well as three other charges.",
+     "id": "wscn-3217878"
+    },
+    {
+     "ts": 1797610266,
+     "source": "华尔街见闻",
+     "title_zh": "市场人士：美国国债前景将更光明",
+     "body_zh": "市场人士认为，美国国债前景将更光明。随着10年期美债收益率徘徊在5%附近，较高的收益为潜在的资本损失提供了更厚的缓冲，提高了债券未来跑赢其他资产的可能性。对人工智能（AI）热潮可持续性的疑虑不断加深，也让下行风险重新受到关注，使美国国债作为对冲风险资产损失工具的吸引力再度显现。 “2026年是令人失望的一年，”Allspring Global Investments投资组合经理Noah Wise表示。",
+     "url": "https://wallstreetcn.com/livenews/3217754",
+     "category": "bond",
+     "category_zh": "债券",
+     "category_en": "Bonds",
+     "time": "00:11",
+     "title_en": "Market insiders: The outlook for U.S. Treasury bonds will be brighter.",
+     "body_en": "Market experts believe that the outlook for U.S. Treasury bonds will be brighter. With the 10-year U.S. Treasury yield hovering around 5%, the higher yield provides a thicker cushion against potential capital losses, increasing the likelihood that bonds will outperform other assets in the future. Growing doubts about the sustainability of the AI boom have also renewed focus on downside risks, making U.S. Treasuries once again attractive as a hedge against losses in risk assets. “2026 was a disappointing year,” said Noah Wise, portfolio manager at Allspring Global Investments.",
+     "id": "wscn-3217754"
+    }
+   ],
+   "story": {
+    "id": "dalio-1982",
+    "name_zh": "瑞·达利欧",
+    "name_en": "Ray Dalio",
+    "era": "1982 · 桥水基金初创",
+    "title_zh": "最自信的一年，他差点赔光一切",
+    "title_en": "The Year of Total Confidence Nearly Ruined Him",
+    "body_zh": "一九八二年，达利欧公开判断美国经济将走向萧条并重仓押注。结果墨西哥违约后市场不跌反涨，公司只剩他一个人。他从此写下每笔决策的依据，把痛苦变成算法，后来的桥水成了全球最大对冲基金。",
+    "body_en": "In nineteen eighty-two, Ray Dalio predicted a depression, loudly and publicly. Then Mexico defaulted, and markets rose instead of falling. His company shrank to one person: himself. From then on, he logged every decision. Pain became an algorithm. That log built Bridgewater, the largest hedge fund in the world.",
+    "lines": [
+     {
+      "k": "narr",
+      "who": "Narrator",
+      "g": "N",
+      "en": "Nineteen eighty-two. A young trader goes on television, and says the word everyone fears. Depression.",
+      "zh": "1982 年。一个年轻交易员上电视，说出了所有人害怕的那个词：萧条。"
+     },
+     {
+      "k": "dial",
+      "who": "Dalio",
+      "g": "M",
+      "en": "I am completely certain. The economy is going down. I have bet everything on it.",
+      "zh": "我非常确定，经济要往下走。我把全部身家都押上了。"
+     },
+     {
+      "k": "narr",
+      "who": "Narrator",
+      "g": "N",
+      "en": "Then Mexico defaulted. And the market did the one thing he did not expect. It rose.",
+      "zh": "然后，墨西哥违约了。市场做了他唯一没料到的事：上涨。"
+     },
+     {
+      "k": "dial",
+      "who": "Friend",
+      "g": "F",
+      "en": "Ray, you have to close the company. You have lost everything.",
+      "zh": "瑞，你得把公司关了，你什么都赔光了。"
+     },
+     {
+      "k": "dial",
+      "who": "Dalio",
+      "g": "M",
+      "en": "I have four thousand dollars left, borrowed from my father. And one employee. Me.",
+      "zh": "我还剩向我爸借的四千美元，和一个员工——我自己。"
+     },
+     {
+      "k": "narr",
+      "who": "Narrator",
+      "g": "N",
+      "en": "He later called it the most valuable event of his life. From then on, he wrote down the reason behind every decision. Every mistake was logged and studied. Pain became an algorithm.",
+      "zh": "他后来称这次经历是一生中最宝贵的。从那以后，他把每个决策的依据都写下来，每个错误都记录归档。痛苦，变成了算法。"
+     }
+    ]
+   },
+   "joke": {
+    "id": "einstein-compound",
+    "tag_zh": "传说的第八大奇迹",
+    "tag_en": "The Legendary Eighth Wonder",
+    "title_zh": "爱因斯坦说复利是第八大奇迹？",
+    "title_en": "Did Einstein Call Compounding the Eighth Wonder?",
+    "body_zh": "据说爱因斯坦讲过：复利是世界第八大奇迹，懂的人赚它，不懂的人付它。这句话他大概率没说过，却成了金融圈流传最广的名言。真假不重要，道理是真的：时间+利率，是普通人和财富之间最诚实的一条路。反过来也一样，利滚利的债，也会按同样的数学惩罚不守纪律的人。",
+    "body_en": "People say Einstein once called compound interest the eighth wonder of the world. Those who understand it earn it. Those who do not, pay it. He probably never said it. But the quote refuses to die, because the math is real. Time, plus a steady rate, is the most honest road to wealth for ordinary people. And the road works both ways. Debt compounds too, with the same mathematics, punishing those who break their rules."
+   },
+   "story_audio": {
+    "file": "story.mp3",
+    "segments": [
+     {
+      "start": 0.25,
+      "dur": 9.91,
+      "k": "narr",
+      "who": "Narrator",
+      "g": "N"
+     },
+     {
+      "start": 10.71,
+      "dur": 5.765,
+      "k": "dial",
+      "who": "Dalio",
+      "g": "M"
+     },
+     {
+      "start": 17.025,
+      "dur": 7.834,
+      "k": "narr",
+      "who": "Narrator",
+      "g": "N"
+     },
+     {
+      "start": 25.409,
+      "dur": 4.105,
+      "k": "dial",
+      "who": "Friend",
+      "g": "F"
+     },
+     {
+      "start": 30.064,
+      "dur": 6.262,
+      "k": "dial",
+      "who": "Dalio",
+      "g": "M"
+     },
+     {
+      "start": 36.876,
+      "dur": 15.181,
+      "k": "narr",
+      "who": "Narrator",
+      "g": "N"
+     }
+    ]
+   },
+   "audio_ready": true,
+   "voice_plan": "intro-michael+items-michael-heart-alt-v2",
+   "audio_hashes": {
+    "intro.mp3": "08368b55daf4",
+    "item-00.mp3": "2eddca9e3de8",
+    "item-01.mp3": "bdf660144914",
+    "item-02.mp3": "e95335deaa7c",
+    "item-03.mp3": "168cad781a9c",
+    "item-04.mp3": "46cf9cb58d5e",
+    "item-05.mp3": "886cde9e0d18",
+    "item-06.mp3": "6c556eded6a3",
+    "item-07.mp3": "b9b08d8ac206",
+    "item-08.mp3": "3d343007f3ca",
+    "item-09.mp3": "8228dec2296c",
+    "item-10.mp3": "ee2582521f99",
+    "item-11.mp3": "55b0e77c715a",
+    "item-12.mp3": "dc8fa98c8f1c",
+    "item-13.mp3": "0554c31862c8",
+    "item-14.mp3": "f1ca76f1c4a6",
+    "item-15.mp3": "08feb9375eae",
+    "item-16.mp3": "b7a30a41ae67",
+    "item-17.mp3": "15e7b445f28d",
+    "story.mp3": "14b36e81799b",
+    "joke.mp3": "4fcd6996e863"
+   },
+   "story_plan": "storycast-v1(N-fable,M-adam,M2-michael,F-bella,F2-nicole,F3-heart)",
+   "broadcast": {
+    "file": "broadcast.mp3",
+    "segments": [
+     {
+      "file": "intro.mp3",
+      "start": 0.0,
+      "dur": 8.246
+     },
+     {
+      "file": "item-00.mp3",
+      "start": 9.146,
+      "dur": 23.271
+     },
+     {
+      "file": "item-01.mp3",
+      "start": 33.317,
+      "dur": 51.868
+     },
+     {
+      "file": "item-02.mp3",
+      "start": 86.085,
+      "dur": 72.215
+     },
+     {
+      "file": "item-03.mp3",
+      "start": 159.201,
+      "dur": 27.221
+     },
+     {
+      "file": "item-04.mp3",
+      "start": 187.321,
+      "dur": 83.623
+     },
+     {
+      "file": "item-05.mp3",
+      "start": 271.845,
+      "dur": 22.965
+     },
+     {
+      "file": "item-06.mp3",
+      "start": 295.709,
+      "dur": 55.869
+     },
+     {
+      "file": "item-07.mp3",
+      "start": 352.479,
+      "dur": 23.257
+     },
+     {
+      "file": "item-08.mp3",
+      "start": 376.636,
+      "dur": 64.601
+     },
+     {
+      "file": "item-09.mp3",
+      "start": 442.137,
+      "dur": 49.743
+     },
+     {
+      "file": "item-10.mp3",
+      "start": 492.779,
+      "dur": 74.691
+     },
+     {
+      "file": "item-11.mp3",
+      "start": 568.371,
+      "dur": 61.017
+     },
+     {
+      "file": "item-12.mp3",
+      "start": 630.287,
+      "dur": 35.713
+     },
+     {
+      "file": "item-13.mp3",
+      "start": 666.9,
+      "dur": 61.95
+     },
+     {
+      "file": "item-14.mp3",
+      "start": 729.75,
+      "dur": 24.183
+     },
+     {
+      "file": "item-15.mp3",
+      "start": 754.833,
+      "dur": 14.029
+     },
+     {
+      "file": "item-16.mp3",
+      "start": 769.762,
+      "dur": 45.164
+     },
+     {
+      "file": "item-17.mp3",
+      "start": 815.826,
+      "dur": 46.286
+     }
+    ]
+   }
+  },
   {
    "date": "2026-12-18",
    "weekday_en": "Friday",
@@ -3347,555 +3903,6 @@
       "file": "item-17.mp3",
       "start": 893.355,
       "dur": 55.337
-     }
-    ]
-   }
-  },
-  {
-   "date": "2026-12-11",
-   "weekday_en": "Friday",
-   "weekday_zh": "周五",
-   "generated_at": "2026-12-11 20:00",
-   "lead_en": "",
-   "lead_zh": "",
-   "indices": [
-    {
-     "name_zh": "上证指数",
-     "name_en": "SSE Composite",
-     "market": "CN",
-     "value": 3629.1,
-     "chg_pct": -0.65
-    },
-    {
-     "name_zh": "深证成指",
-     "name_en": "SZSE Component",
-     "market": "CN",
-     "value": 10684.36,
-     "chg_pct": -1.03
-    },
-    {
-     "name_zh": "创业板指",
-     "name_en": "ChiNext",
-     "market": "CN",
-     "value": 2316.96,
-     "chg_pct": -0.96
-    },
-    {
-     "name_zh": "科创50",
-     "name_en": "STAR 50",
-     "market": "CN",
-     "value": 1347.97,
-     "chg_pct": -2.82
-    },
-    {
-     "name_zh": "道琼斯",
-     "name_en": "Dow Jones",
-     "market": "US",
-     "value": 49148.59,
-     "chg_pct": -3.13
-    },
-    {
-     "name_zh": "纳斯达克",
-     "name_en": "Nasdaq",
-     "market": "US",
-     "value": 23334.34,
-     "chg_pct": -3.03
-    },
-    {
-     "name_zh": "标普500",
-     "name_en": "S&P 500",
-     "market": "US",
-     "value": 7046.57,
-     "chg_pct": -2.91
-    }
-   ],
-   "items": [
-    {
-     "ts": 1796944843,
-     "source": "华尔街见闻",
-     "title_zh": "华尔街见闻早餐 | 2026年12月11日",
-     "body_zh": "AI担忧叠加美联储加息前景，美股重挫3%，英伟达跌超5%，美元大涨创21个月新高，金银、比特币大跳水。 中央经济工作会议指出，要强化就业优先政策；加强对人工智能就业影响的监测评估和有效应对。 美国11月CPI环比下降0.1%符合预期，核心CPI同比升至2.9%创14个月新高。美11月CPI降温主要靠能源跌价，华尔街仍警惕通胀顽固，1月加息概率升至八成。",
-     "url": "https://wallstreetcn.com/livenews/3213697",
-     "category": "commodity",
-     "category_zh": "商品",
-     "category_en": "Commodities",
-     "time": "07:20",
-     "title_en": "",
-     "body_en": "",
-     "id": "wscn-3213697"
-    },
-    {
-     "ts": 1796940040,
-     "source": "华尔街见闻",
-     "title_zh": "国际金价在美国CPI发布日跌3.9%，白银跌8.1%",
-     "body_zh": "周四（12月10日，美联储加息的次日）纽约尾盘，现货黄金跌3.91%，刷新日低至3681.65美元/盎司，几乎全天处于下跌状态，北京时间21:30发布美国CPI通胀数据之前持续交投于3780美元附近，数据发布时几乎完全收复失地、逼近3840美元，随后持续扩大跌幅。 现货白银跌8.10%，刷新日低至43.1514美元/盎司。 COMEX铜期货跌2.66%，报5.5070美元/磅。",
-     "url": "https://wallstreetcn.com/livenews/3213670",
-     "category": "commodity",
-     "category_zh": "商品",
-     "category_en": "Commodities",
-     "time": "06:00",
-     "title_en": "",
-     "body_en": "",
-     "id": "wscn-3213670"
-    },
-    {
-     "ts": 1796974210,
-     "source": "华尔街见闻",
-     "title_zh": "黄仁勋承诺收紧AI芯片管控 外交部回应",
-     "body_zh": "外交部发言人毛宁主持例行记者会。有记者提问，英伟达首席执行官黄仁勋承诺，将通过加强有关的监管措施，包括保留人工智能计算系统的所有权、要求披露最终用户等措施，来防止芯片流入中国，请问中方对这些新措施有何评论？是否会影响中国AI产业发展速度？毛宁表示，关于美国输华芯片的问题，中方的立场是一贯的，中国科技的发展靠的是自主创新和开放合作。 (北京日报)",
-     "url": "https://wallstreetcn.com/livenews/3213893",
-     "category": "us_market",
-     "category_zh": "美股",
-     "category_en": "US Markets",
-     "time": "15:30",
-     "title_en": "",
-     "body_en": "",
-     "id": "wscn-3213893"
-    },
-    {
-     "ts": 1796987980,
-     "source": "华尔街见闻",
-     "title_zh": "山东辖区召开上市公司股票回购增持座谈会",
-     "body_zh": "日前，山东证监局联合省委金融办、省国资委、人民银行山东省分行召开山东辖区上市公司股票回购增持座谈会，引导辖区上市公司、大股东及董事高管加大股票回购增持力度，用好股票回购增持再贷款政策工具，提升上市公司投资价值。会议对股票回购增持再贷款政策进行系统解读，明确信息披露、专用证券账户管理等实操层面监管要求，鼓励符合条件的上市公司、主要股东以及董事高管积极实施股份回购增持，以真金白银向市场传递发展信心。",
-     "url": "https://wallstreetcn.com/livenews/3214094",
-     "category": "a_share",
-     "category_zh": "A股",
-     "category_en": "A-Shares",
-     "time": "19:19",
-     "title_en": "",
-     "body_en": "",
-     "id": "wscn-3214094"
-    },
-    {
-     "ts": 1796987205,
-     "source": "新浪财经",
-     "title_zh": "日本央行据悉认为12月加息后仍具备进一步加息的条件",
-     "body_zh": "据知情人士透露，日本央行认为，金融条件可能允许其在下周预期的加息之后继续提高利率。 知情人士表示，日本央行官员认为金融条件依然宽松...",
-     "url": "https://finance.sina.com.cn/world/2026-12-11/doc-inkcufxp6349782.shtml",
-     "category": "macro",
-     "category_zh": "宏观",
-     "category_en": "Macro",
-     "time": "19:06",
-     "title_en": "",
-     "body_en": "",
-     "id": "sina-comos:nkcufxp6349782"
-    },
-    {
-     "ts": 1796984661,
-     "source": "新浪财经",
-     "title_zh": "Vercel、Plaid推进IPO筹备，Anthropic独特的“文化适配”并购流程",
-     "body_zh": "随着 Anthropic 的 IPO 尘埃落定，我们来看看接下来哪些企业正筹备上市。剧透：大批私有云服务商、数据中心开发商（例如 Nscale、SB...",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkcufxp6315391.shtml",
-     "category": "macro",
-     "category_zh": "宏观",
-     "category_en": "Macro",
-     "time": "18:24",
-     "title_en": "",
-     "body_en": "",
-     "id": "sina-comos:nkcufxp6315391"
-    },
-    {
-     "ts": 1796977531,
-     "source": "华尔街见闻",
-     "title_zh": "瑞银全球财富管理预计美联储2027年再加息两次",
-     "body_zh": "瑞银全球财富管理预计美联储2027年再加息两次",
-     "url": "https://wallstreetcn.com/livenews/3213930",
-     "category": "us_market",
-     "category_zh": "美股",
-     "category_en": "US Markets",
-     "time": "16:25",
-     "title_en": "",
-     "body_en": "",
-     "id": "wscn-3213930"
-    },
-    {
-     "ts": 1796989722,
-     "source": "新浪财经",
-     "title_zh": "比尔·盖茨：随着AI普及，网络攻击将“每周发生”",
-     "body_zh": "微软联合创始人比尔·盖茨在接受采访时表示，随着黑客利用日益先进的人工智能模型，预计未来一年网络攻击将频繁发生，甚至达到每周一次的程度。",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkcunfm6251109.shtml",
-     "category": "macro",
-     "category_zh": "宏观",
-     "category_en": "Macro",
-     "time": "19:48",
-     "title_en": "",
-     "body_en": "",
-     "id": "sina-comos:nkcunfm6251109"
-    },
-    {
-     "ts": 1796985177,
-     "source": "新浪财经",
-     "title_zh": "英伟达转向芯片租赁模式，有望缓解新云厂商信贷危机",
-     "body_zh": "英伟达周四公布一项计划：改变原有卖芯片的模式，面向区域云厂商提供 AI 服务器芯片租赁服务，而不再像现在一样直接出售芯片。这一调整...",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkcufxc3365557.shtml",
-     "category": "macro",
-     "category_zh": "宏观",
-     "category_en": "Macro",
-     "time": "18:32",
-     "title_en": "",
-     "body_en": "",
-     "id": "sina-comos:nkcufxc3365557"
-    },
-    {
-     "ts": 1796963457,
-     "source": "华尔街见闻",
-     "title_zh": "早间要闻汇总：创业板指半日跌超2%，大消费板块逆势走强",
-     "body_zh": "创业板指半日跌超2%，大消费板块逆势走强。 恒指半日跌1.04%，恒生科技指数跌0.27%，MINIMAX大涨逾16%。 韩国首尔综指跌超4%，日经225指数一度跌超3%，追随隔夜美股跌势。 特朗普再次批评美联储：美联储正在扼杀市场。 日本财务大臣片山皋月：如有必要，将毫不犹豫地对日元采取果断行动。 Anthropic上调两项核心AI风险评级，推迟下一代模型预训练至明年1月。",
-     "url": "https://wallstreetcn.com/livenews/3213802",
-     "category": "us_market",
-     "category_zh": "美股",
-     "category_en": "US Markets",
-     "time": "12:30",
-     "title_en": "",
-     "body_en": "",
-     "id": "wscn-3213802"
-    },
-    {
-     "ts": 1796955109,
-     "source": "华尔街见闻",
-     "title_zh": "铜价重回12,000美元/吨下方，因AI担忧情绪及美联储紧缩",
-     "body_zh": "铜价重回12,000美元/吨下方，因AI担忧情绪及美联储紧缩",
-     "url": "https://wallstreetcn.com/livenews/3213764",
-     "category": "commodity",
-     "category_zh": "商品",
-     "category_en": "Commodities",
-     "time": "10:11",
-     "title_en": "",
-     "body_en": "",
-     "id": "wscn-3213764"
-    },
-    {
-     "ts": 1796986532,
-     "source": "华尔街见闻",
-     "title_zh": "华新精科：连续3个交易日涨幅偏离值累计超20%，机器人用铁芯营收占比不足0.6%",
-     "body_zh": "华新精科公告，公司股票于2026年12月8日、12月9日、12月10日连续3个交易日内收盘价格涨幅偏离值累计超过20%，属于股票交易异常波动。自2026年12月7日收盘以来，公司A股股票收盘价格累计涨幅约45%，同期上证A指累计涨幅0.78%，公司股价累计涨幅高于同期上证A股指数约44个百分点。",
-     "url": "https://wallstreetcn.com/livenews/3214067",
-     "category": "a_share",
-     "category_zh": "A股",
-     "category_en": "A-Shares",
-     "time": "18:55",
-     "title_en": "",
-     "body_en": "",
-     "id": "wscn-3214067"
-    },
-    {
-     "ts": 1796954025,
-     "source": "华尔街见闻",
-     "title_zh": "集邦科技：台积电进一步扩大晶圆代工领先优势 第三季度市占率升至74%",
-     "body_zh": "集邦科技称，台积电进一步巩固了在全球晶圆代工领域的领先地位，第三季度市场份额升至74%。台积电第三季度受益于新款iPhone发布，以及新一代人工智能GPU和xPU平台出货量持续攀升，晶圆出货量和平均销售价格均较前一季度上升，推动营收增长16.2%，至逾467亿美元。",
-     "url": "https://wallstreetcn.com/livenews/3213758",
-     "category": "hk_market",
-     "category_zh": "港股",
-     "category_en": "HK Markets",
-     "time": "09:53",
-     "title_en": "",
-     "body_en": "",
-     "id": "wscn-3213758"
-    },
-    {
-     "ts": 1796989041,
-     "source": "华尔街见闻",
-     "title_zh": "*ST美丽",
-     "body_zh": "部分董事、高管及核心业务骨干拟自公告披露之日起6个月内，通过集中竞价、大宗交易等深交所允许方式增持公司股份，合计金额不低于1609万元，不设价格区间，不会导致公司控制权发生变化。",
-     "url": "https://wallstreetcn.com/livenews/3214105",
-     "category": "a_share",
-     "category_zh": "A股",
-     "category_en": "A-Shares",
-     "time": "19:37",
-     "title_en": "",
-     "body_en": "",
-     "id": "wscn-3214105"
-    },
-    {
-     "ts": 1796987507,
-     "source": "华尔街见闻",
-     "title_zh": "《工业和信息化领域非常规水利用指南（2026年版）》发布",
-     "body_zh": "围绕落地应用，《指南》明确，再生水、集蓄雨水、海水及海水淡化水、矿坑（井）水、咸水5类水源的主要利用方式，并聚焦12个重点行业及算力设施等3个重点领域，逐一梳理用水特征、明确应用路径。其中，钢铁、石化化工行业需将循环水浓缩倍数提升至5倍以上；电子信息、新能源、生物医药等行业在浓水回收环节，将高品质水制备过程中产生的浓水进行降级回收，用于冷却塔补水、废气洗涤塔补水或厂区绿化。",
-     "url": "https://wallstreetcn.com/livenews/3214087",
-     "category": "a_share",
-     "category_zh": "A股",
-     "category_en": "A-Shares",
-     "time": "19:11",
-     "title_en": "",
-     "body_en": "",
-     "id": "wscn-3214087"
-    },
-    {
-     "ts": 1796986512,
-     "source": "华尔街见闻",
-     "title_zh": "国常会：要聚焦完善要素市场化配置体制机制，进一步深化拓展改革试点",
-     "body_zh": "国务院总理李强12月11日主持召开国务院常务会议。会议指出，一年多来，有关部门和地方认真组织实施要素市场化配置综合改革试点工作，结合实际开展差异化探索，取得阶段性成效。要及时总结经验，加快形成一批可复制可推广的制度成果，适时向全国推广，在更大范围释放改革红利。要聚焦完善要素市场化配置体制机制，进一步深化拓展改革试点，促进各类要素跨区域高效流动、精准对接，推动全国统一大市场建设取得更大成效。",
-     "url": "https://wallstreetcn.com/livenews/3214066",
-     "category": "bond",
-     "category_zh": "债券",
-     "category_en": "Bonds",
-     "time": "18:55",
-     "title_en": "",
-     "body_en": "",
-     "id": "wscn-3214066"
-    },
-    {
-     "ts": 1796979483,
-     "source": "华尔街见闻",
-     "title_zh": "富力地产11月合约销售额8.83亿元人民币，1-11月累计合约销售额114.",
-     "body_zh": "富力地产11月合约销售额8.83亿元人民币，1-11月累计合约销售额114.7亿元人民币。",
-     "url": "https://wallstreetcn.com/livenews/3213942",
-     "category": "hk_market",
-     "category_zh": "港股",
-     "category_en": "HK Markets",
-     "time": "16:58",
-     "title_en": "",
-     "body_en": "",
-     "id": "wscn-3213942"
-    },
-    {
-     "ts": 1796983200,
-     "source": "华尔街见闻",
-     "title_zh": "10年期国开债活跃券“26国开05”收盘报1.6490%，较前一交易日下行0",
-     "body_zh": "10年期国开债活跃券“26国开05”收盘报1.6490%，较前一交易日下行0.1个基点，日内成交笔数775； 10年期国债活跃券“26附息国债16”收盘报1.5110%，较前一交易日下行0.9个基点，日内成交笔数513。",
-     "url": "https://wallstreetcn.com/livenews/3214009",
-     "category": "bond",
-     "category_zh": "债券",
-     "category_en": "Bonds",
-     "time": "18:00",
-     "title_en": "",
-     "body_en": "",
-     "id": "wscn-3214009"
-    }
-   ],
-   "story": {
-    "id": "dalio-1982",
-    "name_zh": "瑞·达利欧",
-    "name_en": "Ray Dalio",
-    "era": "1982 · 桥水基金初创",
-    "title_zh": "最自信的一年，他差点赔光一切",
-    "title_en": "The Year of Total Confidence Nearly Ruined Him",
-    "body_zh": "一九八二年，达利欧公开判断美国经济将走向萧条并重仓押注。结果墨西哥违约后市场不跌反涨，公司只剩他一个人。他从此写下每笔决策的依据，把痛苦变成算法，后来的桥水成了全球最大对冲基金。",
-    "body_en": "In nineteen eighty-two, Ray Dalio predicted a depression, loudly and publicly. Then Mexico defaulted, and markets rose instead of falling. His company shrank to one person: himself. From then on, he logged every decision. Pain became an algorithm. That log built Bridgewater, the largest hedge fund in the world.",
-    "lines": [
-     {
-      "k": "narr",
-      "who": "Narrator",
-      "g": "N",
-      "en": "Nineteen eighty-two. A young trader goes on television, and says the word everyone fears. Depression.",
-      "zh": "1982 年。一个年轻交易员上电视，说出了所有人害怕的那个词：萧条。"
-     },
-     {
-      "k": "dial",
-      "who": "Dalio",
-      "g": "M",
-      "en": "I am completely certain. The economy is going down. I have bet everything on it.",
-      "zh": "我非常确定，经济要往下走。我把全部身家都押上了。"
-     },
-     {
-      "k": "narr",
-      "who": "Narrator",
-      "g": "N",
-      "en": "Then Mexico defaulted. And the market did the one thing he did not expect. It rose.",
-      "zh": "然后，墨西哥违约了。市场做了他唯一没料到的事：上涨。"
-     },
-     {
-      "k": "dial",
-      "who": "Friend",
-      "g": "F",
-      "en": "Ray, you have to close the company. You have lost everything.",
-      "zh": "瑞，你得把公司关了，你什么都赔光了。"
-     },
-     {
-      "k": "dial",
-      "who": "Dalio",
-      "g": "M",
-      "en": "I have four thousand dollars left, borrowed from my father. And one employee. Me.",
-      "zh": "我还剩向我爸借的四千美元，和一个员工——我自己。"
-     },
-     {
-      "k": "narr",
-      "who": "Narrator",
-      "g": "N",
-      "en": "He later called it the most valuable event of his life. From then on, he wrote down the reason behind every decision. Every mistake was logged and studied. Pain became an algorithm.",
-      "zh": "他后来称这次经历是一生中最宝贵的。从那以后，他把每个决策的依据都写下来，每个错误都记录归档。痛苦，变成了算法。"
-     }
-    ]
-   },
-   "joke": {
-    "id": "einstein-compound",
-    "tag_zh": "传说的第八大奇迹",
-    "tag_en": "The Legendary Eighth Wonder",
-    "title_zh": "爱因斯坦说复利是第八大奇迹？",
-    "title_en": "Did Einstein Call Compounding the Eighth Wonder?",
-    "body_zh": "据说爱因斯坦讲过：复利是世界第八大奇迹，懂的人赚它，不懂的人付它。这句话他大概率没说过，却成了金融圈流传最广的名言。真假不重要，道理是真的：时间+利率，是普通人和财富之间最诚实的一条路。反过来也一样，利滚利的债，也会按同样的数学惩罚不守纪律的人。",
-    "body_en": "People say Einstein once called compound interest the eighth wonder of the world. Those who understand it earn it. Those who do not, pay it. He probably never said it. But the quote refuses to die, because the math is real. Time, plus a steady rate, is the most honest road to wealth for ordinary people. And the road works both ways. Debt compounds too, with the same mathematics, punishing those who break their rules."
-   },
-   "story_audio": {
-    "file": "story.mp3",
-    "segments": [
-     {
-      "start": 0.25,
-      "dur": 9.91,
-      "k": "narr",
-      "who": "Narrator",
-      "g": "N"
-     },
-     {
-      "start": 10.71,
-      "dur": 5.765,
-      "k": "dial",
-      "who": "Dalio",
-      "g": "M"
-     },
-     {
-      "start": 17.025,
-      "dur": 7.834,
-      "k": "narr",
-      "who": "Narrator",
-      "g": "N"
-     },
-     {
-      "start": 25.409,
-      "dur": 4.105,
-      "k": "dial",
-      "who": "Friend",
-      "g": "F"
-     },
-     {
-      "start": 30.064,
-      "dur": 6.262,
-      "k": "dial",
-      "who": "Dalio",
-      "g": "M"
-     },
-     {
-      "start": 36.876,
-      "dur": 15.181,
-      "k": "narr",
-      "who": "Narrator",
-      "g": "N"
-     }
-    ]
-   },
-   "audio_ready": true,
-   "voice_plan": "intro-michael+items-michael-heart-alt-v2",
-   "audio_hashes": {
-    "intro.mp3": "b4aa68be918d",
-    "item-00.mp3": "3c618f9cb534",
-    "item-01.mp3": "b895bcb80afc",
-    "item-02.mp3": "599a03ffa995",
-    "item-03.mp3": "336d16caa9fe",
-    "item-04.mp3": "746a83b5ea1c",
-    "item-05.mp3": "04759d973892",
-    "item-06.mp3": "cab3e8f2566c",
-    "item-07.mp3": "e4bc65b6832a",
-    "item-08.mp3": "85b73c805084",
-    "item-09.mp3": "746710229773",
-    "item-10.mp3": "de4767050203",
-    "item-11.mp3": "a9d74b3c453f",
-    "item-12.mp3": "fb5db6e69e68",
-    "item-13.mp3": "abb1a51982ac",
-    "item-14.mp3": "89ba9d8f2dcc",
-    "item-15.mp3": "e72d39beebbf",
-    "item-16.mp3": "6d5374c9e007",
-    "item-17.mp3": "9734982da96a",
-    "story.mp3": "14b36e81799b",
-    "joke.mp3": "4fcd6996e863"
-   },
-   "story_plan": "storycast-v1(N-fable,M-adam,M2-michael,F-bella,F2-nicole,F3-heart)",
-   "broadcast": {
-    "file": "broadcast.mp3",
-    "segments": [
-     {
-      "file": "intro.mp3",
-      "start": 0.0,
-      "dur": 8.267
-     },
-     {
-      "file": "item-00.mp3",
-      "start": 9.167,
-      "dur": 12.715
-     },
-     {
-      "file": "item-01.mp3",
-      "start": 22.783,
-      "dur": 16.427
-     },
-     {
-      "file": "item-02.mp3",
-      "start": 40.11,
-      "dur": 16.577
-     },
-     {
-      "file": "item-03.mp3",
-      "start": 57.587,
-      "dur": 16.726
-     },
-     {
-      "file": "item-04.mp3",
-      "start": 75.213,
-      "dur": 22.998
-     },
-     {
-      "file": "item-05.mp3",
-      "start": 99.111,
-      "dur": 17.153
-     },
-     {
-      "file": "item-06.mp3",
-      "start": 117.163,
-      "dur": 20.609
-     },
-     {
-      "file": "item-07.mp3",
-      "start": 138.672,
-      "dur": 15.566
-     },
-     {
-      "file": "item-08.mp3",
-      "start": 155.138,
-      "dur": 22.294
-     },
-     {
-      "file": "item-09.mp3",
-      "start": 178.332,
-      "dur": 21.17
-     },
-     {
-      "file": "item-10.mp3",
-      "start": 200.402,
-      "dur": 22.343
-     },
-     {
-      "file": "item-11.mp3",
-      "start": 223.645,
-      "dur": 26.183
-     },
-     {
-      "file": "item-12.mp3",
-      "start": 250.729,
-      "dur": 28.125
-     },
-     {
-      "file": "item-13.mp3",
-      "start": 279.753,
-      "dur": 2.838
-     },
-     {
-      "file": "item-14.mp3",
-      "start": 283.491,
-      "dur": 22.286
-     },
-     {
-      "file": "item-15.mp3",
-      "start": 306.677,
-      "dur": 24.818
-     },
-     {
-      "file": "item-16.mp3",
-      "start": 332.395,
-      "dur": 25.131
-     },
-     {
-      "file": "item-17.mp3",
-      "start": 358.427,
-      "dur": 21.91
      }
     ]
    }
