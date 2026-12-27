@@ -2,12 +2,568 @@
  "meta": {
   "site_zh": "英文财经早报",
   "site_en": "The Daily Brief",
-  "updated_at": "2026-12-26 10:43",
-  "latest": "2026-12-26",
+  "updated_at": "2026-12-27 10:07",
+  "latest": "2026-12-27",
   "count": 18,
-  "mt_calls": 36
+  "mt_calls": 28
  },
  "editions": [
+  {
+   "date": "2026-12-27",
+   "weekday_en": "Sunday",
+   "weekday_zh": "周日",
+   "generated_at": "2026-12-27 10:07",
+   "lead_en": "",
+   "lead_zh": "",
+   "indices": [
+    {
+     "name_zh": "上证指数",
+     "name_en": "SSE Composite",
+     "market": "CN",
+     "value": 3557.74,
+     "chg_pct": -0.72
+    },
+    {
+     "name_zh": "深证成指",
+     "name_en": "SZSE Component",
+     "market": "CN",
+     "value": 10310.05,
+     "chg_pct": -1.6
+    },
+    {
+     "name_zh": "创业板指",
+     "name_en": "ChiNext",
+     "market": "CN",
+     "value": 2189.33,
+     "chg_pct": -2.18
+    },
+    {
+     "name_zh": "科创50",
+     "name_en": "STAR 50",
+     "market": "CN",
+     "value": 1234.62,
+     "chg_pct": -2.25
+    },
+    {
+     "name_zh": "恒生指数",
+     "name_en": "Hang Seng",
+     "market": "HK",
+     "value": 22697.41,
+     "chg_pct": 0.46
+    },
+    {
+     "name_zh": "道琼斯",
+     "name_en": "Dow Jones",
+     "market": "US",
+     "value": 50539.15,
+     "chg_pct": 0.86
+    },
+    {
+     "name_zh": "纳斯达克",
+     "name_en": "Nasdaq",
+     "market": "US",
+     "value": 25187.15,
+     "chg_pct": 0.63
+    },
+    {
+     "name_zh": "标普500",
+     "name_en": "S&P 500",
+     "market": "US",
+     "value": 7430.93,
+     "chg_pct": 0.71
+    }
+   ],
+   "items": [
+    {
+     "ts": 1798278168,
+     "source": "新浪财经",
+     "title_zh": "AI一旦“熄火”美国经济会怎样？德银推演：GDP骤降，美联储或被迫降息100-150基点！",
+     "body_zh": "智通财经网 AI投资热潮是美国经济韧性的关键支柱，也正成为最突出的下行风险。德意志银行（DB.US）认为，一旦AI资本开支显著降温，美国经济增速将逼近失速...",
+     "url": "https://finance.sina.com.cn/stock/hkstock/hkstocknews/2026-12-26/doc-inkfnesc5856487.shtml",
+     "category": "macro",
+     "category_zh": "宏观",
+     "category_en": "Macro",
+     "time": "17:42",
+     "title_en": "What will happen to the U.S. economy if AI \"stalls\"? Deutsche Bank's scenario: GDP plummets, and the Federal Reserve may be forced to cut interest rates by 100–150 basis points!",
+     "body_en": "Zhitong Finance Network The AI investment boom is a key pillar of the U.S. economy's resilience, and it is also becoming the most prominent downside risk. Deutsche Bank (DB.US) believes that once AI capital expenditure cools significantly, the U.S. economic growth rate will approach a standstill...",
+     "id": "sina-comos:nkfnesc5856487"
+    },
+    {
+     "ts": 1798284787,
+     "source": "华尔街见闻",
+     "title_zh": "恩捷股份：未来最大增长空间或是储能，公司扩产非常谨慎",
+     "body_zh": "“今年前三季度公司销售同比增长40%以上，预计明年订单仍将保持较高增长。”近日，锂电池行业龙头恩捷股份董事长兼创始人李晓明在接受《华夏时报》等媒体采访时表示，未来最大增长空间或是储能。 2026年前三季度，恩捷股份实现营业收入142.26亿元，同比增长49.07%；归母净利润17.94亿元，同比扭亏。公司相关负责人告诉记者，盈利修复并非单一的价格弹性，而是量、价、产品结构三重因素的叠加。",
+     "url": "https://wallstreetcn.com/livenews/3221234",
+     "category": "a_share",
+     "category_zh": "A股",
+     "category_en": "A-Shares",
+     "time": "19:33",
+     "title_en": "Enjie: Energy storage may offer the greatest room for future growth; the company is very cautious about capacity expansion.",
+     "body_en": "\"The company's sales increased by more than 40% year-on-year in the first three quarters of this year, and orders are expected to continue to grow at a high rate next year.\"Recently, Li Xiaoming, Chairman and Founder of Enjie Technology Co., Ltd., a leader in the lithium-ion battery industry, stated in interviews with media outlets such as the China Times that the greatest potential for future growth may lie in energy storage. In the first three quarters of 2026, Enjie Co., Ltd. achieved revenue of RMB 14.226 billion, up 49.07% year-on-year; net profit attributable to shareholders was RMB 1.794 billion, swinging to a profit from a loss a year earlier. A company official told reporters that the recovery in profitability is not due to price elasticity alone, but rather to a combination of three factors: volume, price, and product mix.",
+     "id": "wscn-3221234"
+    },
+    {
+     "ts": 1798166537,
+     "source": "华尔街见闻",
+     "title_zh": "报道：台积电先进制程产能利用率飙至97%，计划2027年提价5%-10%",
+     "body_zh": "据DigiTimes 24日报道，AI加速器和旗舰移动设备客户已预订了台积电2nm和3nm产线至2027年的产能，推动公司整体产能利用率达到97%。面对供不应求的局面，台积电将在2027年对先进制程涨价5%至10%，而高性能计算订单若超出承诺产能，将在基准涨幅之上面临更高附加费。",
+     "url": "https://wallstreetcn.com/livenews/3220681",
+     "category": "hk_market",
+     "category_zh": "港股",
+     "category_en": "HK Markets",
+     "time": "10:42",
+     "title_en": "Report: TSMC's advanced process capacity utilization soars to 97%, with plans to raise prices by 5%-10% in 2027.",
+     "body_en": "According to a DigiTimes report on the 24th, AI accelerator and flagship mobile device customers have reserved TSMC's 2nm and 3nm production line capacity until 2027, pushing the company's overall capacity utilization rate to 97%. Faced with a situation of supply falling short of demand, TSMC will raise prices for advanced processes by 5% to 10% in 2027. If orders for high-performance computing exceed the promised capacity, they will face even higher surcharges on top of the baseline price increase.",
+     "id": "wscn-3220681"
+    },
+    {
+     "ts": 1798332245,
+     "source": "华尔街见闻",
+     "title_zh": "高盛：今年存储芯片价格暴涨300%，明年电脑价格再涨10%",
+     "body_zh": "美国知名投行高盛最新发布报告说，今年强劲的市场需求推动全球存储芯片价格上涨约300%，到2028年，芯片价格将迎来周期性下跌，对通胀的影响也将减弱。这份报告由高盛首席美国经济学家大卫·梅里克团队撰写。梅里克团队指出，受人工智能数据中心的爆发式需求推动，今年全球存储芯片价格涨幅达到约300%。涨价潮还持续向消费电子终端传导，受存储成本飙升推动，预计到2027年底，电脑和智能手机价格仍将分别上涨10%和5%。（央视财经）",
+     "url": "https://wallstreetcn.com/livenews/3221278",
+     "category": "macro",
+     "category_zh": "宏观",
+     "category_en": "Macro",
+     "time": "08:44",
+     "title_en": "Goldman Sachs: Memory chip prices have surged by 300% this year, and computer prices will rise by another 10% next year.",
+     "body_en": "According to a recent report released by the renowned U.S. investment bank Goldman Sachs, strong market demand this year has driven global memory chip prices up by approximately 300%. By 2028, chip prices are expected to experience a cyclical decline, and their impact on inflation will also diminish. This report was authored by the team led by David Mericle, Goldman Sachs' Chief U.S. Economist. Merrick's team pointed out that global memory chip prices have risen by about 300% this year, driven by explosive demand from AI data centers. The wave of price increases continues to spread to consumer electronics devices. Driven by soaring storage costs, computer and smartphone prices are expected to rise by 10% and 5%, respectively, by the end of 2027. (CCTV Finance).",
+     "id": "wscn-3221278"
+    },
+    {
+     "ts": 1798337160,
+     "source": "华尔街见闻",
+     "title_zh": "中证协最新报告建议：完善央行工具配套，支持平准基金稳市能力",
+     "body_zh": "中证协最新一期的内部刊物《传导》发布了《平准基金与央行协同稳市机制研究》。文章由中证协首席经济学家（发展战略）专业委员会供稿。文章披露了国家队一段时间的持仓情况，截至2025年底，国家队ETF持仓合计约1.53万亿元，直接持股前十大合计约3.95万亿元，央行支持资本市场的两项创新工具总额度8000亿元。",
+     "url": "https://wallstreetcn.com/livenews/3221291",
+     "category": "macro",
+     "category_zh": "宏观",
+     "category_en": "Macro",
+     "time": "10:06",
+     "title_en": "The latest report from the Securities Association of China (SAC) recommends improving the PBOC's toolkit to support the stabilization fund's ability to stabilize the market.",
+     "body_en": "The latest issue of the Securities Association of China's internal publication, \"Conduction,\" released a \"Study on the Stabilization Mechanism of the Stabilization Fund and the PBOC.\" The article was contributed by the SAC's Chief Economist (Development Strategy) Professional Committee. The article disclosed the holdings of the national team over a period of time. As of the end of 2025, the national team's total ETF holdings amounted to approximately RMB 1.53 trillion, with the top ten direct equity holdings totaling around RMB 3.95 trillion. The PBOC's two innovative tools to support the capital market had a combined quota of RMB 800 billion.",
+     "id": "wscn-3221291"
+    },
+    {
+     "ts": 1798335372,
+     "source": "华尔街见闻",
+     "title_zh": "国家统计局：1—11月份规模以上工业企业利润继续较快增长，电子行业对利润增长带动作用明显",
+     "body_zh": "人工智能快速发展，算力芯片、智能终端、自动化制造以及基础材料等多个环节需求持续释放，带动电子行业利润保持高速增长。1—11月份，电子行业利润同比增长1.0倍，拉动全部规模以上工业企业利润增长10.0个百分点，是规模以上工业企业利润保持较快增长的主要支撑。",
+     "url": "https://wallstreetcn.com/livenews/3221289",
+     "category": "macro",
+     "category_zh": "宏观",
+     "category_en": "Macro",
+     "time": "09:36",
+     "title_en": "National Bureau of Statistics: From January to November, profits of industrial enterprises above designated size continued to grow rapidly, with the electronics industry playing a significant role in driving profit growth.",
+     "body_en": "With the rapid development of artificial intelligence, demand in various sectors such as computing power chips, smart terminals, automated manufacturing, and basic materials continues to grow, driving rapid profit growth in the electronics industry. From January to November, profits in the electronics industry increased by 100% year-on-year, driving a 10.0 percentage point increase in profits for all industrial enterprises above designated size. This was the main driver behind the sustained rapid growth in profits for industrial enterprises above designated size.",
+     "id": "wscn-3221289"
+    },
+    {
+     "ts": 1798286318,
+     "source": "华尔街见闻",
+     "title_zh": "全国首次以整柜形态通过铁路运输储能锂电池",
+     "body_zh": "12月26日，装载海辰储能∞Power 6.25MWh 4小时长时储能系统柜的专列从重庆渝巴物流专用铁路场站启程，驶向福建厦门，再转海运发往海外。海辰储能联合创始人、总裁王鹏程表示，此次试运为储能产品通过铁海联运走向全球拓展了新路径，也将为中欧班列运输锂电池储能柜积累实践经验、提供数据支撑。（澎湃）",
+     "url": "https://wallstreetcn.com/livenews/3221245",
+     "category": "a_share",
+     "category_zh": "A股",
+     "category_en": "A-Shares",
+     "time": "19:58",
+     "title_en": "The first time in the country that energy storage lithium-ion batteries were transported by rail in full containers.",
+     "body_en": "On December 26, a special train carrying Haichen Energy Storage's ∞Power 6.25 MWh 4-hour long-duration energy storage system cabinets departed from Chongqing Yuba Logistics' dedicated railway yard, heading to Xiamen, Fujian, and then being shipped overseas by sea. Wang Pengcheng, co-founder and president of Haichen Energy Storage, stated that this trial run opens up a new pathway for energy storage products to reach global markets through rail-sea intermodal transport. It will also accumulate practical experience and provide data support for the transport of lithium-ion battery energy storage cabinets via the China–Europe Railway Express. (The Paper).",
+     "id": "wscn-3221245"
+    },
+    {
+     "ts": 1798232311,
+     "source": "华尔街见闻",
+     "title_zh": "伊拉克民兵武装称对美军驻科威特基地发动袭击",
+     "body_zh": "当地时间25日，伊拉克民兵武装“伊斯兰抵抗组织”发表声明称，为回应美军近期从科威特境内军事基地针对伊拉克实施的侵略行为，该组织24日对位于科威特的美军基地发动了袭击。科威特外交部当天早些时候表示，24日晚针对科威特境内的无人机袭击由伊拉克境内民兵组织发动，科方予以谴责，并保留自卫权。（央视）",
+     "url": "https://wallstreetcn.com/livenews/3221091",
+     "category": "hk_market",
+     "category_zh": "港股",
+     "category_en": "HK Markets",
+     "time": "04:58",
+     "title_en": "Iraqi militias claim to have attacked a U.S. military base in Kuwait.",
+     "body_en": "On May 25th local time, the Iraqi militia group \"Islamic Resistance\" issued a statement saying that in response to the recent acts of aggression carried out by U.S. forces against Iraq from military bases in Kuwait, the group launched an attack on a U.S. military base in Kuwait on May 24th. Earlier that day, the Kuwaiti Ministry of Foreign Affairs stated that the drone attack on Kuwaiti territory on the night of the 24th was carried out by militia groups based in Iraq. Kuwait condemned the attack and reserved the right to self-defense. (CCTV).",
+     "id": "wscn-3221091"
+    },
+    {
+     "ts": 1798254166,
+     "source": "华尔街见闻",
+     "title_zh": "工信部：综合整治无序非理性竞争，做好光伏、锂电池等的产能调控",
+     "body_zh": "12月25日至26日，全国工业和信息化工作会议在京召开。会议强调，2027年，要加强和改进行业治理。健全规划政策落实机制，增强政策实施效果。综合整治无序非理性竞争，做好光伏、锂电池等的产能调控。围绕培育全国一体化技术市场等改革任务推出一系列政策举措。完善标准体系，实施以国家标准提升引领传统产业优化升级行动和新产业标准化领航工程。推动工信领域全国性行业协会商会规范健康发展。（工信微报）",
+     "url": "https://wallstreetcn.com/livenews/3221155",
+     "category": "bond",
+     "category_zh": "债券",
+     "category_en": "Bonds",
+     "time": "11:02",
+     "title_en": "The MIIT: Comprehensively address disorderly and irrational competition, and effectively regulate production capacity in sectors such as photovoltaics and lithium batteries.",
+     "body_en": "The National Conference on Industry and Information Technology was held in Beijing from December 25 to 26. The conference emphasized that in 2027, industry governance should be strengthened and improved. Improve the mechanism for implementing planning policies and enhance the effectiveness of policy implementation. Comprehensive measures will be taken to address disorderly and irrational competition, and effective control of production capacity in sectors such as photovoltaics and lithium batteries will be implemented. A series of policy measures will be introduced to address reform tasks such as fostering a nationally integrated technology market. Improve the standards system, and implement initiatives to enhance traditional industries through national standards, as well as pilot projects for standardization in emerging industries. Promote the standardized and healthy development of national industry associations and chambers of commerce in the field of industry and information technology. (Ministry of Industry and Information Technology WeChat Account).",
+     "id": "wscn-3221155"
+    },
+    {
+     "ts": 1798276518,
+     "source": "华尔街见闻",
+     "title_zh": "多家中国企业反制Anthropic：声湃、蚂蚁inclusionAI、原点星辉接连出手，限制Claude爬取或使用相关资源",
+     "body_zh": "近日，围绕美国人工智能公司Anthropic旗下Claude的数据获取和模型使用政策，中国科技行业出现一波限制措施。中国播客基础设施平台声湃（WavPub）、蚂蚁集团旗下AI团队inclusionAI，以及国内AI企业原点星辉（StartLux）先后采取行动，分别从内容访问、开源模型授权等方面限制 Anthropic 获取或使用相关资源。",
+     "url": "https://wallstreetcn.com/livenews/3221212",
+     "category": "us_market",
+     "category_zh": "美股",
+     "category_en": "US Markets",
+     "time": "17:15",
+     "title_en": "Several Chinese companies take action against Anthropic: Shengpai, Ant Inclusion AI, and OriginStar have successively taken steps to restrict Claude from crawling or using related resources.",
+     "body_en": "Recently, a wave of restrictive measures has emerged in China's tech industry concerning the data access and model usage policies of Claude, a product of the U.S. artificial intelligence company Anthropic. China's podcast infrastructure platform WavPub, Ant Group's AI team inclusionAI, and domestic AI company StartLux have successively taken action to restrict Anthropic's access to or use of related resources, respectively, in terms of content access and open-source model licensing.",
+     "id": "wscn-3221212"
+    },
+    {
+     "ts": 1798247265,
+     "source": "华尔街见闻",
+     "title_zh": "从展台演示走向实景作业，机器人产业商业化进程提速",
+     "body_zh": "从汽车零部件产线到物流分拣中心，从变电站到连锁药房，越来越多的机器人走上一线工作岗位。几年前，此类场景大多出现在展台和演示视频里，而2026年，它成为中国机器人产业最直观的变化之一。工业和信息化部公布的数据显示，2026年上半年，我国机器人产业规模以上企业营业收入达1655亿元，同比增长24.5%。",
+     "url": "https://wallstreetcn.com/livenews/3221132",
+     "category": "bond",
+     "category_zh": "债券",
+     "category_en": "Bonds",
+     "time": "09:07",
+     "title_en": "From booth demonstrations to real-world operations, the commercialization process of the robotics industry is accelerating.",
+     "body_en": "From automotive parts production lines to logistics sorting centers, and from substations to pharmacy chains, an increasing number of robots are taking on frontline roles. A few years ago, such scenes mostly appeared at exhibition booths and in demonstration videos. By 2026, however, they had become one of the most visible changes in China's robotics industry. Data released by the Ministry of Industry and Information Technology shows that in the first half of 2026, the revenue of enterprises above designated size in China's robotics industry reached 165.5 billion yuan, up 24.5% year-on-year.",
+     "id": "wscn-3221132"
+    },
+    {
+     "ts": 1798246867,
+     "source": "华尔街见闻",
+     "title_zh": "期货及期权品种扩容，全产业链避险网越织越密",
+     "body_zh": "焦煤、焦炭的价格风险多了新解法，葵花籽油、氢氧化锂、瓦楞原纸……接连进入期货市场。2026年，国内期货、期权市场继续上新，年内新增13个品种，上市品种总数达到177个，期权占据新增品种的多数。 在业内人士看来，期货、期权不断扩容，不只是“多几个交易代码”。从原料到成品，一张覆盖全产业链的避险网正越织越密；而要从“有工具可用”到“会用、用好”，仍有不少问题需要解决。（中国证券报）",
+     "url": "https://wallstreetcn.com/livenews/3221123",
+     "category": "commodity",
+     "category_zh": "商品",
+     "category_en": "Commodities",
+     "time": "09:01",
+     "title_en": "Expansion of futures and options products, with an increasingly dense hedging network across the entire industry chain.",
+     "body_en": "There are now new solutions for the price risks of coking coal and coke, and sunflower seed oil, lithium hydroxide, corrugated base paper, and more have successively entered the futures market. In 2026, the domestic futures and options markets continued to expand, with 13 new contracts added during the year, bringing the total number of listed contracts to 177, with options accounting for the majority of the new contracts. In the view of industry insiders, the continuous expansion of futures and options is not just about \"adding a few more trading codes.\" From raw materials to finished products, a hedging network covering the entire industrial chain is becoming increasingly dense. However, to move from \"having tools available\" to \"knowing how to use them effectively,\" there are still many issues that need to be addressed. (China Securities Journal).",
+     "id": "wscn-3221123"
+    },
+    {
+     "ts": 1798255224,
+     "source": "华尔街见闻",
+     "title_zh": "阿里B2B将进一步打通1688和阿里国际站",
+     "body_zh": "阿里巴巴全球B2B总裁张阔宣布，加大1688和阿里国际站协同出海力度，新年将推出1688跨境半托管模式，未来1688聚焦亚太、国际站聚焦欧美，符合准入条件的1688商家可“一店双开”，同时打通两平台商品供给，1688货源可以成为国际站商家代销选品池。 此外，“全球电商AI工作台”Accio启动面向全国100个产业带、10万家工厂的FDE定制计划。（界面）",
+     "url": "https://wallstreetcn.com/livenews/3221159",
+     "category": "us_market",
+     "category_zh": "美股",
+     "category_en": "US Markets",
+     "time": "11:20",
+     "title_en": "Alibaba B2B will further integrate 1688 and Alibaba.com.",
+     "body_en": "Zhang Kuo, President of Alibaba Global B2B, announced that the company will strengthen the collaboration between 1688 and Alibaba International Station for overseas expansion. In the new year, 1688 will launch a cross-border semi-managed model. Going forward, 1688 will focus on the Asia-Pacific region, while Alibaba International Station will focus on Europe and the United States. 1688 merchants who meet the eligibility criteria can operate \"one store on two platforms,\" simultaneously connecting the product supply of both platforms. 1688's product sources can serve as a selection pool for Alibaba International Station merchants to consign. In addition, Accio, the \"Global E-commerce AI Workbench,\" has launched an FDE customization program targeting 100 industrial clusters and 100,000 factories across the country. (Jiemian News).",
+     "id": "wscn-3221159"
+    },
+    {
+     "ts": 1798218073,
+     "source": "华尔街见闻",
+     "title_zh": "国际铜夜盘收涨2.2%，沪铜收涨1.68%，沪铝收跌0.55%，沪锌收跌0.",
+     "body_zh": "国际铜夜盘收涨2.2%，沪铜收涨1.68%，沪铝收跌0.55%，沪锌收跌0.21%，沪铅收跌0.39%，沪镍收跌0.96%，沪锡收跌1.03%。 氧化铝夜盘收涨0.46%，铝合金收跌0.08%。 不锈钢夜盘收跌0.44%。",
+     "url": "https://wallstreetcn.com/livenews/3221069",
+     "category": "commodity",
+     "category_zh": "商品",
+     "category_en": "Commodities",
+     "time": "01:01",
+     "title_en": "International copper closed up 2.2% in the night session, Shanghai copper closed up 1.68%, Shanghai aluminum closed down 0.55%, and Shanghai zinc closed down 0%.",
+     "body_en": "The international copper night session closed up 2.2%, Shanghai Copper closed up 1.68%, Shanghai Aluminum closed down 0.55%, Shanghai Zinc closed down 0.21%, Shanghai Lead closed down 0.39%, Shanghai Nickel closed down 0.96%, and Shanghai Tin closed down 1.03%. The night session for alumina closed up 0.46%, while aluminum alloy closed down 0.08%. Stainless steel night session closed down 0.44%.",
+     "id": "wscn-3221069"
+    },
+    {
+     "ts": 1798288229,
+     "source": "华尔街见闻",
+     "title_zh": "地平线发布新一代旗舰智驾芯片征程7P",
+     "body_zh": "日前，地平线创始人兼CEO余凯在2026地平线技术生态大会上发布面向L4级自动驾驶的新一代旗舰智驾芯片征程7P，首次搭载自研第四代BPU黎曼计算架构与原生CV ISP，引入LPDDR6内存、带宽高达768GB/s，官方称可跑6000亿参数端侧大模型。（爱集微）",
+     "url": "https://wallstreetcn.com/livenews/3221256",
+     "category": "a_share",
+     "category_zh": "A股",
+     "category_en": "A-Shares",
+     "time": "20:30",
+     "title_en": "Horizon Robotics Launches the New Generation Flagship Intelligent Driving Chip, Journey 7P.",
+     "body_en": "Recently, Horizon Robotics founder and CEO Yu Kai unveiled the new-generation flagship intelligent driving chip Journey 7P for L4-level autonomous driving at the 2026 Horizon Robotics Technology Ecosystem Conference. For the first time, it features the self-developed fourth-generation BPU Riemann computing architecture and native CV ISP, introducing LPDDR6 memory with a bandwidth of up to 768 GB/s. According to official statements, it can run large-scale models with 600 billion parameters on the edge side. (Aijiweimai).",
+     "id": "wscn-3221256"
+    },
+    {
+     "ts": 1798284593,
+     "source": "华尔街见闻",
+     "title_zh": "山西省政府与沃尔玛中国举行工作会谈",
+     "body_zh": "12月25日，山西省委副书记、省长卢东亮与沃尔玛中国高级副总裁及沃尔玛商店业态总裁祝骏一行举行工作会谈。卢东亮指出，沃尔玛是全球最大的零售连锁企业，希望共同顺应消费升级趋势，进一步加大在晋投资布局力度，积极拓展零售新业态、服务新模式、消费新场景，在采购供应、仓储物流、跨境电商等领域深化务实合作，推动更多三晋优品、山西好货进入沃尔玛供应链体系，走向更加广阔的海内外市场。（山西日报）",
+     "url": "https://wallstreetcn.com/livenews/3221231",
+     "category": "a_share",
+     "category_zh": "A股",
+     "category_en": "A-Shares",
+     "time": "19:29",
+     "title_en": "Shanxi Provincial Government Holds Working-Level Talks with Walmart China.",
+     "body_en": "On December 25, Lu Dongliang, Deputy Secretary of the CPC Shanxi Provincial Committee and Governor of Shanxi Province, held a working meeting with Zhu Jun, Senior Vice President of Walmart China and President of Walmart Stores. Lu Dongliang pointed out that Walmart is the world's largest retail chain. He expressed the hope that both parties would jointly adapt to the trend of consumer upgrading, further increase investment and strategic presence in Shanxi, actively develop new retail formats, service models, and consumer scenarios, and deepen pragmatic cooperation in areas such as procurement and supply, warehousing and logistics, and cross-border e-commerce. The aim is to facilitate the entry of more high-quality products from Shanxi into Walmart's supply chain system, enabling them to reach broader domestic and international markets. (Shanxi Daily).",
+     "id": "wscn-3221231"
+    },
+    {
+     "ts": 1798277436,
+     "source": "华尔街见闻",
+     "title_zh": "马斯克谈FSD V15.2的Grok语音功能",
+     "body_zh": "现在，你可以对你的特斯拉说话，就像有一位专业司机一样。",
+     "url": "https://wallstreetcn.com/livenews/3221213",
+     "category": "us_market",
+     "category_zh": "美股",
+     "category_en": "US Markets",
+     "time": "17:30",
+     "title_en": "Elon Musk discusses the Grok voice feature of FSD V15.2.",
+     "body_en": "Now you can talk to your Tesla as if you had a professional driver.",
+     "id": "wscn-3221213"
+    },
+    {
+     "ts": 1798274810,
+     "source": "华尔街见闻",
+     "title_zh": "12月25日，上期所及上期能源、郑商所、大商所、中金所、广期所分别发布《关于",
+     "body_zh": "12月25日，上期所及上期能源、郑商所、大商所、中金所、广期所分别发布《关于有价证券作为保证金业务有关事项的通知》。相关通知明确，自2026年12月29日起，标准仓单和国债作为保证金业务的手续费标准调整为0；自2026年12月29日结算时起，国债作为保证金的折扣比率调整为90%，标准仓单维持80%不变。（券商中国）",
+     "url": "https://wallstreetcn.com/livenews/3221209",
+     "category": "commodity",
+     "category_zh": "商品",
+     "category_en": "Commodities",
+     "time": "16:46",
+     "title_en": "On December 25, the Shanghai Futures Exchange (SHFE) and Shanghai Energy Exchange (INE), Zhengzhou Commodity Exchange (ZCE), Dalian Commodity Exchange (DCE), China Financial Futures Exchange (CFFEX), and Guangzhou Futures Exchange (GFE) respectively issued the \"Notice on.",
+     "body_en": "On December 25, the Shanghai Futures Exchange (SHFE) and Shanghai International Energy Exchange (INE), Zhengzhou Commodity Exchange (ZCE), Dalian Commodity Exchange (DCE), China Financial Futures Exchange (CFFEX), and Guangzhou Futures Exchange (GFE) respectively issued the \"Notice on Matters Relating to the Use of Marketable Securities as Margin.\" The relevant notices specify that, from December 29, 2026, the fee rate for standard warehouse receipts and government bonds used as margin will be adjusted to 0. From the settlement on December 29, 2026, the haircut rate for government bonds used as margin will be adjusted to 90%, while the rate for standard warehouse receipts will remain unchanged at 80%. (Securities Times).",
+     "id": "wscn-3221209"
+    }
+   ],
+   "story": {
+    "id": "soros-pound",
+    "name_zh": "乔治·索罗斯",
+    "name_en": "George Soros",
+    "era": "1992 · 伦敦",
+    "title_zh": "一夜之间，与英格兰银行对赌的人",
+    "title_en": "The Night He Bet Against the Bank of England",
+    "body_zh": "一九九二年，英镑被固定汇率锁在偏高的位置。索罗斯判断英国撑不住。九月十六日英国一天加息两次仍挡不住卖盘，当晚英镑暴跌。他的基金净赚约十亿美元，报纸标题写着打垮了英格兰银行。",
+    "body_en": "In nineteen ninety-two, the British pound was locked into a fixed exchange rate that was too high. On September sixteenth, Britain raised rates twice in one day. It was not enough. That evening, the pound crashed. His fund made about one billion dollars.",
+    "lines": [
+     {
+      "k": "narr",
+      "who": "Narrator",
+      "g": "N",
+      "en": "London, September, nineteen ninety-two. Black Wednesday is only hours away.",
+      "zh": "伦敦，1992 年 9 月。距离黑色星期三，只剩几个小时了。"
+     },
+     {
+      "k": "dial",
+      "who": "Trader",
+      "g": "M2",
+      "en": "George, the Bank of England keeps defending the pound. Rates went up again this morning.",
+      "zh": "乔治，英格兰银行还在死守英镑，今天上午又加息了。"
+     },
+     {
+      "k": "dial",
+      "who": "Soros",
+      "g": "M",
+      "en": "A weak economy cannot defend an overvalued currency forever. Increase the position.",
+      "zh": "疲软的经济，守不住高估的货币。继续加仓。"
+     },
+     {
+      "k": "dial",
+      "who": "Trader",
+      "g": "M2",
+      "en": "All of it? This is the Bank of England we are betting against.",
+      "zh": "全部押上？我们赌的对手可是英格兰银行。"
+     },
+     {
+      "k": "dial",
+      "who": "Soros",
+      "g": "M",
+      "en": "When a trade is right, go for the jugular.",
+      "zh": "当一笔交易是对的，就要直取要害。"
+     },
+     {
+      "k": "narr",
+      "who": "Narrator",
+      "g": "N",
+      "en": "That evening Britain gave up, and the pound crashed out of the system. His fund made about one billion dollars. Newspapers said he broke the Bank of England.",
+      "zh": "当晚，英国投降了，英镑暴跌退出汇率机制。他的基金净赚约十亿美元。报纸标题写着：他打垮了英格兰银行。"
+     }
+    ]
+   },
+   "joke": {
+    "id": "einstein-compound",
+    "tag_zh": "传说的第八大奇迹",
+    "tag_en": "The Legendary Eighth Wonder",
+    "title_zh": "爱因斯坦说复利是第八大奇迹？",
+    "title_en": "Did Einstein Call Compounding the Eighth Wonder?",
+    "body_zh": "据说爱因斯坦讲过：复利是世界第八大奇迹，懂的人赚它，不懂的人付它。这句话他大概率没说过，却成了金融圈流传最广的名言。真假不重要，道理是真的：时间+利率，是普通人和财富之间最诚实的一条路。反过来也一样，利滚利的债，也会按同样的数学惩罚不守纪律的人。",
+    "body_en": "People say Einstein once called compound interest the eighth wonder of the world. Those who understand it earn it. Those who do not, pay it. He probably never said it. But the quote refuses to die, because the math is real. Time, plus a steady rate, is the most honest road to wealth for ordinary people. And the road works both ways. Debt compounds too, with the same mathematics, punishing those who break their rules."
+   },
+   "story_audio": {
+    "file": "story.mp3",
+    "segments": [
+     {
+      "start": 0.25,
+      "dur": 7.921,
+      "k": "narr",
+      "who": "Narrator",
+      "g": "N"
+     },
+     {
+      "start": 8.721,
+      "dur": 6.132,
+      "k": "dial",
+      "who": "Trader",
+      "g": "M2"
+     },
+     {
+      "start": 15.403,
+      "dur": 5.549,
+      "k": "dial",
+      "who": "Soros",
+      "g": "M"
+     },
+     {
+      "start": 21.503,
+      "dur": 4.76,
+      "k": "dial",
+      "who": "Trader",
+      "g": "M2"
+     },
+     {
+      "start": 26.813,
+      "dur": 2.781,
+      "k": "dial",
+      "who": "Soros",
+      "g": "M"
+     },
+     {
+      "start": 30.143,
+      "dur": 12.662,
+      "k": "narr",
+      "who": "Narrator",
+      "g": "N"
+     }
+    ]
+   },
+   "audio_ready": true,
+   "voice_plan": "intro-michael+items-michael-heart-alt-v2",
+   "audio_hashes": {
+    "intro.mp3": "1806b43809f8",
+    "item-00.mp3": "b96c74a0f685",
+    "item-01.mp3": "363160d394fd",
+    "item-02.mp3": "03bb3327f7fa",
+    "item-03.mp3": "77e25ef98291",
+    "item-04.mp3": "b3bad41e97cf",
+    "item-05.mp3": "c7e58bcff18f",
+    "item-06.mp3": "4ff9be37e2ea",
+    "item-07.mp3": "f294a891ab3c",
+    "item-08.mp3": "1b4f8e42fa7a",
+    "item-09.mp3": "2e191d0fb8fd",
+    "item-10.mp3": "27431b72c309",
+    "item-11.mp3": "a365d8efea1f",
+    "item-12.mp3": "a90349e57320",
+    "item-13.mp3": "b0c04400ef91",
+    "item-14.mp3": "53f4e3e405cb",
+    "item-15.mp3": "c2b565ba59a5",
+    "item-16.mp3": "b070e1943384",
+    "item-17.mp3": "935501674d9e",
+    "story.mp3": "3bbf1923bf61",
+    "joke.mp3": "4fcd6996e863"
+   },
+   "story_plan": "storycast-v1(N-fable,M-adam,M2-michael,F-bella,F2-nicole,F3-heart)",
+   "broadcast": {
+    "file": "broadcast.mp3",
+    "segments": [
+     {
+      "file": "intro.mp3",
+      "start": 0.0,
+      "dur": 8.566
+     },
+     {
+      "file": "item-00.mp3",
+      "start": 9.466,
+      "dur": 39.462
+     },
+     {
+      "file": "item-01.mp3",
+      "start": 49.828,
+      "dur": 70.87
+     },
+     {
+      "file": "item-02.mp3",
+      "start": 121.598,
+      "dur": 56.992
+     },
+     {
+      "file": "item-03.mp3",
+      "start": 179.49,
+      "dur": 68.933
+     },
+     {
+      "file": "item-04.mp3",
+      "start": 249.323,
+      "dur": 65.564
+     },
+     {
+      "file": "item-05.mp3",
+      "start": 315.787,
+      "dur": 53.727
+     },
+     {
+      "file": "item-06.mp3",
+      "start": 370.413,
+      "dur": 61.037
+     },
+     {
+      "file": "item-07.mp3",
+      "start": 432.351,
+      "dur": 43.069
+     },
+     {
+      "file": "item-08.mp3",
+      "start": 476.319,
+      "dur": 89.893
+     },
+     {
+      "file": "item-09.mp3",
+      "start": 567.113,
+      "dur": 48.201
+     },
+     {
+      "file": "item-10.mp3",
+      "start": 616.214,
+      "dur": 58.202
+     },
+     {
+      "file": "item-11.mp3",
+      "start": 675.316,
+      "dur": 62.447
+     },
+     {
+      "file": "item-12.mp3",
+      "start": 738.663,
+      "dur": 84.146
+     },
+     {
+      "file": "item-13.mp3",
+      "start": 823.709,
+      "dur": 52.724
+     },
+     {
+      "file": "item-14.mp3",
+      "start": 877.333,
+      "dur": 54.773
+     },
+     {
+      "file": "item-15.mp3",
+      "start": 933.006,
+      "dur": 61.713
+     },
+     {
+      "file": "item-16.mp3",
+      "start": 995.619,
+      "dur": 10.548
+     },
+     {
+      "file": "item-17.mp3",
+      "start": 1007.067,
+      "dur": 79.095
+     }
+    ]
+   }
+  },
   {
    "date": "2026-12-26",
    "weekday_en": "Saturday",
@@ -3326,562 +3882,6 @@
       "file": "item-17.mp3",
       "start": 843.383,
       "dur": 11.267
-     }
-    ]
-   }
-  },
-  {
-   "date": "2026-12-20",
-   "weekday_en": "Sunday",
-   "weekday_zh": "周日",
-   "generated_at": "2026-12-20 09:33",
-   "lead_en": "",
-   "lead_zh": "",
-   "indices": [
-    {
-     "name_zh": "上证指数",
-     "name_en": "SSE Composite",
-     "market": "CN",
-     "value": 3619.74,
-     "chg_pct": 0.1
-    },
-    {
-     "name_zh": "深证成指",
-     "name_en": "SZSE Component",
-     "market": "CN",
-     "value": 10722.55,
-     "chg_pct": -0.84
-    },
-    {
-     "name_zh": "创业板指",
-     "name_en": "ChiNext",
-     "market": "CN",
-     "value": 2338.39,
-     "chg_pct": -1.19
-    },
-    {
-     "name_zh": "科创50",
-     "name_en": "STAR 50",
-     "market": "CN",
-     "value": 1343.9,
-     "chg_pct": 0.28
-    },
-    {
-     "name_zh": "恒生指数",
-     "name_en": "Hang Seng",
-     "market": "HK",
-     "value": 22006.64,
-     "chg_pct": 0.61
-    },
-    {
-     "name_zh": "道琼斯",
-     "name_en": "Dow Jones",
-     "market": "US",
-     "value": 49574.63,
-     "chg_pct": 1.23
-    },
-    {
-     "name_zh": "纳斯达克",
-     "name_en": "Nasdaq",
-     "market": "US",
-     "value": 24888.18,
-     "chg_pct": 1.92
-    },
-    {
-     "name_zh": "标普500",
-     "name_en": "S&P 500",
-     "market": "US",
-     "value": 7301.33,
-     "chg_pct": 1.46
-    }
-   ],
-   "items": [
-    {
-     "ts": 1797602421,
-     "source": "华尔街见闻",
-     "title_zh": "周五美股盘前你需要了解的全球要闻",
-     "body_zh": "国常会：研究预算管理制度改革有关工作，部署防灾减灾救灾和安全生产工作。 中国证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件。 证监会：积极助力稳就业、稳企业、稳市场、稳预期。 据澎湃，中美正拟议在中国提炼美国原油协议？外交部：互利合作符合两国共同利益。 美国纽约联储主席威廉姆斯：需求走强意味着利率将有所上升，人工智能将提高生产率和中性利率。",
-     "url": "https://wallstreetcn.com/livenews/3217694",
-     "category": "hk_market",
-     "category_zh": "港股",
-     "category_en": "HK Markets",
-     "time": "22:00",
-     "title_en": "What you need to know about global news in U.S. premarket trading on Friday.",
-     "body_en": "State Council Executive Meeting: Discussed work related to the reform of the budget management system and made arrangements for disaster prevention, mitigation, relief, and workplace safety. China's CSRC has taken stringent measures to investigate and punish major violations by Zhonghao Xinying, Tianpu Group, and related entities. CSRC: Actively supporting the stabilization of employment, enterprises, markets, and expectations. According to The Paper, are China and the United States proposing an agreement to refine U.S. crude oil in China? Ministry of Foreign Affairs: Mutually beneficial cooperation serves the common interests of both countries. John Williams, President of the Federal Reserve Bank of New York: Stronger demand means interest rates will rise, and artificial intelligence will boost productivity and the neutral interest rate.",
-     "id": "wscn-3217694"
-    },
-    {
-     "ts": 1797685682,
-     "source": "华尔街见闻",
-     "title_zh": "王毅发布中方支持世界人工智能合作组织发展务实举措",
-     "body_zh": "据外交部网站，12月19日，中共中央政治局委员、外交部长王毅在上海出席世界人工智能合作组织理事会全体会议时表示，作为东道国，中国政府将为合作组织开展工作提供全力支持。 一是协助成员国就人工智能发展战略、政策法规等开展经验交流。 二是支持成员国部署、训练主权大模型，建设高质量语料库，共建人工智能开源生态。 三是为成员国人工智能发展提供融资和援助。 四是优先向成员国提供人工智能专题研修培训名额。",
-     "url": "https://wallstreetcn.com/livenews/3218003",
-     "category": "macro",
-     "category_zh": "宏观",
-     "category_en": "Macro",
-     "time": "21:08",
-     "title_en": "Wang Yi Announces China's Practical Measures to Support the Development of the World Artificial Intelligence Organization.",
-     "body_en": "According to the website of the Ministry of Foreign Affairs, on December 19, Wang Yi, member of the Political Bureau of the CPC Central Committee and Minister of Foreign Affairs, stated at the plenary meeting of the Council of the World Artificial Intelligence Organization in Shanghai that, as the host country, the Chinese government will provide full support for the work of the organization. First, it will assist member states in exchanging experiences on AI development strategies, policies, and regulations. Secondly, it will support member states in deploying and training sovereign large models, building high-quality language corpora, and jointly developing an open-source AI ecosystem. Third, it will provide financing and assistance for the development of artificial intelligence in member states. Fourth, it will prioritize providing member states with places in specialized AI training programs.",
-     "id": "wscn-3218003"
-    },
-    {
-     "ts": 1797684741,
-     "source": "华尔街见闻",
-     "title_zh": "世界人工智能合作组织正式投入实体化运行，王毅：要让安全可控成为压舱石",
-     "body_zh": "中共中央政治局委员、外交部长王毅19日在上海出席世界人工智能合作组织理事会全体会议并致辞。 王毅说，各国应当以团结合作姿态拥抱人工智能带来的重大机遇，应对人工智能伴生的各种风险。中方始终认为人工智能应当以人为本、向上向善、普惠包容、安全可靠。世界人工智能合作组织是人工智能领域建立的首个政府间国际组织，是中方推动共商共建共享全球治理的重大举措，也是响应全球南方呼声、弥合智能鸿沟的实际行动。",
-     "url": "https://wallstreetcn.com/livenews/3217999",
-     "category": "us_market",
-     "category_zh": "美股",
-     "category_en": "US Markets",
-     "time": "20:52",
-     "title_en": "The World Artificial Intelligence Organization has officially begun its physical operations. Wang Yi: Safety and controllability must serve as the cornerstone.",
-     "body_en": "On September 19, Wang Yi, Member of the Political Bureau of the CPC Central Committee and Minister of Foreign Affairs, attended the plenary meeting of the Council of the World Artificial Intelligence Cooperation Organization in Shanghai and delivered a speech. Wang Yi stated that countries should embrace the significant opportunities presented by artificial intelligence with a spirit of solidarity and cooperation, and address the various risks associated with it. China has always believed that artificial intelligence should be people-oriented, promote positive development, be universally beneficial and inclusive, and be safe and reliable. The World Artificial Intelligence Organization is the first intergovernmental international organization established in the field of artificial intelligence. It is a major initiative by China to promote global governance through consultation, joint construction, and shared benefits. It is also a practical step in responding to the call from the Global South and bridging the AI divide.",
-     "id": "wscn-3217999"
-    },
-    {
-     "ts": 1797590677,
-     "source": "华尔街见闻",
-     "title_zh": "中国证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件",
-     "body_zh": "今年以来，中国证监会对上市公司天普股份及收购人中昊芯英等相关主体在上市公司控制权变更交易中严重违反证券法规的行为立案调查。经查，相关主体涉嫌财务造假、未按规定披露重大事项和内幕交易。一是收购人中昊芯英涉嫌严重虚增收入和利润，在收购报告书中披露的信息严重不实，不具备收购人资格。二是天普股份及中昊芯英等相关各方未如实披露控制权变更后上市公司原有资产、业务和人员的重要安排，信息披露存在重大遗漏。",
-     "url": "https://wallstreetcn.com/livenews/3217569",
-     "category": "bond",
-     "category_zh": "债券",
-     "category_en": "Bonds",
-     "time": "18:44",
-     "title_en": "China: The CSRC Strictly Investigates and Handles Major Violations by Zhonghaoxinying, Tianpu Shares, and Related Entities.",
-     "body_en": "Since the beginning of this year, the CSRC in China has opened an investigation into serious violations of securities regulations by listed company Tianpu Co., Ltd. and its acquirer, Zhonghaoxin Ying, and other related parties in a transaction involving a change in control of the listed company. Upon investigation, the relevant parties were found to be suspected of financial fraud, failure to disclose material matters as required, and insider trading. First, the acquirer, Zhonghao Xinying, is suspected of seriously inflating revenue and profits, and the information disclosed in the acquisition report is seriously false, making it ineligible to be an acquirer. Secondly, relevant parties such as Tianpu Co., Ltd. and Zhonghao Xinying failed to truthfully disclose important arrangements regarding the listed company's original assets, business, and personnel following the change in control, resulting in significant omissions in information disclosure.",
-     "id": "wscn-3217569"
-    },
-    {
-     "ts": 1797712778,
-     "source": "新浪财经",
-     "title_zh": "AI热潮是暂歇还是幻灭？4.5万亿美元市值蒸发引发华尔街激辩",
-     "body_zh": "华尔街将铭记2026年，因为这一年人工智能（AI）交易热潮出现了裂痕，至少暂时如此。 从对数万亿美元支出的担忧，到对建设数据中心的顾虑，再到英伟达的混乱...",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-20/doc-inketkex9928357.shtml",
-     "category": "macro",
-     "category_zh": "宏观",
-     "category_en": "Macro",
-     "time": "04:39",
-     "title_en": "Is the AI boom a temporary pause or a disillusionment? The evaporation of $4.5 trillion in market value has sparked heated debate on Wall Street.",
-     "body_en": "Wall Street will remember 2026 as the year when the artificial intelligence (AI) trading boom hit a snag, at least temporarily. From concerns about trillions of dollars in spending, to worries about building data centers, to the turmoil at Nvidia...",
-     "id": "sina-comos:nketkex9928357"
-    },
-    {
-     "ts": 1797608084,
-     "source": "华尔街见闻",
-     "title_zh": "高盛卡普兰：AI红利兑现前，美联储必须先解决通胀",
-     "body_zh": "高盛集团副董事长、前达拉斯联邦储备银行主席罗伯特·卡普兰表示，美联储当前必须将抗击通胀置于优先位置，因为人工智能带来的生产率红利尚未兑现。美联储正面临一系列压力的叠加，包括石油和柴油供应冲击、AI资本支出热潮以及美国国防支出的增加。“如果我是美联储官员，而且我认为他们也是这么说的，我的职责是，‘我无法改变供应冲击，但我可以通过抑制需求来减缓失血’，我认为这就是他们目前的想法。”（彭博电视）",
-     "url": "https://wallstreetcn.com/livenews/3217740",
-     "category": "hk_market",
-     "category_zh": "港股",
-     "category_en": "HK Markets",
-     "time": "23:34",
-     "title_en": "Goldman Sachs' Kaplan: The Federal Reserve must address inflation before AI dividends can be realized.",
-     "body_en": "Robert Kaplan, Vice Chairman of Goldman Sachs Group and former President of the Federal Reserve Bank of Dallas, stated that the Federal Reserve must currently prioritize combating inflation, as the productivity gains from artificial intelligence have not yet materialized. The Federal Reserve is facing a confluence of pressures, including supply shocks in oil and diesel, a surge in AI capital expenditures, and an increase in U.S. defense spending. \"If I were a Federal Reserve official, and I think that's what they're saying, my job would be, 'I can't change the supply shock, but I can slow the bleeding by suppressing demand.' I think that's what they're thinking right now.\"(Bloomberg Television).",
-     "id": "wscn-3217740"
-    },
-    {
-     "ts": 1797683388,
-     "source": "华尔街见闻",
-     "title_zh": "报道：黄仁勋曾就AI芯片出口管制施压拜登政府",
-     "body_zh": "据知情人士透露，美国前总统拜登执政时期，英伟达执行长黄仁勋就已强烈反对实施芯片出口管制，并在与华府官员讨论相关国安疑虑时展现相当强硬的态度。（纽约时报）",
-     "url": "https://wallstreetcn.com/livenews/3217995",
-     "category": "us_market",
-     "category_zh": "美股",
-     "category_en": "US Markets",
-     "time": "20:29",
-     "title_en": "Report: Jensen Huang pressured the Biden administration over AI chip export controls.",
-     "body_en": "According to sources, during the administration of former U.S. President Biden, Nvidia CEO Jensen Huang strongly opposed the implementation of chip export controls and took a notably tough stance when discussing related national security concerns with Washington officials. (The New York Times).",
-     "id": "wscn-3217995"
-    },
-    {
-     "ts": 1797684844,
-     "source": "华尔街见闻",
-     "title_zh": "全国首个人工智能产业科协在杭州成立，首批成员单位47家",
-     "body_zh": "12月19日，全国首个产业科协——人工智能产业科协在杭州成立，首批成员单位有47家，覆盖算力与芯片、基础大模型与平台、机器视觉与语音、行业应用、具身智能与自动驾驶等领域。（中国新闻网）",
-     "url": "https://wallstreetcn.com/livenews/3218000",
-     "category": "a_share",
-     "category_zh": "A股",
-     "category_en": "A-Shares",
-     "time": "20:54",
-     "title_en": "The nation's first Artificial Intelligence Industry Association for Science and Technology was established in Hangzhou, with 47 initial member organizations.",
-     "body_en": "On December 19, the nation's first industry-focused science and technology association — the Artificial Intelligence Industry Science and Technology Association — was established in Hangzhou. The initial group of 47 member organizations covers areas such as computing power and chips, foundational large models and platforms, machine vision and speech, industry applications, embodied intelligence, and autonomous driving. (China News Network).",
-     "id": "wscn-3218000"
-    },
-    {
-     "ts": 1797684031,
-     "source": "华尔街见闻",
-     "title_zh": "人工智能产业科协在杭州成立",
-     "body_zh": "12月19日，人工智能产业科协首批成员单位有47家，覆盖算力与芯片、基础大模型与平台、机器视觉与语音、行业应用、具身智能与自动驾驶等领域。第一届理事会由17家单位组成，覆盖“算力—模型—应用—研究—资本”全产业链条，聘请潘云鹤、陈纯、陈十一三位院士担任顾问；阿里云智能集团资深副总裁李津当选理事长。（中新网）",
-     "url": "https://wallstreetcn.com/livenews/3217997",
-     "category": "a_share",
-     "category_zh": "A股",
-     "category_en": "A-Shares",
-     "time": "20:40",
-     "title_en": "The Artificial Intelligence Industry Science and Technology Association is established in Hangzhou.",
-     "body_en": "On December 19, the first group of member organizations of the Artificial Intelligence Industry Association of Science and Technology comprised 47 entities, covering areas such as computing power and chips, foundational large models and platforms, machine vision and speech, industry applications, embodied intelligence, and autonomous driving. The first Board of Directors is composed of 17 organizations, covering the entire industry chain of \"computing power – models – applications – research – capital.\" Three academicians, Pan Yunhe, Chen Chun, and Chen Shiyi, have been appointed as advisors. Li Jin, Senior Vice President of Alibaba Cloud Intelligence Group, was elected as the Chairman of the Board. (China News Service).",
-     "id": "wscn-3217997"
-    },
-    {
-     "ts": 1797658424,
-     "source": "华尔街见闻",
-     "title_zh": "纳斯达克100指数年度调整下周一生效：Anthropic、通用汽车等5家公司获纳入",
-     "body_zh": "纳斯达克公布纳斯达克100指数年度重组结果，Anthropic、通用汽车、希尔顿、金佰利和Medline将被纳入指数，Alnylam Pharmaceuticals、CoreWeave、DexCom、Microchip Technology和Old Dominion Freight Line将被剔除。调整将于2026年12月21日（周一）开盘前生效。纳斯达克表示，Anthropic此次纳入依据指数快速纳入规则实施。",
-     "url": "https://wallstreetcn.com/livenews/3217967",
-     "category": "us_market",
-     "category_zh": "美股",
-     "category_en": "US Markets",
-     "time": "13:33",
-     "title_en": "Nasdaq 100 Index annual rebalancing takes effect next Monday: Anthropic, General Motors, and three other companies are added.",
-     "body_en": "Nasdaq has announced the results of the annual reshuffle of the Nasdaq 100 Index. Anthropic, General Motors, Hilton, Kimberly-Clark, and Medline will be added to the index, while Alnylam Pharmaceuticals, CoreWeave, DexCom, Microchip Technology, and Old Dominion Freight Line will be removed. The adjustments will take effect on Monday, December 21, 2026, in premarket trading. Nasdaq stated that Anthropic's inclusion was implemented in accordance with the index's fast-track inclusion rules.",
-     "id": "wscn-3217967"
-    },
-    {
-     "ts": 1797681881,
-     "source": "新浪财经",
-     "title_zh": "护盘ST华谊 华人文化拟亿元增持",
-     "body_zh": "新浪财经讯 12月19日晚间消息，12月18日，ST华谊发布《关于华人文化增持公司股份计划的公告》。根据公告，华人文化有限责任公司（以下简称“华人文化”）计划自公告披露之日...",
-     "url": "https://finance.sina.com.cn/china/gncj/2026-12-19/doc-inkespau4128095.shtml",
-     "category": "macro",
-     "category_zh": "宏观",
-     "category_en": "Macro",
-     "time": "20:04",
-     "title_en": "To support the share price of ST Huayi, Huanhua Culture plans to increase its stake by hundreds of millions of yuan.",
-     "body_en": "Sina Finance News reported on the evening of December 19 that on December 18, ST Huayi issued the \"Announcement on Huanhua Media's Plan to Increase Its Holdings of the Company's Shares.\" According to the announcement, CMC Inc. (hereinafter referred to as \"CMC\") plans to... from the date of disclosure of the announcement.",
-     "id": "sina-comos:nkespau4128095"
-    },
-    {
-     "ts": 1797729468,
-     "source": "华尔街见闻",
-     "title_zh": "智利勒令英美资源集团旗下铜矿停产10天，加剧全球铜供应担忧",
-     "body_zh": "英美资源集团旗下位于智利的Los Bronces铜矿在接连发生泄漏事故、导致首都圣地亚哥饮用水受到污染后，被勒令停产10天。全球最大铜生产国智利已经接连遭遇生产受挫，该国环境监管机构此次下达的停产令进一步加剧了市场对全球铜供应的担忧。",
-     "url": "https://wallstreetcn.com/livenews/3218031",
-     "category": "macro",
-     "category_zh": "宏观",
-     "category_en": "Macro",
-     "time": "09:17",
-     "title_en": "Chile orders Anglo American's copper mine to halt production for 10 days, exacerbating global copper supply concerns.",
-     "body_en": "Anglo American's Los Bronces copper mine in Chile has been ordered to shut down for 10 days following a series of leaks that contaminated the drinking water supply in the capital, Santiago. Chile, the world's largest copper producer, has suffered a series of production setbacks. The recent shutdown order issued by the country's environmental regulator has further heightened market concerns about global copper supply.",
-     "id": "wscn-3218031"
-    },
-    {
-     "ts": 1797631258,
-     "source": "华尔街见闻",
-     "title_zh": "国际金价周五跌约1%，本周累跌约2%",
-     "body_zh": "周五（12月18日）纽约尾盘，现货黄金跌0.97%，报3657.35美元/盎司，本周累计下跌1.99%，12月14日亚太盘初转跌，之后维持下跌状态，12月17日北京时间00:30曾跌至3613.67美元。 COMEX黄金期货累跌1.89%，报3673.10美元/盎司，12月14-17日呈现出W形走势，18日回撤。 现货白银跌1.23%，报42.8820美元/盎司，本周累跌2.14%。",
-     "url": "https://wallstreetcn.com/livenews/3217863",
-     "category": "commodity",
-     "category_zh": "商品",
-     "category_en": "Commodities",
-     "time": "06:00",
-     "title_en": "International gold prices fell by about 1% on Friday, with a cumulative decline of about 2% this week.",
-     "body_en": "At the close of trading in New York on Friday (December 18), spot gold fell by 0.97% to $3,657.35/oz, down 1.99% for the week. It turned lower at the start of the Asia-Pacific session on December 14 and remained in a downward trend thereafter, dropping to $3,613.67 at 00:30 Beijing time on December 17. COMEX gold futures fell by 1.89% to $3,673.10/oz, showing a W-shaped trend from December 14–17 and retreating on the 18th. Spot silver fell by 1.23% to $42.8820/oz, with a cumulative decline of 2.14% for the week.",
-     "id": "wscn-3217863"
-    },
-    {
-     "ts": 1797681089,
-     "source": "华尔街见闻",
-     "title_zh": "北京人形机器人创新中心推出共生计划，五年拟投入30亿生态资源",
-     "body_zh": "在2026北京人形全球生态伙伴暨品牌焕新发布会上，北京人形机器人创新中心总经理熊友军发布共生计划与冠军之约马拉松联队招募计划。共生计划未来五年将投入30亿元生态资源，覆盖产业、学术、开发者、标准四大圈层，配套千台本体学术共创、十万GPU小时算力扶持、场景悬赏、亿元标杆项目扶持等举措；同时面向全球企业、高校、开发者招募联合战队，依托人形机器人马拉松赛事打磨运动控制、感知、动态平衡技术。",
-     "url": "https://wallstreetcn.com/livenews/3217983",
-     "category": "a_share",
-     "category_zh": "A股",
-     "category_en": "A-Shares",
-     "time": "19:51",
-     "title_en": "Beijing Humanoid Robot Innovation Center Launches Symbiosis Program, Plans to Invest 3 Billion in Ecosystem Resources Over Five Years.",
-     "body_en": "At the 2026 Beijing Humanoid Global Ecosystem Partners and Brand Refresh Conference, Xiong Youjun, General Manager of the Beijing Humanoid Robot Innovation Center, announced the Symbiosis Program and the recruitment plan for the Champions' Rendezvous Marathon Team. Over the next five years, the Symbiosis Initiative will invest RMB 3 billion in ecosystem resources, covering four key sectors: industry, academia, developers, and standards. This will include initiatives such as academic co-creation involving thousands of humanoid robots, 100,000 GPU hours of computational power support, scenario-based rewards, and RMB 100 million in support for benchmark projects. Concurrently, the initiative will recruit joint teams from global companies, universities, and developers to refine motion control, perception, and dynamic balance technologies through humanoid robot marathon competitions.",
-     "id": "wscn-3217983"
-    },
-    {
-     "ts": 1797604264,
-     "source": "华尔街见闻",
-     "title_zh": "美股开盘：纳斯达克100指数跌0.3%，半导体指数跌1.7%",
-     "body_zh": "美股盘初，美光科技跌7%，闪迪跌7.4%，SK海力士ADR跌5.4%，英伟达跌0.6%。 莫德纳涨1%。",
-     "url": "https://wallstreetcn.com/livenews/3217707",
-     "category": "bond",
-     "category_zh": "债券",
-     "category_en": "Bonds",
-     "time": "22:31",
-     "title_en": "U.S. Stocks Open: Nasdaq 100 Index Falls 0.3%, Semiconductor Index Drops 1.7%.",
-     "body_en": "At the start of U.S. trading, Micron Technology fell by 7%, SanDisk fell by 7.4%, SK Hynix ADR fell by 5.4%, and Nvidia fell by 0.6%. Moderna rose by 1%.",
-     "id": "wscn-3217707"
-    },
-    {
-     "ts": 1797687653,
-     "source": "华尔街见闻",
-     "title_zh": "车载光正在从高端尝鲜走向大众普及",
-     "body_zh": "在日前举行的2026第四届智能车载光峰会上，与会人士普遍认为，。 车载光是利用光学技术为汽车提供照明、显示、感知和交互功能的综合解决方案‌，核心包括AR-HUD（增强现实抬头显示）、智能车灯和光场屏三大方向。华为智能车载光领域创建于2021年，并分别于2021年、2022年和2023年发布了AR-HUD、智能车灯模组、光场屏三款智能车载光产品。",
-     "url": "https://wallstreetcn.com/livenews/3218010",
-     "category": "a_share",
-     "category_zh": "A股",
-     "category_en": "A-Shares",
-     "time": "21:40",
-     "title_en": "In-vehicle lighting is moving from being a high-end novelty to becoming mainstream.",
-     "body_en": "At the recently held 4th Smart Automotive Lighting Summit 2026, participants generally agreed that. In-vehicle optics is a comprehensive solution that uses optical technology to provide lighting, display, sensing, and interaction functions for vehicles‌. Its core comprises three main areas: AR-HUD (Augmented Reality Head-Up Display), smart vehicle lighting, and light field displays. Huawei's smart automotive lighting division was established in 2021, and it launched three smart automotive lighting products – AR-HUD, smart automotive lighting modules, and light field displays – in 2021, 2022, and 2023, respectively.",
-     "id": "wscn-3218010"
-    },
-    {
-     "ts": 1797640502,
-     "source": "华尔街见闻",
-     "title_zh": "电池级碳酸锂价格迎阶段性修复",
-     "body_zh": "临近年末，电池级碳酸锂价格迎来一轮阶段性修复行情。据生意社数据，进入12月份，电池级碳酸锂价格先在低位震荡磨底，12月11日后逐步回升。截至12月18日，电池级碳酸锂基准价为9.15万元/吨，较12月初的8.55万元/吨上涨0.6万元/吨，涨幅约为7.02%。",
-     "url": "https://wallstreetcn.com/livenews/3217892",
-     "category": "commodity",
-     "category_zh": "商品",
-     "category_en": "Commodities",
-     "time": "08:35",
-     "title_en": "Battery-grade lithium carbonate prices experience a temporary recovery.",
-     "body_en": "As the end of the year approaches, the price of battery-grade lithium carbonate is experiencing a phase of recovery. According to data from ChemNet, in December, the price of battery-grade lithium carbonate first fluctuated at a low level to form a bottom, and then gradually rebounded after December 11. As of December 18, the benchmark price of battery-grade lithium carbonate was 91,500 yuan/ton, an increase of 6,000 yuan/ton from 85,500 yuan/ton at the beginning of December, representing a rise of approximately 7.02%.",
-     "id": "wscn-3217892"
-    },
-    {
-     "ts": 1797619848,
-     "source": "华尔街见闻",
-     "title_zh": "洲际交易所（ICE）",
-     "body_zh": "12月15日当周，投机者所持布伦特原油净多头头寸减少至100,557手合约，创逾五个月新低。 所持柴油净多头头寸创11个月新低。 所持罗布斯塔咖啡净空头头寸创六年新高。",
-     "url": "https://wallstreetcn.com/livenews/3217803",
-     "category": "commodity",
-     "category_zh": "商品",
-     "category_en": "Commodities",
-     "time": "02:50",
-     "title_en": "Intercontinental Exchange (ICE).",
-     "body_en": "During the week of December 15, speculators' net long positions in Brent crude oil decreased to 100,557 contracts, the lowest level in over five months. Net long positions in diesel hit an 11-month low. Net short positions in Robusta coffee reached a six-year high.",
-     "id": "wscn-3217803"
-    }
-   ],
-   "story": {
-    "id": "soros-pound",
-    "name_zh": "乔治·索罗斯",
-    "name_en": "George Soros",
-    "era": "1992 · 伦敦",
-    "title_zh": "一夜之间，与英格兰银行对赌的人",
-    "title_en": "The Night He Bet Against the Bank of England",
-    "body_zh": "一九九二年，英镑被固定汇率锁在偏高的位置。索罗斯判断英国撑不住。九月十六日英国一天加息两次仍挡不住卖盘，当晚英镑暴跌。他的基金净赚约十亿美元，报纸标题写着打垮了英格兰银行。",
-    "body_en": "In nineteen ninety-two, the British pound was locked into a fixed exchange rate that was too high. On September sixteenth, Britain raised rates twice in one day. It was not enough. That evening, the pound crashed. His fund made about one billion dollars.",
-    "lines": [
-     {
-      "k": "narr",
-      "who": "Narrator",
-      "g": "N",
-      "en": "London, September, nineteen ninety-two. Black Wednesday is only hours away.",
-      "zh": "伦敦，1992 年 9 月。距离黑色星期三，只剩几个小时了。"
-     },
-     {
-      "k": "dial",
-      "who": "Trader",
-      "g": "M2",
-      "en": "George, the Bank of England keeps defending the pound. Rates went up again this morning.",
-      "zh": "乔治，英格兰银行还在死守英镑，今天上午又加息了。"
-     },
-     {
-      "k": "dial",
-      "who": "Soros",
-      "g": "M",
-      "en": "A weak economy cannot defend an overvalued currency forever. Increase the position.",
-      "zh": "疲软的经济，守不住高估的货币。继续加仓。"
-     },
-     {
-      "k": "dial",
-      "who": "Trader",
-      "g": "M2",
-      "en": "All of it? This is the Bank of England we are betting against.",
-      "zh": "全部押上？我们赌的对手可是英格兰银行。"
-     },
-     {
-      "k": "dial",
-      "who": "Soros",
-      "g": "M",
-      "en": "When a trade is right, go for the jugular.",
-      "zh": "当一笔交易是对的，就要直取要害。"
-     },
-     {
-      "k": "narr",
-      "who": "Narrator",
-      "g": "N",
-      "en": "That evening Britain gave up, and the pound crashed out of the system. His fund made about one billion dollars. Newspapers said he broke the Bank of England.",
-      "zh": "当晚，英国投降了，英镑暴跌退出汇率机制。他的基金净赚约十亿美元。报纸标题写着：他打垮了英格兰银行。"
-     }
-    ]
-   },
-   "joke": {
-    "id": "nine-of-five",
-    "tag_zh": "经济学家的预言",
-    "tag_en": "Economist Forecast",
-    "title_zh": "过去五次衰退，经济学家预测中了九次",
-    "title_en": "Nine of the Last Five Recessions",
-    "body_zh": "经济学家萨缪尔森讲过一个流传至今的玩笑：股市在过去五次衰退里，预测中了九次。意思是股市总在喊狼来了，喊的次数远比狼真的来的次数多。所以听到谁信誓旦旦地预测崩盘，不用太紧张，也不用太得意，先数一数他之前喊过几次。预测市场这件事，连最聪明的人也常常只是运气好。",
-    "body_en": "The economist Paul Samuelson left us a joke that never gets old. The stock market has predicted nine of the last five recessions. Read that again. Nine predictions. Five real recessions. The market cries wolf far more often than the wolf arrives. So when someone loudly predicts the next crash, stay calm. Count how many times they called it before. Predicting the market is hard. Even for the smartest people in the room."
-   },
-   "story_audio": {
-    "file": "story.mp3",
-    "segments": [
-     {
-      "start": 0.25,
-      "dur": 7.921,
-      "k": "narr",
-      "who": "Narrator",
-      "g": "N"
-     },
-     {
-      "start": 8.721,
-      "dur": 6.132,
-      "k": "dial",
-      "who": "Trader",
-      "g": "M2"
-     },
-     {
-      "start": 15.403,
-      "dur": 5.549,
-      "k": "dial",
-      "who": "Soros",
-      "g": "M"
-     },
-     {
-      "start": 21.503,
-      "dur": 4.76,
-      "k": "dial",
-      "who": "Trader",
-      "g": "M2"
-     },
-     {
-      "start": 26.813,
-      "dur": 2.781,
-      "k": "dial",
-      "who": "Soros",
-      "g": "M"
-     },
-     {
-      "start": 30.143,
-      "dur": 12.662,
-      "k": "narr",
-      "who": "Narrator",
-      "g": "N"
-     }
-    ]
-   },
-   "audio_ready": true,
-   "voice_plan": "intro-michael+items-michael-heart-alt-v2",
-   "audio_hashes": {
-    "intro.mp3": "8aab52d8d726",
-    "item-00.mp3": "e95335deaa7c",
-    "item-01.mp3": "7c5514143b93",
-    "item-02.mp3": "62311330e177",
-    "item-03.mp3": "801e38291c35",
-    "item-04.mp3": "4c171a57a0b6",
-    "item-05.mp3": "bdae2ea2e36f",
-    "item-06.mp3": "0d797b89ae4a",
-    "item-07.mp3": "405ef474defb",
-    "item-08.mp3": "00cf37b7b0e0",
-    "item-09.mp3": "486569a1618c",
-    "item-10.mp3": "e40956396165",
-    "item-11.mp3": "5bba41595951",
-    "item-12.mp3": "c380b969516f",
-    "item-13.mp3": "c0cf7d5321c7",
-    "item-14.mp3": "0551e1f4afde",
-    "item-15.mp3": "dda75a32b0b6",
-    "item-16.mp3": "96ed4b25b217",
-    "item-17.mp3": "6b70e2172369",
-    "story.mp3": "3bbf1923bf61",
-    "joke.mp3": "413eddb0741e"
-   },
-   "story_plan": "storycast-v1(N-fable,M-adam,M2-michael,F-bella,F2-nicole,F3-heart)",
-   "broadcast": {
-    "file": "broadcast.mp3",
-    "segments": [
-     {
-      "file": "intro.mp3",
-      "start": 0.0,
-      "dur": 8.033
-     },
-     {
-      "file": "item-00.mp3",
-      "start": 8.933,
-      "dur": 72.215
-     },
-     {
-      "file": "item-01.mp3",
-      "start": 82.048,
-      "dur": 68.591
-     },
-     {
-      "file": "item-02.mp3",
-      "start": 151.539,
-      "dur": 86.615
-     },
-     {
-      "file": "item-03.mp3",
-      "start": 239.053,
-      "dur": 75.602
-     },
-     {
-      "file": "item-04.mp3",
-      "start": 315.555,
-      "dur": 31.315
-     },
-     {
-      "file": "item-05.mp3",
-      "start": 347.77,
-      "dur": 50.421
-     },
-     {
-      "file": "item-06.mp3",
-      "start": 399.091,
-      "dur": 29.414
-     },
-     {
-      "file": "item-07.mp3",
-      "start": 429.405,
-      "dur": 40.874
-     },
-     {
-      "file": "item-08.mp3",
-      "start": 471.179,
-      "dur": 65.507
-     },
-     {
-      "file": "item-09.mp3",
-      "start": 537.586,
-      "dur": 46.039
-     },
-     {
-      "file": "item-10.mp3",
-      "start": 584.525,
-      "dur": 33.107
-     },
-     {
-      "file": "item-11.mp3",
-      "start": 618.532,
-      "dur": 35.383
-     },
-     {
-      "file": "item-12.mp3",
-      "start": 654.815,
-      "dur": 68.163
-     },
-     {
-      "file": "item-13.mp3",
-      "start": 723.878,
-      "dur": 76.829
-     },
-     {
-      "file": "item-14.mp3",
-      "start": 801.607,
-      "dur": 28.955
-     },
-     {
-      "file": "item-15.mp3",
-      "start": 831.462,
-      "dur": 52.83
-     },
-     {
-      "file": "item-16.mp3",
-      "start": 885.192,
-      "dur": 50.057
-     },
-     {
-      "file": "item-17.mp3",
-      "start": 936.149,
-      "dur": 22.199
      }
     ]
    }
