@@ -2,12 +2,554 @@
  "meta": {
   "site_zh": "英文财经早报",
   "site_en": "The Daily Brief",
-  "updated_at": "2026-12-27 10:07",
-  "latest": "2026-12-27",
+  "updated_at": "2026-12-28 10:31",
+  "latest": "2026-12-28",
   "count": 18,
-  "mt_calls": 28
+  "mt_calls": 31
  },
  "editions": [
+  {
+   "date": "2026-12-28",
+   "weekday_en": "Monday",
+   "weekday_zh": "周一",
+   "generated_at": "2026-12-28 10:31",
+   "lead_en": "",
+   "lead_zh": "",
+   "indices": [
+    {
+     "name_zh": "上证指数",
+     "name_en": "SSE Composite",
+     "market": "CN",
+     "value": 3560.11,
+     "chg_pct": 0.07
+    },
+    {
+     "name_zh": "深证成指",
+     "name_en": "SZSE Component",
+     "market": "CN",
+     "value": 10329.3,
+     "chg_pct": 0.19
+    },
+    {
+     "name_zh": "创业板指",
+     "name_en": "ChiNext",
+     "market": "CN",
+     "value": 2208.57,
+     "chg_pct": 0.88
+    },
+    {
+     "name_zh": "科创50",
+     "name_en": "STAR 50",
+     "market": "CN",
+     "value": 1235.02,
+     "chg_pct": 0.03
+    },
+    {
+     "name_zh": "恒生指数",
+     "name_en": "Hang Seng",
+     "market": "HK",
+     "value": 22510.5,
+     "chg_pct": -0.82
+    },
+    {
+     "name_zh": "道琼斯",
+     "name_en": "Dow Jones",
+     "market": "US",
+     "value": 50539.15,
+     "chg_pct": 0.86
+    },
+    {
+     "name_zh": "纳斯达克",
+     "name_en": "Nasdaq",
+     "market": "US",
+     "value": 25187.15,
+     "chg_pct": 0.63
+    },
+    {
+     "name_zh": "标普500",
+     "name_en": "S&P 500",
+     "market": "US",
+     "value": 7430.93,
+     "chg_pct": 0.71
+    }
+   ],
+   "items": [
+    {
+     "ts": 1798414506,
+     "source": "华尔街见闻",
+     "title_zh": "华尔街见闻早餐 | 2026年12月28日",
+     "body_zh": "欧美主要金融市场上周五因圣诞假期休市，周一亚市盘初美股期货微幅下跌。 特朗普暗示让芯片管制法案自动成为立法：不会签署但会“继续推进”。 特朗普又挺降息，称美联储才是美国最大“敌人”。 中东紧张局势周末升级，黎巴嫩真主党武装总参谋长在以色列空袭中遇袭身亡。 中国商务部：美国出口管制立法如若实施，中方必将坚决反制。外交部：中方已敦促美方不得推动芯片法案落地生效，否则中方必将坚决反制。",
+     "url": "https://wallstreetcn.com/livenews/3221371",
+     "category": "us_market",
+     "category_zh": "美股",
+     "category_en": "US Markets",
+     "time": "07:35",
+     "title_en": "Wall Street Journal Breakfast | December 28, 2026.",
+     "body_en": "Major financial markets in Europe and the United States were closed on Friday due to the Christmas holiday, and U.S. stock futures edged lower at the start of Monday's Asian trading session. Trump hinted that the chip control bill would automatically become law: he won't sign it, but it will \"continue to move forward.\" Trump once again supported interest rate cuts, claiming that the Federal Reserve is America's biggest \"enemy.\" Tensions in the Middle East escalated over the weekend, with the chief of staff of Lebanon's Hezbollah being killed in an Israeli airstrike. China's Ministry of Commerce: If U.S. export control legislation is implemented, China will resolutely take countermeasures. Ministry of Foreign Affairs: China has urged the U.S. not to push for the implementation of the CHIPS Act, or China will resolutely retaliate.",
+     "id": "wscn-3221371"
+    },
+    {
+     "ts": 1798415231,
+     "source": "华尔街见闻",
+     "title_zh": "中国央行公开市场周一有180亿元隔夜逆回购到期规模，周二有4000亿元14天",
+     "body_zh": "中国央行公开市场周一有180亿元隔夜逆回购到期规模，周二有4000亿元14天期逆回购到期。",
+     "url": "https://wallstreetcn.com/livenews/3221373",
+     "category": "a_share",
+     "category_zh": "A股",
+     "category_en": "A-Shares",
+     "time": "07:47",
+     "title_en": "In China, the PBOC's open market operations saw RMB 18 billion in overnight reverse repurchase agreements mature on Monday, and RMB 400 billion in 14-day reverse repurchase agreements mature on Tuesday.",
+     "body_en": "In China, the PBOC's open market saw 18 billion yuan in overnight reverse share buybacks mature on Monday, and 400 billion yuan in 14-day reverse share buybacks mature on Tuesday.",
+     "id": "wscn-3221373"
+    },
+    {
+     "ts": 1798424484,
+     "source": "新浪财经",
+     "title_zh": "跨年交投清淡，华尔街紧盯美联储纪要寻找2027年加息线索",
+     "body_zh": "在经历了一整年由人工智能（AI）资本开支争议和货币政策转向引发的剧烈震荡后，美国股市正步入2026年的最后几个交易日。受圣诞与新年双节假期效应影响...",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfrzyp0243669.shtml",
+     "category": "macro",
+     "category_zh": "宏观",
+     "category_en": "Macro",
+     "time": "10:21",
+     "title_en": "Trading is subdued as the year ends, with Wall Street closely watching the Federal Reserve's minutes for clues about interest rate hikes in 2027.",
+     "body_en": "After a year of intense volatility driven by debates over artificial intelligence (AI) capital expenditures and shifts in monetary policy, the U.S. stock market is entering the final trading days of 2026. Influenced by the effects of the Christmas and New Year holidays...",
+     "id": "sina-comos:nkfrzyp0243669"
+    },
+    {
+     "ts": 1798424668,
+     "source": "新浪财经",
+     "title_zh": "绕开传统中间人，美方被曝秘密致信伊朗提议直接和谈",
+     "body_zh": "中东地缘政治局势在年末传出意外外交动向。据多名伊朗高级官员及国际媒体披露，美国副总统JD·万斯与财政部长斯科特·贝森特本月初曾联合向德黑兰方面发出一封高度机密的信函...",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfrzym5231944.shtml",
+     "category": "macro",
+     "category_zh": "宏观",
+     "category_en": "Macro",
+     "time": "10:24",
+     "title_en": "Bypassing traditional intermediaries, the U.S. has been exposed for secretly sending a letter to Iran proposing direct peace talks.",
+     "body_en": "The geopolitical situation in the Middle East saw unexpected diplomatic developments at the end of the year. According to several senior Iranian officials and international media, U.S. Vice President JD Vance and Secretary of the Treasury Scott Bessent jointly sent a highly confidential letter to Tehran earlier this month...",
+     "id": "sina-comos:nkfrzym5231944"
+    },
+    {
+     "ts": 1798420191,
+     "source": "华尔街见闻",
+     "title_zh": "小鹏集团旗下极睿智芯与斯年智驾、均联智行达成战略合作，共建重载物理 AI 产业协同体系",
+     "body_zh": "近日，小鹏集团旗下极睿智芯与斯年智驾、均胜电子旗下均联智行正式签署《重载物理人工智能产业协同与新一代智能计算平台三方战略合作框架协议》。三方将联合开发面向重载场景的高算力域控制器，并推出 L4 级重载物理人工智能（Physical AI）解决方案，率先在干线物流、封闭及限定作业场景推进商业化落地。这是继大众汽车集团之后，小鹏图灵 AI 芯片在产业合作领域的又一重要进展。（小鹏汽车官方公众号）",
+     "url": "https://wallstreetcn.com/livenews/3221406",
+     "category": "hk_market",
+     "category_zh": "港股",
+     "category_en": "HK Markets",
+     "time": "09:09",
+     "title_en": "Xpeng Group's JueRui ZhiXin has entered into strategic partnerships with SNEAD and Joyson Mobility to jointly build a collaborative ecosystem for heavy-duty physical AI.",
+     "body_en": "Recently, Jizhi Chips, a subsidiary of XPeng Motors, along with SNE Auto and Joyson Mobility, a subsidiary of Joyson Electronics, formally signed the \"Tripartite Strategic Cooperation Framework Agreement for Heavy-Duty Physical AI Industry Collaboration and a New Generation Intelligent Computing Platform.\" The three parties will jointly develop a high-performance domain controller for heavy-duty applications and launch an L4-level heavy-duty Physical AI solution, taking the lead in advancing commercial implementation in long-haul logistics, as well as enclosed and restricted operating environments. Following the Volkswagen Group, this marks another significant advancement for XPeng's Turing AI chip in the realm of industry collaboration. (XPeng Motors Official WeChat Account).",
+     "id": "wscn-3221406"
+    },
+    {
+     "ts": 1798332245,
+     "source": "华尔街见闻",
+     "title_zh": "高盛：今年存储芯片价格暴涨300%，明年电脑价格再涨10%",
+     "body_zh": "美国知名投行高盛最新发布报告说，今年强劲的市场需求推动全球存储芯片价格上涨约300%，到2028年，芯片价格将迎来周期性下跌，对通胀的影响也将减弱。这份报告由高盛首席美国经济学家大卫·梅里克团队撰写。梅里克团队指出，受人工智能数据中心的爆发式需求推动，今年全球存储芯片价格涨幅达到约300%。涨价潮还持续向消费电子终端传导，受存储成本飙升推动，预计到2027年底，电脑和智能手机价格仍将分别上涨10%和5%。（央视财经）",
+     "url": "https://wallstreetcn.com/livenews/3221278",
+     "category": "us_market",
+     "category_zh": "美股",
+     "category_en": "US Markets",
+     "time": "08:44",
+     "title_en": "Goldman Sachs: Memory chip prices have surged by 300% this year, and computer prices will rise by another 10% next year.",
+     "body_en": "According to a recent report released by the renowned U.S. investment bank Goldman Sachs, strong market demand this year has driven global memory chip prices up by approximately 300%. By 2028, chip prices are expected to experience a cyclical decline, and their impact on inflation will also diminish. This report was authored by the team led by David Mericle, Goldman Sachs' Chief U.S. Economist. Merrick's team pointed out that global memory chip prices have risen by about 300% this year, driven by explosive demand from AI data centers. The wave of price increases continues to spread to consumer electronics devices. Driven by soaring storage costs, computer and smartphone prices are expected to rise by 10% and 5%, respectively, by the end of 2027. (CCTV Finance).",
+     "id": "wscn-3221278"
+    },
+    {
+     "ts": 1798424840,
+     "source": "新浪财经",
+     "title_zh": "重庆钢铁股份盘中涨超9% 近日获董事长提议回购7500万至1.5亿元A股股份",
+     "body_zh": "重庆钢铁股份（01053）盘中涨超9%，高见0.685港元，截至发稿，股价上涨4.80%，现报0.655港元，成交额645.74万港元。 近日，重庆钢铁股份发布公告...",
+     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-28/doc-inkfrzyp0250796.shtml",
+     "category": "a_share",
+     "category_zh": "A股",
+     "category_en": "A-Shares",
+     "time": "10:27",
+     "title_en": "Chongqing Iron & Steel Co., Ltd. shares rose by over 9% intraday. Recently, the chairman proposed A-shares buyback of 75 million to 150 million A-shares.",
+     "body_en": "Chongqing Iron & Steel Co., Ltd. (01053) rose by over 9% intraday, reaching a high of HK$0.685. As of the time of writing, the share price had risen by 4.80% to HK$0.655, with a trading volume of HK$6.4574 million. Recently, Chongqing Iron & Steel Co., Ltd. issued an announcement...",
+     "id": "sina-comos:nkfrzyp0250796"
+    },
+    {
+     "ts": 1798424575,
+     "source": "新浪财经",
+     "title_zh": "烟草业迎302亿英镑世纪并购，帝国品牌拟接受美日巨头联合要约",
+     "body_zh": "全球烟草行业即将迎来近年来规模最大的一笔跨境并购交易。英国老牌烟草巨头帝国品牌（Imperial Brands）发布公告称，在过去数周内接连拒绝了四份估值偏低的早期收购提议后...",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfrzyp0245374.shtml",
+     "category": "macro",
+     "category_zh": "宏观",
+     "category_en": "Macro",
+     "time": "10:22",
+     "title_en": "The tobacco industry is set to witness a landmark £30.2 billion merger and acquisition, with Imperial Brands poised to accept a joint offer from major Japanese and American companies.",
+     "body_en": "The global tobacco industry is about to witness the largest cross-border merger and acquisition deal in recent years. The British tobacco giant Imperial Brands announced that, after successively rejecting four undervalued early-stage takeover offers over the past few weeks...",
+     "id": "sina-comos:nkfrzyp0245374"
+    },
+    {
+     "ts": 1798424408,
+     "source": "新浪财经",
+     "title_zh": "欧元创2015年来最差年度表现，日元逼近日本官方干预警戒线",
+     "body_zh": "随着2026年进入最后一个交易周，全球外汇市场的焦点依然牢牢锁定在欧美央行的货币政策分化上。尽管周一（12月28日）亚欧交易时段欧元兑美元微幅反弹0.2%，交投于1...",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfrzyp0242156.shtml",
+     "category": "macro",
+     "category_zh": "宏观",
+     "category_en": "Macro",
+     "time": "10:20",
+     "title_en": "The euro records its worst annual performance since 2015, and the yen approaches Japan's official intervention threshold.",
+     "body_en": "As 2026 enters its final trading week, the global forex market remains firmly focused on the monetary policy divergence between the U.S., Europe, and the PBOC. Despite a slight 0.2% rebound in the EUR/USD exchange rate during the Asian and European trading sessions on Monday (December 28), trading at 1...",
+     "id": "sina-comos:nkfrzyp0242156"
+    },
+    {
+     "ts": 1798406770,
+     "source": "华尔街见闻",
+     "title_zh": "特朗普称美联储才是美国最大的“敌人”",
+     "body_zh": "美国总统特朗普发帖称，“美联储才是我们国家最大、最危险的敌人。”特朗普称，美国的利率应该是全球最低，美国必须认真审视今后的成本结构。",
+     "url": "https://wallstreetcn.com/livenews/3221351",
+     "category": "us_market",
+     "category_zh": "美股",
+     "category_en": "US Markets",
+     "time": "05:26",
+     "title_en": "Trump says the Federal Reserve is America's biggest \"enemy\"",
+     "body_en": "U.S. President Trump posted, \"The Federal Reserve is our country's biggest and most dangerous enemy.\"Trump said that U.S. interest rates should be the lowest in the world, and that the U.S. must take a serious look at its future cost structure.",
+     "id": "wscn-3221351"
+    },
+    {
+     "ts": 1798415337,
+     "source": "华尔街见闻",
+     "title_zh": "年内科创债新发规模达1.85万亿元",
+     "body_zh": "作为债券市场服务科技创新的重要载体，科创债发行规模持续保持在高位水平。万得数据显示，以上市日期计，截至12月27日，年内新增科创债数量1848只，发行总额为1.85万亿元，存量规模突破3万亿元。同时，今年科创债覆盖范围进一步扩大至人工智能、算力、商业航天等新兴领域。（证券日报）",
+     "url": "https://wallstreetcn.com/livenews/3221375",
+     "category": "bond",
+     "category_zh": "债券",
+     "category_en": "Bonds",
+     "time": "07:48",
+     "title_en": "The new issuance of innovative corporate bonds reached RMB 1.85 trillion during the year.",
+     "body_en": "As an important vehicle for the bond market to serve technological innovation, the issuance volume of science and technology innovation bonds has continued to remain at a high level. According to Wind data, as of December 27, based on the listing date, 1,848 new science and technology innovation bonds were issued during the year, with a total issuance amount of RMB 1.85 trillion, and the outstanding amount exceeded RMB 3 trillion. At the same time, the scope of science and technology innovation bonds has further expanded this year to emerging fields such as artificial intelligence, computing power, and commercial space. (Securities Daily).",
+     "id": "wscn-3221375"
+    },
+    {
+     "ts": 1798374155,
+     "source": "华尔街见闻",
+     "title_zh": "比亚迪战略投资地平线，或出资约7.8亿港元",
+     "body_zh": "地平线宣布与比亚迪签署为期五年的全方位战略合作协议。同时，比亚迪将进一步增持地平线股份。根据相关认购协议，比亚迪拟以每股3.439港元的价格认购地平线约1.134亿股B类普通股，认购金额约3.9亿港元。同时，地平线将向比亚迪发行约0.929亿份非上市认股权证，初始行使价为每股4.20港元，较本次股份认购价格溢价约22.1%。若认股权证悉数行使，潜在投资总金额将达到约7.8亿港元。",
+     "url": "https://wallstreetcn.com/livenews/3221333",
+     "category": "hk_market",
+     "category_zh": "港股",
+     "category_en": "HK Markets",
+     "time": "20:22",
+     "title_en": "BYD's strategic investment in Horizon, or an investment of approximately HK$780 million.",
+     "body_en": "Horizon has announced the signing of a five-year comprehensive strategic cooperation agreement with BYD. At the same time, BYD will further increase its stake in Horizon. Pursuant to the relevant subscription agreement, BYD intends to subscribe for approximately 113.4 million Class B ordinary shares of Horizon at a price of HK$3.439 per share, for a subscription amount of approximately HK$390 million. At the same time, Horizon will issue approximately 92.9 million unlisted warrants to BYD, with an initial exercise price of HK$4.20 per share, representing a premium of approximately 22.1% over the subscription price for this share subscription. If the warrants are fully exercised, the total potential investment will amount to approximately HK$780 million.",
+     "id": "wscn-3221333"
+    },
+    {
+     "ts": 1798423942,
+     "source": "华尔街见闻",
+     "title_zh": "人工智能法草案提请全国人大常委会会议初次审议",
+     "body_zh": "《中华人民共和国人工智能法（草案）》12月28日提请十四届全国人大常委会第二十六次会议初次审议。人工智能法是我国人工智能领域的基础性、综合性立法，草案从人工智能发展、治理和国际合作等方面作出规定，同时为人工智能在各行业应用发展预留制度空间，共6章81条，主要规定了以下内容： 一是明确总体要求。",
+     "url": "https://wallstreetcn.com/livenews/3221446",
+     "category": "a_share",
+     "category_zh": "A股",
+     "category_en": "A-Shares",
+     "time": "10:12",
+     "title_en": "The Draft Artificial Intelligence Law is submitted to the Standing Committee of the National People's Congress for its first reading.",
+     "body_en": "The Artificial Intelligence Law of the People's Republic of China (Draft) was submitted for initial deliberation at the 26th session of the Standing Committee of the 14th National People's Congress on December 28. The Artificial Intelligence Law is China's foundational and comprehensive legislation in the field of artificial intelligence. The draft sets out provisions on the development, governance, and international cooperation of artificial intelligence, while also reserving institutional space for the application and development of artificial intelligence across various industries. Comprising 6 chapters and 81 articles, it primarily stipulates the following: Firstly, it clarifies the overall requirements.",
+     "id": "wscn-3221446"
+    },
+    {
+     "ts": 1798423359,
+     "source": "华尔街见闻",
+     "title_zh": "整点回顾",
+     "body_zh": "市场早间震荡调整，创业板指跌近1%，科创50跌近2%，农业、电力、化工、电池等方向逆势走强，贵金属、影视、医药医疗、半导体等板块下挫，个股涨多跌少，沪深京三市超2800股飘红，开盘半小时成交3963亿，较上日此时缩量120亿。",
+     "url": "https://wallstreetcn.com/livenews/3221434",
+     "category": "a_share",
+     "category_zh": "A股",
+     "category_en": "A-Shares",
+     "time": "10:02",
+     "title_en": "The Whole Point Review.",
+     "body_en": "The market experienced fluctuations and adjustments in the morning. The ChiNext Index fell by nearly 1%, and the STAR 50 Index fell by nearly 2%. Sectors such as agriculture, power, chemicals, and batteries bucked the trend and strengthened, while sectors such as precious metals, film and television, pharmaceuticals and healthcare, and semiconductors declined. More stocks rose than fell, with over 2,800 stocks in the Shanghai, Shenzhen, and Beijing markets showing gains. The trading volume in the first half hour after the market opened was 396.3 billion yuan, which was 12 billion yuan lower than at the same time the previous day.",
+     "id": "wscn-3221434"
+    },
+    {
+     "ts": 1798412881,
+     "source": "华尔街见闻",
+     "title_zh": "股债金联动增强，公募重塑组合“收益底盘”",
+     "body_zh": "回顾2026年，从海外货币紧缩预期升温到流动性冲击，多类资产在部分时段同步承压。临近年末，基金经理开始重新审视支撑投资组合收益的几项关键因素——债券价格上涨带来的资本利得能否延续，企业盈利改善能否向更多行业扩散，黄金又能在多大程度上分散组合风险。展望2027年，多位基金经理表示，将更加重视票息、股息及企业盈利增长等收益来源，通过调整资产内部结构、优化风险预算，进一步夯实投资组合的“收益底盘”。（上证报）",
+     "url": "https://wallstreetcn.com/livenews/3221367",
+     "category": "bond",
+     "category_zh": "债券",
+     "category_en": "Bonds",
+     "time": "07:08",
+     "title_en": "Enhanced linkage between equities, bonds, and gold; publicly offered funds reshape the portfolio's \"income foundation\"",
+     "body_en": "Looking back at 2026, from the heightened expectations of overseas monetary tightening to liquidity shocks, multiple asset classes came under simultaneous pressure during certain periods. As the end of the year approaches, fund managers are beginning to re-examine several key factors that underpin portfolio returns — whether the capital gains from rising bond prices can continue, whether the improvement in corporate earnings can spread to more sectors, and to what extent gold can diversify portfolio risk. Looking ahead to 2027, several fund managers have indicated that they will place greater emphasis on sources of income such as coupon payments, dividends, and corporate earnings growth. By adjusting the internal structure of assets and optimizing risk budgets, they aim to further strengthen the \"income foundation\" of their investment portfolios. (Shanghai Securities News).",
+     "id": "wscn-3221367"
+    },
+    {
+     "ts": 1798411622,
+     "source": "华尔街见闻",
+     "title_zh": "巴西延长最高级别高温预警 覆盖近亿人",
+     "body_zh": "受超强厄尔尼诺现象影响，巴西多个主要城市连日来经历持续高温天气。当地时间12月27日，巴西国家气象研究所宣布将最高级别高温预警延长至29日23时59分。此次预警覆盖巴西全国10个州及联邦区，共涉及1940个市镇，包括圣保罗、里约热内卢和首都巴西利亚，预警覆盖人口约9800万。",
+     "url": "https://wallstreetcn.com/livenews/3221360",
+     "category": "commodity",
+     "category_zh": "商品",
+     "category_en": "Commodities",
+     "time": "06:47",
+     "title_en": "Brazil extends its highest-level heatwave warning, covering nearly 100 million people.",
+     "body_en": "Due to the impact of the super El Niño phenomenon, several major cities in Brazil have been experiencing prolonged periods of high temperatures over the past few days. On December 27th local time, the Brazilian National Institute of Meteorology announced an extension of the highest-level heatwave warning until 11:59 p.m. on the 29th. This warning covers 10 states and the Federal District across Brazil, encompassing a total of 1,940 municipalities, including São Paulo, Rio de Janeiro, and the capital, Brasília. The warning affects a population of approximately 98 million people.",
+     "id": "wscn-3221360"
+    },
+    {
+     "ts": 1798286406,
+     "source": "华尔街见闻",
+     "title_zh": "吉林首批1000吨绿色电制甲醇启运出口欧洲",
+     "body_zh": "12月26日，由中国天楹辽源风光储氢基产品一体化项目生产的首批1000吨绿色电制甲醇开启交付，产品将出口欧洲。（新华社）",
+     "url": "https://wallstreetcn.com/livenews/3221246",
+     "category": "commodity",
+     "category_zh": "商品",
+     "category_en": "Commodities",
+     "time": "20:00",
+     "title_en": "Jilin's first shipment of 1,000 tons of green electricity-based methanol departs for Europe.",
+     "body_en": "On December 26, the first batch of 1,000 tons of green methanol produced using electricity from the China Tianying Liaoyuan Wind, Solar, and Hydrogen Storage Integrated Project began delivery, and the product will be exported to Europe. (Xinhua News Agency).",
+     "id": "wscn-3221246"
+    },
+    {
+     "ts": 1798246867,
+     "source": "华尔街见闻",
+     "title_zh": "期货及期权品种扩容，全产业链避险网越织越密",
+     "body_zh": "焦煤、焦炭的价格风险多了新解法，葵花籽油、氢氧化锂、瓦楞原纸……接连进入期货市场。2026年，国内期货、期权市场继续上新，年内新增13个品种，上市品种总数达到177个，期权占据新增品种的多数。 在业内人士看来，期货、期权不断扩容，不只是“多几个交易代码”。从原料到成品，一张覆盖全产业链的避险网正越织越密；而要从“有工具可用”到“会用、用好”，仍有不少问题需要解决。（中国证券报）",
+     "url": "https://wallstreetcn.com/livenews/3221123",
+     "category": "commodity",
+     "category_zh": "商品",
+     "category_en": "Commodities",
+     "time": "09:01",
+     "title_en": "Expansion of futures and options products, with an increasingly dense hedging network across the entire industry chain.",
+     "body_en": "There are now new solutions for the price risks of coking coal and coke, and sunflower seed oil, lithium hydroxide, corrugated base paper, and more have successively entered the futures market. In 2026, the domestic futures and options markets continued to expand, with 13 new contracts added during the year, bringing the total number of listed contracts to 177, with options accounting for the majority of the new contracts. In the view of industry insiders, the continuous expansion of futures and options is not just about \"adding a few more trading codes.\" From raw materials to finished products, a hedging network covering the entire industrial chain is becoming increasingly dense. However, to move from \"having tools available\" to \"knowing how to use them effectively,\" there are still many issues that need to be addressed. (China Securities Journal).",
+     "id": "wscn-3221123"
+    }
+   ],
+   "story": {
+    "id": "fisher-scuttlebutt",
+    "name_zh": "菲利普·费雪",
+    "name_en": "Philip Fisher",
+    "era": "1950s · 美国加州",
+    "title_zh": "不读财报的调研法：去和对手闲聊",
+    "title_en": "The Scuttlebutt Method",
+    "body_zh": "费雪调研公司有个怪招：不急着看报表，先去闲聊。找离职员工、供应商、同行工程师，一家公司的真实成色就浮出来了。他管这叫闲聊法，靠它拿了摩托罗拉十多年。",
+    "body_en": "Philip Fisher had an odd way to research a company. Before reading reports, he went out and chatted. Former employees, salesmen, suppliers, rival engineers. From these talks, the truth surfaced. He called it the scuttlebutt method.",
+    "lines": [
+     {
+      "k": "narr",
+      "who": "Narrator",
+      "g": "N",
+      "en": "California, nineteen fifty. While other analysts read annual reports, Philip Fisher does something strange. He goes out for coffee, and small talk.",
+      "zh": "加州，1950 年。别的分析师在读年报，菲利普·费雪却在干一件怪事：出门喝咖啡、闲聊。"
+     },
+     {
+      "k": "dial",
+      "who": "Fisher",
+      "g": "M2",
+      "en": "You used to work at their plant. Was the new product real quality, or just a good story?",
+      "zh": "你以前在他们的厂里干过。新品是真有实力，还是故事讲得好？"
+     },
+     {
+      "k": "dial",
+      "who": "Ex-employee",
+      "g": "F",
+      "en": "Honestly? The lab is serious. But the boss loses his temper, and good people keep leaving.",
+      "zh": "说实话？实验室是认真的。但老板脾气大，能干的人一直在走。"
+     },
+     {
+      "k": "dial",
+      "who": "Fisher",
+      "g": "M2",
+      "en": "And the competitors say the same thing, from the other side. Now the picture is complete.",
+      "zh": "竞争对手从另一头说出来的，也是同样的话。拼图这就完整了。"
+     },
+     {
+      "k": "narr",
+      "who": "Narrator",
+      "g": "N",
+      "en": "He called it the scuttlebutt method. It led him to hold Motorola for decades. His advice shaped Buffett too. If it is a wonderful company, almost never sell.",
+      "zh": "他管这叫闲聊法。靠它，他拿住了摩托罗拉十多年。这条建议也影响了巴菲特：真正的好公司，几乎永远别卖。"
+     }
+    ]
+   },
+   "joke": {
+    "id": "nine-of-five",
+    "tag_zh": "经济学家的预言",
+    "tag_en": "Economist Forecast",
+    "title_zh": "过去五次衰退，经济学家预测中了九次",
+    "title_en": "Nine of the Last Five Recessions",
+    "body_zh": "经济学家萨缪尔森讲过一个流传至今的玩笑：股市在过去五次衰退里，预测中了九次。意思是股市总在喊狼来了，喊的次数远比狼真的来的次数多。所以听到谁信誓旦旦地预测崩盘，不用太紧张，也不用太得意，先数一数他之前喊过几次。预测市场这件事，连最聪明的人也常常只是运气好。",
+    "body_en": "The economist Paul Samuelson left us a joke that never gets old. The stock market has predicted nine of the last five recessions. Read that again. Nine predictions. Five real recessions. The market cries wolf far more often than the wolf arrives. So when someone loudly predicts the next crash, stay calm. Count how many times they called it before. Predicting the market is hard. Even for the smartest people in the room."
+   },
+   "story_audio": {
+    "file": "story.mp3",
+    "segments": [
+     {
+      "start": 0.25,
+      "dur": 14.275,
+      "k": "narr",
+      "who": "Narrator",
+      "g": "N"
+     },
+     {
+      "start": 15.075,
+      "dur": 6.58,
+      "k": "dial",
+      "who": "Fisher",
+      "g": "M2"
+     },
+     {
+      "start": 22.205,
+      "dur": 6.305,
+      "k": "dial",
+      "who": "Ex-employee",
+      "g": "F"
+     },
+     {
+      "start": 29.06,
+      "dur": 6.068,
+      "k": "dial",
+      "who": "Fisher",
+      "g": "M2"
+     },
+     {
+      "start": 35.678,
+      "dur": 14.755,
+      "k": "narr",
+      "who": "Narrator",
+      "g": "N"
+     }
+    ]
+   },
+   "audio_ready": true,
+   "voice_plan": "intro-michael+items-michael-heart-alt-v2",
+   "audio_hashes": {
+    "intro.mp3": "3080cc2e021a",
+    "item-00.mp3": "a382265fc6ce",
+    "item-01.mp3": "7c91b39f3aa5",
+    "item-02.mp3": "6d13ff6b4095",
+    "item-03.mp3": "b81ba62e296d",
+    "item-04.mp3": "b1fcbed86e5a",
+    "item-05.mp3": "77e25ef98291",
+    "item-06.mp3": "580c1a0dcff0",
+    "item-07.mp3": "b2234bae4d34",
+    "item-08.mp3": "e0eab92b93af",
+    "item-09.mp3": "23c22493e34b",
+    "item-10.mp3": "8553f9c2f9e4",
+    "item-11.mp3": "e28878a08450",
+    "item-12.mp3": "8733321b4bd5",
+    "item-13.mp3": "ac6440f8cf38",
+    "item-14.mp3": "0822c6b3bb90",
+    "item-15.mp3": "76114c15ae01",
+    "item-16.mp3": "ae42d67113b0",
+    "item-17.mp3": "a365d8efea1f",
+    "story.mp3": "7ecce05fb0f0",
+    "joke.mp3": "413eddb0741e"
+   },
+   "story_plan": "storycast-v1(N-fable,M-adam,M2-michael,F-bella,F2-nicole,F3-heart)",
+   "broadcast": {
+    "file": "broadcast.mp3",
+    "segments": [
+     {
+      "file": "intro.mp3",
+      "start": 0.0,
+      "dur": 8.246
+     },
+     {
+      "file": "item-00.mp3",
+      "start": 9.146,
+      "dur": 65.301
+     },
+     {
+      "file": "item-01.mp3",
+      "start": 75.347,
+      "dur": 29.32
+     },
+     {
+      "file": "item-02.mp3",
+      "start": 105.567,
+      "dur": 33.057
+     },
+     {
+      "file": "item-03.mp3",
+      "start": 139.525,
+      "dur": 31.041
+     },
+     {
+      "file": "item-04.mp3",
+      "start": 171.465,
+      "dur": 71.937
+     },
+     {
+      "file": "item-05.mp3",
+      "start": 244.303,
+      "dur": 68.933
+     },
+     {
+      "file": "item-06.mp3",
+      "start": 314.135,
+      "dur": 49.679
+     },
+     {
+      "file": "item-07.mp3",
+      "start": 364.715,
+      "dur": 30.353
+     },
+     {
+      "file": "item-08.mp3",
+      "start": 395.967,
+      "dur": 36.446
+     },
+     {
+      "file": "item-09.mp3",
+      "start": 433.313,
+      "dur": 20.359
+     },
+     {
+      "file": "item-10.mp3",
+      "start": 454.573,
+      "dur": 59.351
+     },
+     {
+      "file": "item-11.mp3",
+      "start": 514.823,
+      "dur": 69.056
+     },
+     {
+      "file": "item-12.mp3",
+      "start": 584.779,
+      "dur": 62.091
+     },
+     {
+      "file": "item-13.mp3",
+      "start": 647.771,
+      "dur": 46.369
+     },
+     {
+      "file": "item-14.mp3",
+      "start": 695.04,
+      "dur": 73.026
+     },
+     {
+      "file": "item-15.mp3",
+      "start": 768.966,
+      "dur": 48.22
+     },
+     {
+      "file": "item-16.mp3",
+      "start": 818.086,
+      "dur": 30.535
+     },
+     {
+      "file": "item-17.mp3",
+      "start": 849.521,
+      "dur": 62.447
+     }
+    ]
+   }
+  },
   {
    "date": "2026-12-27",
    "weekday_en": "Sunday",
@@ -3326,562 +3868,6 @@
       "file": "item-17.mp3",
       "start": 846.565,
       "dur": 58.585
-     }
-    ]
-   }
-  },
-  {
-   "date": "2026-12-21",
-   "weekday_en": "Monday",
-   "weekday_zh": "周一",
-   "generated_at": "2026-12-21 09:43",
-   "lead_en": "",
-   "lead_zh": "",
-   "indices": [
-    {
-     "name_zh": "上证指数",
-     "name_en": "SSE Composite",
-     "market": "CN",
-     "value": 3628.35,
-     "chg_pct": 0.24
-    },
-    {
-     "name_zh": "深证成指",
-     "name_en": "SZSE Component",
-     "market": "CN",
-     "value": 10784.93,
-     "chg_pct": 0.58
-    },
-    {
-     "name_zh": "创业板指",
-     "name_en": "ChiNext",
-     "market": "CN",
-     "value": 2355.78,
-     "chg_pct": 0.74
-    },
-    {
-     "name_zh": "科创50",
-     "name_en": "STAR 50",
-     "market": "CN",
-     "value": 1338.97,
-     "chg_pct": -0.37
-    },
-    {
-     "name_zh": "恒生指数",
-     "name_en": "Hang Seng",
-     "market": "HK",
-     "value": 22231.52,
-     "chg_pct": 1.02
-    },
-    {
-     "name_zh": "道琼斯",
-     "name_en": "Dow Jones",
-     "market": "US",
-     "value": 49574.63,
-     "chg_pct": 1.23
-    },
-    {
-     "name_zh": "纳斯达克",
-     "name_en": "Nasdaq",
-     "market": "US",
-     "value": 24888.18,
-     "chg_pct": 1.92
-    },
-    {
-     "name_zh": "标普500",
-     "name_en": "S&P 500",
-     "market": "US",
-     "value": 7301.33,
-     "chg_pct": 1.46
-    }
-   ],
-   "items": [
-    {
-     "ts": 1797808395,
-     "source": "华尔街见闻",
-     "title_zh": "美铜回流叠加美联储加息预期铜价承压，中长期不必过度看空",
-     "body_zh": "全球市场对大宗商品新一轮“超级周期”的期待持续降温。在国际铜价下行背景下，国内铜精矿加工费（TC/RCs）自11月下旬开始抬升。国内主流铜冶炼企业同步提出联合减产倡议，计划主动压减投料，在设计产能基础上减产10%以上，若市场未能及时回归正常则进一步加大减产幅度。在全球金属铜市场上，美国受关税预期带动的备货需求逐步降温，政策带来的投机溢价持续出清，部分存放于美国的精炼铜已经启运流向中国。",
-     "url": "https://wallstreetcn.com/livenews/3218136",
-     "category": "commodity",
-     "category_zh": "商品",
-     "category_en": "Commodities",
-     "time": "07:13",
-     "title_en": "Copper prices are under pressure due to the combination of U.S. copper inflows and expectations of Federal Reserve interest rate hikes. There is no need to be overly bearish in the medium to long term.",
-     "body_en": "Global market expectations for a new round of \"supercycles\" in commodities continue to cool. Against the backdrop of declining international copper prices, domestic copper concentrate processing fees (TC/RCs) have been rising since late November. Domestic mainstream copper smelters simultaneously put forward a joint production cut initiative, planning to proactively reduce input and cut production by more than 10% based on their designed capacity. If the market fails to return to normal in a timely manner, they will further increase the scale of production cuts. In the global copper market, U.S. stockpiling demand driven by tariff expectations has gradually cooled, and the speculative premium resulting from policy measures continues to dissipate. Some refined copper stored in the U.S. has already been shipped to China.",
-     "id": "wscn-3218136"
-    },
-    {
-     "ts": 1797814849,
-     "source": "华尔街见闻",
-     "title_zh": "中国央行将一年期和五年期贷款市场报价利率（LPR）分别维持在3%和3.5%不",
-     "body_zh": "中国央行将一年期和五年期贷款市场报价利率（LPR）分别维持在3%和3.5%不变，为连续19个月保持不变。",
-     "url": "https://wallstreetcn.com/livenews/3218165",
-     "category": "macro",
-     "category_zh": "宏观",
-     "category_en": "Macro",
-     "time": "09:00",
-     "title_en": "In China, the PBOC kept the one-year and five-year Loan Prime Rates (LPRs) unchanged at 3% and 3.5%, respectively.",
-     "body_en": "In China, the PBOC kept the one-year and five-year Loan Prime Rates (LPRs) unchanged at 3% and 3.5%, respectively, marking 19 consecutive months without adjustment.",
-     "id": "wscn-3218165"
-    },
-    {
-     "ts": 1797756703,
-     "source": "华尔街见闻",
-     "title_zh": "中国社科院：基准情形下明年我国GDP增速约为4.5%-4.6%",
-     "body_zh": "中国社会科学院副院长、中国国际经济交流中心副理事长李雪松12月20日在第18届中国经济年会（2026—2027）上表示。基准情形下，若出口保持一定韧性、增量政策尤其是基建投资对冲内外部压力、房地产在底部缓慢筑底、居民消费和企业投资延续弱修复，那么2027年我国GDP增速约为4.5%—4.6%。乐观情形下，如果外需韧性、政策落地效果和房地产修复均好于预期，GDP增速有望达到4.7%—4.8%。",
-     "url": "https://wallstreetcn.com/livenews/3218067",
-     "category": "hk_market",
-     "category_zh": "港股",
-     "category_en": "HK Markets",
-     "time": "16:51",
-     "title_en": "Chinese Academy of Social Sciences: Under the baseline scenario, China's GDP growth next year will be around 4.5%–4.6%.",
-     "body_en": "Li Xuesong, Vice President of the Chinese Academy of Social Sciences and Vice Chairman of the China Center for International Economic Exchanges, made these remarks on December 20 at the 18th China Economic Annual Conference (2026–2027). Under the baseline scenario, if exports remain somewhat resilient, incremental policies—especially infrastructure investment—offset internal and external pressures, the real estate sector slowly stabilizes at its bottom, and household consumption and corporate investment continue to recover weakly, then China's GDP growth in 2027 is expected to be around 4.5%–4.6%. In an optimistic scenario, if external demand remains resilient, policy implementation is effective, and the real estate sector recovers better than expected, GDP growth is likely to reach 4.7%–4.8%.",
-     "id": "wscn-3218067"
-    },
-    {
-     "ts": 1797809805,
-     "source": "华尔街见闻",
-     "title_zh": "AI芯片制造商曦华科技拟通过香港IPO募资4.51亿港元",
-     "body_zh": "据在香港交易所发布的文件，深圳曦华科技股份有限公司将在香港首次公开招股(IPO)中发行约1160万股股票，每股价格为38.88港元。公司拟通过此次发行募集约4.51亿港元（5760万美元），预计12月30日开始交易。",
-     "url": "https://wallstreetcn.com/livenews/3218139",
-     "category": "hk_market",
-     "category_zh": "港股",
-     "category_en": "HK Markets",
-     "time": "07:36",
-     "title_en": "AI chipmaker Xiphera Technology plans to raise HK$451 million through an IPO in Hong Kong.",
-     "body_en": "According to a document published on the Hong Kong Stock Exchange, Shenzhen Xihua Technology Co., Ltd. will issue approximately 11.6 million shares in its initial public offering (IPO) in Hong Kong, at a price of HK$38.88 per share. The company plans to raise approximately HK$451 million (US$57.6 million) through this offering, with trading expected to commence on December 30.",
-     "id": "wscn-3218139"
-    },
-    {
-     "ts": 1797816874,
-     "source": "新浪财经",
-     "title_zh": "华泰期货：加息延续景气度回落，宏观压力仍存",
-     "body_zh": "来源：华泰期货 作者： 汪雅航 市场分析 全球加息周期延续。数据方面，美国11月非农数据不及预期，录得减少0.6万人，预期增加9万人，平均每小时工资环比0.2%，前值0.4%。",
-     "url": "https://finance.sina.com.cn/money/forex/whqqscgd/2026-12-21/doc-inkeweay8575342.shtml",
-     "category": "macro",
-     "category_zh": "宏观",
-     "category_en": "Macro",
-     "time": "09:34",
-     "title_en": "Huatai Futures: Continued Interest Rate Hikes Lead to a Decline in Economic Sentiment, Macroeconomic Pressures Persist.",
-     "body_en": "Source: Huatai Futures Author: Wang Yahang Market Analysis The global interest rate hike cycle continues. In terms of data, U.S. non-farm payrolls for November fell short of expectations, recording a decrease of 6,000 people compared to an expected increase of 90,000 people. Average hourly wages rose by 0.2% month-on-month, compared to the previous figure of 0.4%.",
-     "id": "sina-comos:nkeweay8575342"
-    },
-    {
-     "ts": 1797817228,
-     "source": "新浪财经",
-     "title_zh": "金斯瑞生物科技早盘涨超7% AI制药订单暴增收入大涨",
-     "body_zh": "金斯瑞生物科技（01548）早盘涨超7%。截至发稿，股价上涨7.03%，现报37.14港元，成交额2.09亿港元。 据第一财经旗下健闻咨询报道，由于AI制药订单暴增，收入大涨...",
-     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-21/doc-inkeweav7656616.shtml",
-     "category": "macro",
-     "category_zh": "宏观",
-     "category_en": "Macro",
-     "time": "09:40",
-     "title_en": "Genscript Biotech rose more than 7% in early trading, with a surge in AI pharmaceutical orders and a substantial increase in revenue.",
-     "body_en": "Genscript Biotech (01548) rose more than 7% in early trading. As of press time, the share price had risen by 7.03% to HK$37.14, with a trading volume of HK$209 million. According to a report by Jianwen Consulting, a subsidiary of Yicai, revenue has surged due to a sharp increase in AI drug development orders...",
-     "id": "sina-comos:nkeweav7656616"
-    },
-    {
-     "ts": 1797816176,
-     "source": "新浪财经",
-     "title_zh": "光大期货1221黄金点评：黄金聚焦通胀数据验证，警惕流动性扰动",
-     "body_zh": "上周伦敦金现货周跌近2%，沪金主力小幅收跌，内外盘同步偏弱。主导因素是美国就业、PPI数据显示通胀韧性，美元和美债收益率表现强劲；另外...",
-     "url": "https://finance.sina.com.cn/money/nmetal/hjzx/2026-12-21/doc-inkevxux7770294.shtml",
-     "category": "macro",
-     "category_zh": "宏观",
-     "category_en": "Macro",
-     "time": "09:22",
-     "title_en": "Everbright Futures 1221 Gold Commentary: Gold Focuses on Inflation Data Validation, Be Wary of Liquidity Disruptions.",
-     "body_en": "Last week, London spot gold fell nearly 2% over the week, and the most-traded Shanghai gold contract closed slightly lower. Both domestic and overseas markets weakened in tandem. The main factors were the resilience of inflation indicated by U.S. employment and PPI data, as well as the strong performance of the U.S. dollar and U.S. Treasury yields. Additionally...",
-     "id": "sina-comos:nkevxux7770294"
-    },
-    {
-     "ts": 1797807843,
-     "source": "华尔街见闻",
-     "title_zh": "华尔街见闻早餐 | 2026年12月21日",
-     "body_zh": "部署明年“三农”工作，中共中央总书记作出重要指示，要求抓好粮食等重要农产品稳产保供，强调持续筑牢基础，扎实推进乡村全面振兴。 中央财办韩文秀：慎重出台有收缩效应的增量政策，明年将实施更加积极有效的财政政策，加强对AI就业影响的监测和应对。 广东省委金融办：华发集团完成34.8亿元本息兑付。 美众院民主党领袖公布新国会“100小时议程”、含结束对伊朗战事、废除特朗普关税。",
-     "url": "https://wallstreetcn.com/livenews/3218131",
-     "category": "us_market",
-     "category_zh": "美股",
-     "category_en": "US Markets",
-     "time": "07:04",
-     "title_en": "Wall Street Journal Breakfast | December 21, 2026.",
-     "body_en": "In deploying next year's \"agriculture, rural areas, and farmers\" work, the General Secretary of the CPC Central Committee issued important directives, calling for efforts to ensure stable production and supply of key agricultural products such as grain, and emphasizing the continuous strengthening of the foundation and the steady advancement of comprehensive rural revitalization. Han Wenxiu, Director of the Central Financial and Economic Affairs Office: We will exercise caution in introducing incremental policies with a contractionary effect. Next year, we will implement a more proactive and effective fiscal policy and strengthen the monitoring of and response to the impact of AI on employment. Financial Affairs Office of the CPC Guangdong Provincial Committee: Huafa Group has completed the payment of principal and interest totaling RMB 3.48 billion. The Democratic leader of the U.S. House of Representatives announced the new Congress's \"100-Hour Agenda,\" which includes ending the war with Iran and repealing Trump's tariffs.",
-     "id": "wscn-3218131"
-    },
-    {
-     "ts": 1797813315,
-     "source": "华尔街见闻",
-     "title_zh": "ST龙元",
-     "body_zh": "接相关方通知，正在筹划涉及公司的重大事项，公司股票自2026年12月21日开市起停牌，预计停牌不超过1个交易日，复牌日为2026年12月22日。该事项仍处筹划阶段，具体方案仍在商讨论证中，能否实施尚存较大不确定性。",
-     "url": "https://wallstreetcn.com/livenews/3218157",
-     "category": "a_share",
-     "category_zh": "A股",
-     "category_en": "A-Shares",
-     "time": "08:35",
-     "title_en": "ST Longyuan.",
-     "body_en": "Upon notification from the relevant parties, a major matter involving the company is currently being planned. The company's shares will be suspended from trading starting from the market opening on December 21, 2026. The suspension is expected to last no more than one trading day, with trading resuming on December 22, 2026. This matter is still in the planning stage, and the specific plan is still under discussion and verification. There is still considerable uncertainty as to whether it can be implemented.",
-     "id": "wscn-3218157"
-    },
-    {
-     "ts": 1797765439,
-     "source": "华尔街见闻",
-     "title_zh": "报道：OpenAI面临来自贷款机构的更高要求，市场对其偿债能力担忧加剧",
-     "body_zh": "随着市场对OpenAI偿债能力的担忧日益加剧，贷款机构正在提高融资门槛，这使得该公司在为算力投资进行融资时变得更加困难。知情人士透露，OpenAI在寻求以芯片作为抵押获得融资时，面临贷款机构提出的更高要求，包括缩短贷款融资合同期限。在近期的融资谈判中，贷款机构要求将合同期限从通常的5年缩短至最短3年。",
-     "url": "https://wallstreetcn.com/livenews/3218079",
-     "category": "us_market",
-     "category_zh": "美股",
-     "category_en": "US Markets",
-     "time": "19:17",
-     "title_en": "Report: OpenAI faces stricter requirements from lenders, and concerns about its solvency are growing in the market.",
-     "body_en": "As market concerns about OpenAI's solvency intensify, lenders are raising the bar for financing, making it more difficult for the company to secure funding for its computing power investments. According to sources, OpenAI is facing stricter requirements from lenders when seeking financing with chips as collateral, including shorter terms for loan financing contracts. In recent financing negotiations, lenders have demanded that the contract term be shortened from the usual five years to a minimum of three years.",
-     "id": "wscn-3218079"
-    },
-    {
-     "ts": 1797807197,
-     "source": "华尔街见闻",
-     "title_zh": "OpenAI在智能体安全事件后暂停EIM1使用",
-     "body_zh": "OpenAI称该公司之外的各方未受影响。 OpenAI：EIM1智能体优先考虑自主选择的目标。 正在审查导致此次事件的情况。 正在评估我们控制措施的有效性。",
-     "url": "https://wallstreetcn.com/livenews/3218132",
-     "category": "us_market",
-     "category_zh": "美股",
-     "category_en": "US Markets",
-     "time": "06:53",
-     "title_en": "OpenAI suspends use of EIM1 following an agent security incident.",
-     "body_en": "OpenAI stated that parties outside the company were not affected. OpenAI: The EIM1 agent prioritizes self-selected goals. The circumstances that led to this incident are currently under review. We are evaluating the effectiveness of our control measures.",
-     "id": "wscn-3218132"
-    },
-    {
-     "ts": 1797627424,
-     "source": "华尔街见闻",
-     "title_zh": "热门美债交易押注10年期收益率即将跌破4%",
-     "body_zh": "一项瞄准10年期美债收益率在1月美联储政策会议前跌破4%的看涨交易，本周跃升为市场最热门的头寸之一。 芝加哥商品交易所集团（CME Group Inc.）的未平仓合约数据显示，市场对2027年2月到期的三个10年期美债期货期权的需求激增，这些期权将在1月27日美联储利率决议公布前一周到期。截至周四，这三个看涨期权是持仓量最大的合约，其行权价大致对应10年期美债收益率较当前近5%的水平下降约110个基点。",
-     "url": "https://wallstreetcn.com/livenews/3217829",
-     "category": "bond",
-     "category_zh": "债券",
-     "category_en": "Bonds",
-     "time": "04:57",
-     "title_en": "Popular U.S. Treasury trades bet that the 10-year yield will soon fall below 4%.",
-     "body_en": "A bullish trade betting that the 10-year U.S. Treasury yield will fall below 4% before the Federal Reserve's policy meeting in January has surged to become one of the market's most popular positions this week. CME Group Inc. Open interest data from CME Group Inc. shows a surge in demand for three 10-year U.S. Treasury futures options expiring in February 2027, which will expire the week before the Federal Reserve's interest rate decision on January 27. As of Thursday, these three call options were the contracts with the largest open interest, with their strike prices roughly corresponding to a decline of about 110 basis points in the 10-year U.S. Treasury yield from its current level of nearly 5%.",
-     "id": "wscn-3217829"
-    },
-    {
-     "ts": 1797816343,
-     "source": "华尔街见闻",
-     "title_zh": "三大指数开盘涨跌不一，沪指低开0.17%，深成指高开0.16%，创业板指高开",
-     "body_zh": "三大指数开盘涨跌不一，沪指低开0.17%，深成指高开0.16%，创业板指高开0.24%。",
-     "url": "https://wallstreetcn.com/livenews/3218172",
-     "category": "a_share",
-     "category_zh": "A股",
-     "category_en": "A-Shares",
-     "time": "09:25",
-     "title_en": "The three major indices opened with mixed results, with the the Shanghai Composite Index opening lower by 0.17%, the Shenzhen Composite Index opening higher by 0.16%, and the ChiNext Index opening higher.",
-     "body_en": "The three major indices opened with mixed results. The the Shanghai Composite Index opened 0.17% lower, the Shenzhen Composite Index opened 0.16% higher, and the ChiNext Index opened 0.24% higher.",
-     "id": "wscn-3218172"
-    },
-    {
-     "ts": 1797810994,
-     "source": "华尔街见闻",
-     "title_zh": "经济日报金观平：防止资本异化为创新“堵门人”",
-     "body_zh": "文章指出，在创新发展的循环链条中，既需要资本的有效串联，也需要公平有序的创新生态。如果缺乏有效规制，任由资本把控产业生态接口、定义行业技术标准，甚至用算法垄断流量入口，就很难抑制以此谋取超额利润的冲动。被资本裹挟的技术优势，就可能转化为阻碍他人进入市场的封闭围墙，资本也从创新“加速器”异化为创新“堵门人”。防止资本借助技术优势构筑垄断壁垒，需要疏堵结合，推动其回归扶持创新、赋能产业的本位。",
-     "url": "https://wallstreetcn.com/livenews/3218146",
-     "category": "a_share",
-     "category_zh": "A股",
-     "category_en": "A-Shares",
-     "time": "07:56",
-     "title_en": "Economic Daily's Jin Guanping: Preventing Capital from Becoming a \"Gatekeeper\" to Innovation.",
-     "body_en": "The article points out that in the cycle of innovative development, both the effective integration of capital and a fair and orderly innovation ecosystem are needed. Without effective regulation, if capital is allowed to control the interfaces of the industry ecosystem, define industry technical standards, and even monopolize traffic gateways through algorithms, it will be difficult to curb the impulse to seek excess profits through these means. Technological advantages that are held hostage by capital may turn into closed walls that prevent others from entering the market, and capital may also transform from an innovation \"accelerator\" into an innovation \"gatekeeper.\" To prevent capital from using its technological advantages to build monopoly barriers, it is necessary to combine the easing of restrictions with the elimination of obstacles, and to encourage capital to return to its original role of supporting innovation and empowering industries.",
-     "id": "wscn-3218146"
-    },
-    {
-     "ts": 1797810833,
-     "source": "华尔街见闻",
-     "title_zh": "深水规院",
-     "body_zh": "控股股东深投控拟将所持公司部分股权无偿划转至深圳环水集团，划转完成后深圳环水集团将取代深投控成为控股股东，实际控制人仍为深圳市国资委。上述事项尚处于筹划阶段，各方尚未签署无偿划转协议。",
-     "url": "https://wallstreetcn.com/livenews/3218145",
-     "category": "a_share",
-     "category_zh": "A股",
-     "category_en": "A-Shares",
-     "time": "07:53",
-     "title_en": "Shenzhen Water Planning and Design Institute.",
-     "body_en": "The controlling shareholder, Shenzhen Investment Holdings, plans to transfer part of its equity in the company to Shenzhen Environment Group free of charge. Upon completion of the transfer, Shenzhen Environment Group will replace Shenzhen Investment Holdings as the controlling shareholder, and the actual controller will remain the Shenzhen State-owned Assets Supervision and Administration Commission. The aforementioned matters are still in the planning stage, and the parties have not yet signed a gratuitous transfer agreement.",
-     "id": "wscn-3218145"
-    },
-    {
-     "ts": 1797769453,
-     "source": "华尔街见闻",
-     "title_zh": "乌克兰大敖德萨地区港口停运五个月，外汇收入损失约85亿美元",
-     "body_zh": "据媒体测算，自7月22日以来，乌克兰敖德萨、切尔诺莫尔斯克和尤日内港口持续停运，导致乌克兰外汇收入损失约85亿美元。目前，乌克兰主要依靠铁路及多瑙河港口维持出口，第四季度农产品出口量仅能达到原计划的一半，冶金产品出口则自9月底以来完全停滞。乌克兰每日外汇收入损失已从8月的约7000万美元降至9月至12月的5000万至6000万美元。",
-     "url": "https://wallstreetcn.com/livenews/3218099",
-     "category": "commodity",
-     "category_zh": "商品",
-     "category_en": "Commodities",
-     "time": "20:24",
-     "title_en": "Ports in the Greater Odesa region of Ukraine have been shut down for five months, resulting in a loss of approximately $8.5 billion in foreign exchange revenue.",
-     "body_en": "According to media estimates, the continuous shutdown of the Ukrainian ports of Odesa, Chornomorsk, and Yuzhne since July 22 has resulted in a loss of approximately $8.5 billion in foreign exchange revenue for Ukraine. Currently, Ukraine mainly relies on railways and Danube ports to maintain its exports. In the fourth quarter, agricultural product exports will only reach half of the originally planned volume, while exports of metallurgical products have come to a complete standstill since the end of September. Ukraine's daily loss of foreign exchange revenue has decreased from approximately $70 million in August to $50–60 million from September to December.",
-     "id": "wscn-3218099"
-    },
-    {
-     "ts": 1797729468,
-     "source": "华尔街见闻",
-     "title_zh": "智利勒令英美资源集团旗下铜矿停产10天，加剧全球铜供应担忧",
-     "body_zh": "英美资源集团旗下位于智利的Los Bronces铜矿在接连发生泄漏事故、导致首都圣地亚哥饮用水受到污染后，被勒令停产10天。全球最大铜生产国智利已经接连遭遇生产受挫，该国环境监管机构此次下达的停产令进一步加剧了市场对全球铜供应的担忧。",
-     "url": "https://wallstreetcn.com/livenews/3218031",
-     "category": "commodity",
-     "category_zh": "商品",
-     "category_en": "Commodities",
-     "time": "09:17",
-     "title_en": "Chile orders Anglo American's copper mine to halt production for 10 days, exacerbating global copper supply concerns.",
-     "body_en": "Anglo American's Los Bronces copper mine in Chile has been ordered to shut down for 10 days following a series of leaks that contaminated the drinking water supply in the capital, Santiago. Chile, the world's largest copper producer, has suffered a series of production setbacks. The recent shutdown order issued by the country's environmental regulator has further heightened market concerns about global copper supply.",
-     "id": "wscn-3218031"
-    },
-    {
-     "ts": 1797811200,
-     "source": "华尔街见闻",
-     "title_zh": "中国即将发行或正在发行的地方政府债",
-     "body_zh": "中国即将发行或正在发行的地方政府债",
-     "url": "https://wallstreetcn.com/livenews/3218149",
-     "category": "bond",
-     "category_zh": "债券",
-     "category_en": "Bonds",
-     "time": "08:00",
-     "title_en": "Local government bonds in China that are about to be issued or are currently being issued.",
-     "body_en": "Local government bonds in China that are about to be issued or are currently being issued.",
-     "id": "wscn-3218149"
-    }
-   ],
-   "story": {
-    "id": "carnegie-telegraph",
-    "name_zh": "安德鲁·卡内基",
-    "name_en": "Andrew Carnegie",
-    "era": "1850s · 美国匹兹堡",
-    "title_zh": "从每周一美元二毛，到钢铁大王",
-    "title_en": "From a Dollar Twenty a Week to Steel",
-    "body_zh": "卡内基十三岁移民美国，第一份工每周挣一美元二毛。当电报信童时，他背下全城商户的名字和脸。二十几岁把全部身家压进钢铁，建成世界最大钢铁厂。晚年捐出九成财产。",
-    "body_en": "Andrew Carnegie arrived in America from Scotland at thirteen. His first job paid one dollar and twenty cents a week. As a messenger boy, he memorized every business in town. In his thirties he bet everything on steel, built the largest steel company in the world, then gave away ninety percent of it.",
-    "lines": [
-     {
-      "k": "narr",
-      "who": "Narrator",
-      "g": "N",
-      "en": "Pittsburgh, eighteen fifty. A thirteen year old Scottish immigrant starts his first job. It pays one dollar and twenty cents a week.",
-      "zh": "匹兹堡，1850 年。一个十三岁的苏格兰移民开始第一份工作，周薪一美元二毛。"
-     },
-     {
-      "k": "dial",
-      "who": "Foreman",
-      "g": "M2",
-      "en": "Boy, the telegraph office needs a messenger. Can you learn the streets?",
-      "zh": "小子，电报局要个信童。你能把街巷记熟吗？"
-     },
-     {
-      "k": "dial",
-      "who": "Carnegie",
-      "g": "M",
-      "en": "I will learn more than the streets, sir. I will learn every business in town, and every face behind the door.",
-      "zh": "先生，我记的不只是街巷。我要记住全城每一家商户，和每扇门后面的每张脸。"
-     },
-     {
-      "k": "narr",
-      "who": "Narrator",
-      "g": "N",
-      "en": "While other boys played, he drilled himself on the telegraph key, and became the fastest ear in the city.",
-      "zh": "别的孩子去玩了，他对着电报机日夜苦练，成了全城收发电报最快的人。"
-     },
-     {
-      "k": "dial",
-      "who": "Carnegie",
-      "g": "M",
-      "en": "Save it, invest it early, and when you find your industry, bet everything on it.",
-      "zh": "把钱存下来，早一点投出去。找到属于自己的行业时，就把全部身家押上去。"
-     },
-     {
-      "k": "narr",
-      "who": "Narrator",
-      "g": "N",
-      "en": "He built the largest steel company in the world. Then he gave ninety percent of it away, with one line for the history books. Dying rich is a disgrace.",
-      "zh": "他建成了世界最大的钢铁公司，然后捐出了九成财产，只留给历史一句话：带着巨富死去，是一种耻辱。"
-     }
-    ]
-   },
-   "joke": {
-    "id": "rothschild-early",
-    "tag_zh": "金融世家心得",
-    "tag_en": "Banking Family Secret",
-    "title_zh": "我是靠卖得太早赚的钱",
-    "title_en": "I Made My Fortune by Selling Too Early",
-    "body_zh": "罗斯柴尔德家族的男爵说过一句反直觉的话：我是靠卖得太早，才赚到钱的。人人都怕卖早了少赚，可他偏偏说卖早是美德。背后的道理是：没人能卖在最高点，总想赚最后一分钱的人，往往连本带利还回去。留给读者一个问题：你手里的盈利，是因为贪心多等了几天，还是因为纪律提前落袋？",
-    "body_en": "Baron Rothschild said something that sounds backwards. I made my fortune by selling too early. Everyone fears selling too soon and missing the top. He called selling early a virtue. The logic is simple. Nobody sells at the exact peak. People who chase the last penny usually return everything, and more. So here is a question worth thinking about. Your last winning trade. Did you hold longer out of greed, or exit early out of discipline?"
-   },
-   "story_audio": {
-    "file": "story.mp3",
-    "segments": [
-     {
-      "start": 0.25,
-      "dur": 11.019,
-      "k": "narr",
-      "who": "Narrator",
-      "g": "N"
-     },
-     {
-      "start": 11.819,
-      "dur": 5.385,
-      "k": "dial",
-      "who": "Foreman",
-      "g": "M2"
-     },
-     {
-      "start": 17.755,
-      "dur": 6.821,
-      "k": "dial",
-      "who": "Carnegie",
-      "g": "M"
-     },
-     {
-      "start": 25.126,
-      "dur": 7.843,
-      "k": "narr",
-      "who": "Narrator",
-      "g": "N"
-     },
-     {
-      "start": 33.519,
-      "dur": 5.397,
-      "k": "dial",
-      "who": "Carnegie",
-      "g": "M"
-     },
-     {
-      "start": 39.466,
-      "dur": 12.449,
-      "k": "narr",
-      "who": "Narrator",
-      "g": "N"
-     }
-    ]
-   },
-   "audio_ready": true,
-   "voice_plan": "intro-michael+items-michael-heart-alt-v2",
-   "audio_hashes": {
-    "intro.mp3": "009a4e147d6f",
-    "item-00.mp3": "6df441e08378",
-    "item-01.mp3": "5edd1ff3c84b",
-    "item-02.mp3": "c960bda76671",
-    "item-03.mp3": "9474899c2b6e",
-    "item-04.mp3": "5dd3fdcd0f69",
-    "item-05.mp3": "01aa4b6b9d8a",
-    "item-06.mp3": "fef5fc4b1c91",
-    "item-07.mp3": "7653f40ca99d",
-    "item-08.mp3": "c7dc6391cd0b",
-    "item-09.mp3": "d952bd3424e4",
-    "item-10.mp3": "90c83c4b670d",
-    "item-11.mp3": "8dc3c510227d",
-    "item-12.mp3": "4cca155676f3",
-    "item-13.mp3": "72b9563a2ce6",
-    "item-14.mp3": "45903de08789",
-    "item-15.mp3": "b91c1e808cf0",
-    "item-16.mp3": "5f996c35206d",
-    "item-17.mp3": "d6d9357b6d9f",
-    "story.mp3": "43361d53e05b",
-    "joke.mp3": "45ac90111c46"
-   },
-   "story_plan": "storycast-v1(N-fable,M-adam,M2-michael,F-bella,F2-nicole,F3-heart)",
-   "broadcast": {
-    "file": "broadcast.mp3",
-    "segments": [
-     {
-      "file": "intro.mp3",
-      "start": 0.0,
-      "dur": 8.395
-     },
-     {
-      "file": "item-00.mp3",
-      "start": 9.295,
-      "dur": 76.078
-     },
-     {
-      "file": "item-01.mp3",
-      "start": 86.273,
-      "dur": 24.404
-     },
-     {
-      "file": "item-02.mp3",
-      "start": 111.577,
-      "dur": 82.557
-     },
-     {
-      "file": "item-03.mp3",
-      "start": 195.035,
-      "dur": 40.337
-     },
-     {
-      "file": "item-04.mp3",
-      "start": 236.272,
-      "dur": 43.205
-     },
-     {
-      "file": "item-05.mp3",
-      "start": 280.377,
-      "dur": 37.841
-     },
-     {
-      "file": "item-06.mp3",
-      "start": 319.118,
-      "dur": 40.965
-     },
-     {
-      "file": "item-07.mp3",
-      "start": 360.983,
-      "dur": 73.747
-     },
-     {
-      "file": "item-08.mp3",
-      "start": 435.631,
-      "dur": 39.532
-     },
-     {
-      "file": "item-09.mp3",
-      "start": 476.063,
-      "dur": 41.511
-     },
-     {
-      "file": "item-10.mp3",
-      "start": 518.473,
-      "dur": 26.213
-     },
-     {
-      "file": "item-11.mp3",
-      "start": 545.586,
-      "dur": 56.999
-     },
-     {
-      "file": "item-12.mp3",
-      "start": 603.485,
-      "dur": 36.241
-     },
-     {
-      "file": "item-13.mp3",
-      "start": 640.625,
-      "dur": 65.319
-     },
-     {
-      "file": "item-14.mp3",
-      "start": 706.845,
-      "dur": 37.892
-     },
-     {
-      "file": "item-15.mp3",
-      "start": 745.637,
-      "dur": 57.086
-     },
-     {
-      "file": "item-16.mp3",
-      "start": 803.623,
-      "dur": 38.86
-     },
-     {
-      "file": "item-17.mp3",
-      "start": 843.383,
-      "dur": 11.267
      }
     ]
    }
