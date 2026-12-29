@@ -3,12 +3,568 @@ window.__BRIEF__ = {
  "meta": {
   "site_zh": "英文财经早报",
   "site_en": "The Daily Brief",
-  "updated_at": "2026-12-28 10:31",
-  "latest": "2026-12-28",
+  "updated_at": "2026-12-29 12:31",
+  "latest": "2026-12-29",
   "count": 18,
-  "mt_calls": 31
+  "mt_calls": 36
  },
  "editions": [
+  {
+   "date": "2026-12-29",
+   "weekday_en": "Tuesday",
+   "weekday_zh": "周二",
+   "generated_at": "2026-12-29 12:31",
+   "lead_en": "",
+   "lead_zh": "",
+   "indices": [
+    {
+     "name_zh": "上证指数",
+     "name_en": "SSE Composite",
+     "market": "CN",
+     "value": 3562.14,
+     "chg_pct": 0.24
+    },
+    {
+     "name_zh": "深证成指",
+     "name_en": "SZSE Component",
+     "market": "CN",
+     "value": 10346.06,
+     "chg_pct": 0.69
+    },
+    {
+     "name_zh": "创业板指",
+     "name_en": "ChiNext",
+     "market": "CN",
+     "value": 2216.87,
+     "chg_pct": 1.02
+    },
+    {
+     "name_zh": "科创50",
+     "name_en": "STAR 50",
+     "market": "CN",
+     "value": 1234.46,
+     "chg_pct": 1.85
+    },
+    {
+     "name_zh": "恒生指数",
+     "name_en": "Hang Seng",
+     "market": "HK",
+     "value": 22602.24,
+     "chg_pct": 0.98
+    },
+    {
+     "name_zh": "道琼斯",
+     "name_en": "Dow Jones",
+     "market": "US",
+     "value": 50481.92,
+     "chg_pct": -0.11
+    },
+    {
+     "name_zh": "纳斯达克",
+     "name_en": "Nasdaq",
+     "market": "US",
+     "value": 25090.63,
+     "chg_pct": -0.38
+    },
+    {
+     "name_zh": "标普500",
+     "name_en": "S&P 500",
+     "market": "US",
+     "value": 7418.97,
+     "chg_pct": -0.16
+    }
+   ],
+   "items": [
+    {
+     "ts": 1798507313,
+     "source": "华尔街见闻",
+     "title_zh": "中国央行进行1030亿元人民币隔夜逆回购操作，操作利率1.25%",
+     "body_zh": "中国央行公开市场今日净回笼1530亿元人民币。",
+     "url": "https://wallstreetcn.com/livenews/3222129",
+     "category": "bond",
+     "category_zh": "债券",
+     "category_en": "Bonds",
+     "time": "09:21",
+     "title_en": "The PBOC conducts a RMB 103 billion overnight reverse share buyback operation at an operation rate of 1.25%.",
+     "body_en": "Today, the People's Bank of China (PBOC) withdrew a net RMB 153 billion from the open market.",
+     "id": "wscn-3222129"
+    },
+    {
+     "ts": 1798502000,
+     "source": "华尔街见闻",
+     "title_zh": "美国股票基金创五周来最大单周资金净流入规模",
+     "body_zh": "数据显示，截至12月23日的一周，美国股票基金吸引了强劲的需求，投资者对稳健的盈利基本面抱有信心并跟随股市涨势买入，暂时淡化了对人工智能(AI)交易以及美联储进一步加息前景的担忧。LSEG理柏数据显示，当周投资者净买入344.5亿美元美国股票基金，为11月18日以来最大单周净买入规模。",
+     "url": "https://wallstreetcn.com/livenews/3222101",
+     "category": "us_market",
+     "category_zh": "美股",
+     "category_en": "US Markets",
+     "time": "07:53",
+     "title_en": "U.S. equity funds see largest weekly net inflow in five weeks.",
+     "body_en": "Data shows that in the week ending December 23, U.S. equity funds attracted strong demand. Investors, confident in robust earnings fundamentals, bought into the stock market rally, temporarily easing concerns about AI trading and the prospect of further interest rate hikes by the Federal Reserve. According to LSEG Lipper data, investors made net purchases of $34.45 billion in U.S. equity funds during that week, marking the largest single-week net inflow since November 18.",
+     "id": "wscn-3222101"
+    },
+    {
+     "ts": 1798511383,
+     "source": "华尔街见闻",
+     "title_zh": "AIDC全场景功率半导体第一股，瑶芯微正式登陆港交所，首日高开逾92%",
+     "body_zh": "瑶芯微今日于港交所主板正式挂牌交易，首日高开92%，市值96亿港元。公司成立于2019年，为国产第三代半导体领军企业，于2023年入选国家级专精特新“小巨人”。公司主营碳化硅等功率器件、MEMS音频芯片，产品面向车载、AI数据中心、消费电子等领域。本次全球发售1893.51万股H股，发行价最高不超32.0港元/股。本次IPO募资将主要投向碳化硅等功率半导体研发、车规及AI数据中心产品迭代、补充营运资金。",
+     "url": "https://wallstreetcn.com/livenews/3222175",
+     "category": "hk_market",
+     "category_zh": "港股",
+     "category_en": "HK Markets",
+     "time": "10:29",
+     "title_en": "Yaoxin Micro, the leading all-scenario power semiconductor stock in AIDC, officially listed on the Hong Kong Stock Exchange, opening over 92% higher on its first day.",
+     "body_en": "Yaoxin Micro officially listed on the Main Board of the Hong Kong Stock Exchange today, opening 92% higher on its first day with a market capitalization of HK$9.6 billion. Founded in 2019, the company is a leading domestic third-generation semiconductor enterprise and was selected as a national \"Little Giant\" enterprise specializing in niche, high-end, and innovative products in 2023. The company mainly focuses on power devices such as silicon carbide and MEMS audio chips, with products targeting sectors like automotive, AI data centers, and consumer electronics. This global offering involves 18.9351 million H shares, with a maximum issue price not exceeding HK$32.00 per share. The funds raised from this IPO will mainly be invested in the R&D of power semiconductors such as silicon carbide, the iteration of automotive and AI data center products, and the replenishment of working capital.",
+     "id": "wscn-3222175"
+    },
+    {
+     "ts": 1798500002,
+     "source": "华尔街见闻",
+     "title_zh": "华尔街见闻早餐 | 2026年12月29日",
+     "body_zh": "美袭古巴冲击“圣诞行情”，美股三大指数收跌，纳指跌0.4%；美元走强，日元触及7月以来最低，大宗商品承压。 美军对古巴实施“精准打击”！哈瓦那港军事设施遭摧毁。美军袭古巴后首次记者会：特朗普称行动目标已达成，威胁报复将遭“毁灭性”打击。 美国11月商品贸易逆差创历史新高，AI投资热潮推高进口，四季度GDP再添压力。 中国将自明年1月起降低部分关键零部件、矿产资源品等商品的进口关税。",
+     "url": "https://wallstreetcn.com/livenews/3222088",
+     "category": "us_market",
+     "category_zh": "美股",
+     "category_en": "US Markets",
+     "time": "07:20",
+     "title_en": "Wall Street Journal Breakfast | December 29, 2026.",
+     "body_en": "The U.S. attack on Cuba has impacted the \"Christmas rally,\" with the three major U.S. stock indices closing lower, and the Nasdaq falling by 0.4%. The U.S. dollar has strengthened, the Japanese yen has hit its lowest level since July, and commodities are under pressure. The U.S. military has launched a \"precision strike\" on Cuba! Military facilities in the Port of Havana were destroyed. First press conference after the U.S. military's attack on Cuba: Trump stated that the operation's objectives had been achieved, and any threats of retaliation would face a \"devastating\" response. The U.S. trade deficit in goods hit a record high in November, as the AI investment boom drove up imports, adding further pressure to Q4 GDP. Starting from January next year, China will reduce import tariffs on certain key components, mineral resources, and other commodities.",
+     "id": "wscn-3222088"
+    },
+    {
+     "ts": 1798512811,
+     "source": "华尔街见闻",
+     "title_zh": "王毅谈中美关系：元首外交是定盘星，相互尊重是稳定锚，实际行动是推进器",
+     "body_zh": "12月29日，中共中央政治局委员、外交部长王毅在北京出席2026年国际形势与中国外交研讨会开幕式并发表演讲。 谈及今年中美元首四次会晤，王毅表示，一年来的实践和进展深刻启示了，发展中美关系，元首外交是定盘星，相互尊重是稳定锚，实际行动是推进器。",
+     "url": "https://wallstreetcn.com/livenews/3222190",
+     "category": "a_share",
+     "category_zh": "A股",
+     "category_en": "A-Shares",
+     "time": "10:53",
+     "title_en": "Wang Yi on China-U.S. Relations: Head-of-State Diplomacy Is the Guiding Star, Mutual Respect Is the Stabilizing Anchor, and Concrete Actions Are the Driving Force.",
+     "body_en": "On December 29, Wang Yi, member of the Political Bureau of the CPC Central Committee and Minister of Foreign Affairs, attended the opening ceremony of the 2026 Symposium on the International Situation and China's Diplomacy in Beijing and delivered a speech. Regarding the four meetings between the leaders of China and the United States this year, Wang Yi stated that the past year's experiences and progress have provided profound insights. In developing China-U.S. relations, summit diplomacy serves as the guiding star, mutual respect acts as the stabilizing anchor, and concrete actions function as the driving force.",
+     "id": "wscn-3222190"
+    },
+    {
+     "ts": 1798512563,
+     "source": "华尔街见闻",
+     "title_zh": "手机产业链股全线上涨，存储涨价趋缓+AI创新共振",
+     "body_zh": "港股手机产业链股集体上涨，其中，建滔集团大涨7.5%，华虹宏力涨近5%，丘钛科技涨3%，伟仕佳杰涨2.8%，瑞声科技、舜宇光学、富智康集团涨2.3%，高伟电子、天工国际、TCL电子跟涨。 消息面上，近期存储涨价出现趋缓迹象。分析指出，2027年随着NAND价格企稳并逐步回落、DRAM涨势收敛，消费电子的终端成本压力有望缓解，PC与智能手机产业链存在补库与盈利修复的空间。",
+     "url": "https://wallstreetcn.com/livenews/3222187",
+     "category": "hk_market",
+     "category_zh": "港股",
+     "category_en": "HK Markets",
+     "time": "10:49",
+     "title_en": "All Stocks in the Mobile Phone Industry Chain Rise, Storage Price Increases Slow Down + AI Innovation Resonance.",
+     "body_en": "Hong Kong-listed stocks in the mobile phone industry chain rose collectively. Among them, Kingboard Chemical Holdings Group surged by 7.5%, Huahong Grace Semiconductor Manufacturing rose by nearly 5%, Qtech rose by 3%, VSTECS Holdings rose by 2.8%, GoerTek, Sunny Optical Technology, and FIH Mobile rose by 2.3%, and GoerTek, Tianqi Lithium, and TCL Electronics also rose. In terms of news, there have been signs of a slowdown in recent memory price increases. Analysts point out that in 2027, as NAND prices stabilize and gradually decline, and the upward trend in DRAM prices moderates, the cost pressure on consumer electronics terminals is expected to ease. There is room for inventory replenishment and profit recovery in the PC and smartphone supply chains.",
+     "id": "wscn-3222187"
+    },
+    {
+     "ts": 1798497213,
+     "source": "华尔街见闻",
+     "title_zh": "Strategy暂停买入比特币，回购优先股",
+     "body_zh": "Michael Saylor旗下Strategy Inc.在连续八周买入后暂停了比特币增持，已经回购2.43亿美元的优先股，与此同时这家全球最大的加密货币企业持有者未实现亏损已扩大至约230亿美元。Strategy持有约420亿美元的比特币，平均成本约为每枚75,300美元，该公司利用出售普通股所得资金用于回购并补充现金储备。",
+     "url": "https://wallstreetcn.com/livenews/3222071",
+     "category": "us_market",
+     "category_zh": "美股",
+     "category_en": "US Markets",
+     "time": "06:33",
+     "title_en": "Strategy pauses Bitcoin purchases, prioritizes share buyback.",
+     "body_en": "Michael Saylor's Strategy Inc.After eight consecutive weeks of purchases, it has paused its Bitcoin accumulation and has already bought back $243 million worth of preferred shares. Meanwhile, the unrealized losses of this world's largest cryptocurrency holding company have grown to approximately $23 billion. Strategy holds approximately $42 billion worth of Bitcoin, with an average cost of about $75,300 per coin. The company used the proceeds from the sale of common stock for share buybacks and to replenish its cash reserves.",
+     "id": "wscn-3222071"
+    },
+    {
+     "ts": 1798498283,
+     "source": "华尔街见闻",
+     "title_zh": "房企融资渠道持续优化，今年境内地产债发行超4300亿元",
+     "body_zh": "截至12月28日，今年以来，境内地产债发行总额为4346.88亿元。证监会8月28日发布的《关于资本市场支持构建房地产发展新模式的意见》提出，支持房地产开发企业发行公司债券募集资金主要用于符合政策要求的房地产项目。据中指研究院统计，截至目前，《意见》发布后已有7家企业在政策支持下进入发债流程，申报规模合计968.33亿元，其中3家获得批复，2家已实际发行。（证券日报）",
+     "url": "https://wallstreetcn.com/livenews/3222079",
+     "category": "bond",
+     "category_zh": "债券",
+     "category_en": "Bonds",
+     "time": "06:51",
+     "title_en": "Financing channels for real estate companies continue to be optimized, with domestic real estate bond issuances exceeding RMB 430 billion this year.",
+     "body_en": "As of December 28, the total issuance of domestic real estate bonds this year amounted to RMB 434.688 billion. The \"Opinions on the Capital Market's Support for Establishing a New Model of Real Estate Development\" issued by the CSRC on August 28 proposed supporting real estate development enterprises in issuing corporate bonds to raise funds primarily for real estate projects that meet policy requirements. According to statistics from the China Index Academy, as of now, since the release of the \"Opinions,\" seven companies have entered the bond issuance process with policy support, with a total declared amount of 96.833 billion yuan. Among them, three have received approval, and two have actually issued bonds. (Securities Daily).",
+     "id": "wscn-3222079"
+    },
+    {
+     "ts": 1798510630,
+     "source": "华尔街见闻",
+     "title_zh": "摩尔线程宣布全国产化“庐山”工程，坚定看好本土半导体产业链发展前景",
+     "body_zh": "12月29日，摩尔线程在MDC 2026上宣布全国产化“庐山”工程，贯穿芯片设计、晶圆制造、封装测试、模组与加速卡、整机服务器、超节点及智算集群，打通先进算力全链条国产化。据悉，公司早在2023年已启动供应链国产化布局，并始终坚持以自主创新推动核心技术突破，坚定看好中国本土半导体产业链的发展前景。（硬AI）",
+     "url": "https://wallstreetcn.com/livenews/3222170",
+     "category": "a_share",
+     "category_zh": "A股",
+     "category_en": "A-Shares",
+     "time": "10:17",
+     "title_en": "Moore Threads announces the fully domestically produced \"Lushan\" project, firmly optimistic about the development prospects of the domestic semiconductor industry chain.",
+     "body_en": "On December 29, at MDC 2026, Moore Threads announced the fully domestically produced \"Lushan\" project, which encompasses chip design, wafer fabrication, packaging and testing, modules and accelerator cards, complete servers, supernodes, and intelligent computing clusters, thereby achieving the full domestic production of the advanced computing power chain. It is understood that the company began its localization of the supply chain as early as 2023 and has consistently adhered to driving breakthroughs in core technologies through independent innovation, maintaining strong confidence in the development prospects of China's domestic semiconductor industry chain. (Hard AI).",
+     "id": "wscn-3222170"
+    },
+    {
+     "ts": 1798517409,
+     "source": "华尔街见闻",
+     "title_zh": "李强会见缅甸总统敏昂莱",
+     "body_zh": "国务院总理李强29日在广西桂林会见来华出席澜沧江－湄公河合作第五次领导人会议的缅甸总统敏昂莱。 李强指出，中方愿同缅方高质量共建“一带一路”，充分发挥中缅经济走廊联委会机制作用，扎实推进重点项目建设，释放双边贸易潜力，拓展能源、电动汽车等领域合作，争取更多务实成果。中方支持中国企业赴缅投资，希望缅方为中方人员、机构和项目安全提供更有力保障，加大力度打击网赌电诈。",
+     "url": "https://wallstreetcn.com/livenews/3222224",
+     "category": "a_share",
+     "category_zh": "A股",
+     "category_en": "A-Shares",
+     "time": "12:10",
+     "title_en": "Li Qiang Meets with Myanmar President Min Aung Hlaing.",
+     "body_en": "On the 29th, Premier Li Qiang of the State Council met with Myanmar President Min Aung Hlaing in Guilin, Guangxi, who was visiting China to attend the Fifth Lancang-Mekong Cooperation Leaders' Meeting. Li Qiang stated that China is willing to work with Myanmar to jointly build the Belt and Road Initiative with high quality, fully leverage the role of the China-Myanmar Economic Corridor Joint Committee mechanism, steadily advance the construction of key projects, unleash the potential of bilateral trade, expand cooperation in areas such as energy and electric vehicles, and strive for more pragmatic outcomes. The Chinese side supports Chinese enterprises in investing in Myanmar and hopes that the Myanmar side will provide stronger safeguards for the safety of Chinese personnel, institutions, and projects, and intensify efforts to combat online gambling and telecom fraud.",
+     "id": "wscn-3222224"
+    },
+    {
+     "ts": 1798516090,
+     "source": "华尔街见闻",
+     "title_zh": "摩尔线程创始人称中美AI算力1:7，差距要靠芯片填补",
+     "body_zh": "摩尔线程创始人、董事长兼CEO张建中在摩尔线程MUSA开发者大会上表示，预计2027年5万亿以上参数的模型才能参与竞争，10万亿以上参数的模型才可能跻身全球前三，而美国与中国的AI算力是7:1，这个差距必须通过芯片去填补。（一财）",
+     "url": "https://wallstreetcn.com/livenews/3222215",
+     "category": "a_share",
+     "category_zh": "A股",
+     "category_en": "A-Shares",
+     "time": "11:48",
+     "title_en": "Founder of Moore Threads states that the ratio of AI computing power between China and the United States is 1:7, and the gap needs to be bridged by chips.",
+     "body_en": "Zhang Jianzhong, founder, chairman, and CEO of Moore Threads, stated at the Moore Threads MUSA Developer Conference that it is expected that models with over 5 trillion parameters will be competitive by 2027, and models with over 10 trillion parameters may rank among the top three globally. He further noted that the AI computing power ratio between the United States and China is 7:1, and this gap must be bridged through advancements in chip technology. (Caijing).",
+     "id": "wscn-3222215"
+    },
+    {
+     "ts": 1798515051,
+     "source": "华尔街见闻",
+     "title_zh": "12月29日午间收评：双创指数均涨超1%，网络安全概念集体爆发",
+     "body_zh": "1、市场早间低开回升，创业板指涨超1%，科创50指数涨近2%。网络安全概念集体爆发，奇安信、飞天诚信、东方中科、中国长城等十余股涨停。半导体芯片股拉升，国芯科技、摩尔线程、同有科技涨超10%。算力硬件股继续反弹，星网锐捷、可川科技等涨停。下跌方面，电池产业链走低，雄韬股份、野马电池盘中跌停。个股涨多跌少，沪深京三市超3600股飘红，上午半天成交7661亿。",
+     "url": "https://wallstreetcn.com/livenews/3222207",
+     "category": "macro",
+     "category_zh": "宏观",
+     "category_en": "Macro",
+     "time": "11:30",
+     "title_en": "Midday Review for December 29: Both Innovation and Entrepreneurship Indices Rise by Over 1%, Cybersecurity Concepts Collectively Surge.",
+     "body_en": "1. The market opened lower in the morning but then rebounded. The ChiNext Index rose by over 1%, and the STAR 50 Index rose by nearly 2%. Cybersecurity stocks experienced a collective surge, with more than a dozen stocks, including Qi An Xin, Feitian Technologies, Orient Securities, and China Great Wall, hitting their daily limit. Semiconductor chip stocks rose, with Guoxin Technology, Moore Threads, and Tongyu Technology gaining over 10%. Computing power hardware stocks continued to rebound, with Ruijie Networks, Keshun Technology, and others hitting the daily limit. In terms of declines, the battery industry chain fell, with Xiongtao Co., Ltd. and Mustang Battery hitting their daily limit down during trading. More stocks rose than fell, with over 3,600 stocks in the Shanghai, Shenzhen, and Beijing markets showing gains. The trading volume in the morning session reached 766.1 billion yuan.",
+     "id": "wscn-3222207"
+    },
+    {
+     "ts": 1798513135,
+     "source": "华尔街见闻",
+     "title_zh": "创业板指、科创50均涨超1%，沪指涨0.13%，深成指涨0.69%，网络安全",
+     "body_zh": "创业板指、科创50均涨超1%，沪指涨0.13%，深成指涨0.69%，网络安全、量子科技、算力硬件、半导体芯片等方向领涨，沪深京三市上涨个股近3500只。",
+     "url": "https://wallstreetcn.com/livenews/3222193",
+     "category": "macro",
+     "category_zh": "宏观",
+     "category_en": "Macro",
+     "time": "10:58",
+     "title_en": "The ChiNext Index and the STAR 50 Index both rose by over 1%, the the Shanghai Composite Index rose by 0.13%, the Shenzhen Composite Index rose by 0.69%, Cybersecurity.",
+     "body_en": "The ChiNext Index and the STAR 50 Index both rose by over 1%. The the Shanghai Composite Index rose by 0.13%, and the Shenzhen Component Index rose by 0.69%. Sectors such as cybersecurity, quantum technology, computing power hardware, and semiconductor chips led the gains. Nearly 3,500 stocks in the Shanghai, Shenzhen, and Beijing markets rose.",
+     "id": "wscn-3222193"
+    },
+    {
+     "ts": 1798518125,
+     "source": "新浪财经",
+     "title_zh": "美国发出通知要求重新考虑前往古巴的旅行计划",
+     "body_zh": "美国国务院领事事务局官网发布最新通知，鉴于古巴当地存在动荡局势、犯罪问题、电力供应不稳定，以及美国对当地旅游活动实施的相关禁令...",
+     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfumfk9869874.shtml",
+     "category": "macro",
+     "category_zh": "宏观",
+     "category_en": "Macro",
+     "time": "12:22",
+     "title_en": "The United States issues an advisory asking people to reconsider their travel plans to Cuba.",
+     "body_en": "The official website of the Consular Affairs Bureau of the State Council of the United States has issued a recent notice stating that, due to the volatile situation, crime, and unstable power supply in Cuba, as well as the relevant bans imposed by the United States on local tourism activities...",
+     "id": "sina-comos:nkfumfk9869874"
+    },
+    {
+     "ts": 1798518086,
+     "source": "华尔街见闻",
+     "title_zh": "摩尔线程推出具身智能全栈平台并成立伙伴联盟",
+     "body_zh": "摩尔线程在MDC 2026上推出面向物理AI打造的具身智能全栈平台MT LambdaX，打通仿真、训练与部署全流程，以“一个平台、一站开发、一键部署”推动物理AI发展。同时，摩尔线程发起成立“LambdaX 伙伴联盟”。发布会现场，搭载MTT E300 AI模组的人形机器人登台互动，依托“云端S5000训练+端侧E300部署”，展示了全身运动控制模型Anchor 1的端侧落地能力。",
+     "url": "https://wallstreetcn.com/livenews/3222226",
+     "category": "macro",
+     "category_zh": "宏观",
+     "category_en": "Macro",
+     "time": "12:21",
+     "title_en": "Moore Threads Launches Embodied Intelligence Full-Stack Platform and Establishes Partner Alliance.",
+     "body_en": "At MDC 2026, Moore Threads launched MT LambdaX, an embodied intelligence full-stack platform designed for physical AI. It integrates the entire process of simulation, training, and deployment, promoting the development of physical AI with \"one platform, one-stop development, and one-click deployment.\" At the same time, Moore Threads initiated the establishment of the \"LambdaX Partner Alliance.\" At the launch event, a humanoid robot equipped with the MTT E300 AI module took the stage for an interactive demonstration. Leveraging \"cloud-based S5000 training + edge-side E300 deployment,\" it showcased the edge-side implementation capabilities of the Anchor 1 full-body motion control model.",
+     "id": "wscn-3222226"
+    },
+    {
+     "ts": 1798468320,
+     "source": "华尔街见闻",
+     "title_zh": "美股开盘：纳斯达克100指数跌0.7%，半导体指数跌1.4%，军工概念股走高",
+     "body_zh": "美股盘初，英伟达跌2.1%，SK海力士ADR跌4.3%，闪迪跌4%，美光跌4.5%，Ceberas系统、CoreWeave、Nebius集团、Lumentum等至多跌4%，阿斯麦ADR涨0.9%。 存储芯片指数盘初跌超3.09%，光通信网络指数跌约2.31%。 戴尔科技跌4%，该公司股价继续纠缠于200日均线附近。 美国总统特朗普对古巴发动军事袭击之际，埃克森美孚涨0.9%，雪佛龙涨0.8%。",
+     "url": "https://wallstreetcn.com/livenews/3221912",
+     "category": "commodity",
+     "category_zh": "商品",
+     "category_en": "Commodities",
+     "time": "22:32",
+     "title_en": "U.S. Stock Market Opens: Nasdaq 100 Index Falls 0.7%, Semiconductor Index Drops 1.4%, Defense Industry Stocks Rise.",
+     "body_en": "At the start of U.S. trading, Nvidia fell 2.1%, SK Hynix ADR fell 4.3%, SanDisk fell 4%, Micron fell 4.5%, and Ceberas Systems, CoreWeave, Nebius Group, Lumentum, and others fell by up to 4%. ASML ADR rose 0.9%. The memory chip index fell by more than 3.09% at the open, while the optical communication network index fell by about 2.31%. Dell Technologies fell 4%, with its share price continuing to hover around the 200-day moving average. As U.S. President Trump launched a military strike on Cuba, ExxonMobil rose 0.9% and Chevron rose 0.8%.",
+     "id": "wscn-3221912"
+    },
+    {
+     "ts": 1798494798,
+     "source": "华尔街见闻",
+     "title_zh": "国际金价跌超1.2%，测试3600美元关口",
+     "body_zh": "周一（12月28日）纽约尾盘，现货黄金跌1.24%，报3594.12美元/盎司，亚太早盘显著下跌，北京时间10:30以来持续震荡于3600美元整数位心理关口附近，50日均线已下移至3814.80美元。 现货白银跌1.76%，报41.8776美元/盎司，整体也呈现出长尾L形走势，50日均线已下移至47.2373美元。",
+     "url": "https://wallstreetcn.com/livenews/3222055",
+     "category": "commodity",
+     "category_zh": "商品",
+     "category_en": "Commodities",
+     "time": "05:53",
+     "title_en": "International gold prices fall over 1.2%, testing the $3,600 mark.",
+     "body_en": "At the close of trading in New York on Monday (December 28), spot gold fell by 1.24% to $3,594.12/oz. It dropped significantly during the early Asia-Pacific session and has been fluctuating around the psychological $3,600 mark since 10:30 a.m. Beijing time. The 50-day moving average has shifted down to $3,814.80. Spot silver fell by 1.76% to $41.8776/oz, also showing a long-tailed L-shaped trend, with the 50-day moving average shifting down to $47.2373.",
+     "id": "wscn-3222055"
+    },
+    {
+     "ts": 1798492427,
+     "source": "华尔街见闻",
+     "title_zh": "美股大类资产类ETF多数收跌，大豆基金跌超1.6%，黄金ETF跌1%",
+     "body_zh": "周一（12月28日），恐慌指数做多收跌3.38%，大豆基金跌1.64%，农产品基金跌1.12%，黄金ETF跌1.03%，新兴市场ETF跌0.6%，日元做多跌0.52%，欧元做多跌0.38%，纳斯达克100 ETF、罗素2000指数ETF跌0.32%，巴克莱美国可转债ETF跌0.22%，道指ETF跌0.09%。",
+     "url": "https://wallstreetcn.com/livenews/3222046",
+     "category": "commodity",
+     "category_zh": "商品",
+     "category_en": "Commodities",
+     "time": "05:13",
+     "title_en": "Most US broad asset class ETFs closed lower, with soybean funds down over 1.6% and gold ETFs down 1%.",
+     "body_en": "On Monday (December 28), long positions in the VIX Index fell by 3.38%, the Soybean Fund fell by 1.64%, the Agricultural Products Fund fell by 1.12%, the Gold ETF fell by 1.03%, the Emerging Markets ETF fell by 0.6%, long positions in the Japanese yen fell by 0.52%, long positions in the euro fell by 0.38%, the Nasdaq 100 ETF and the Russell 2000 Index ETF fell by 0.32%, the Barclays U.S. Convertible Bond ETF fell by 0.22%, and the Dow Jones ETF fell by 0.09%.",
+     "id": "wscn-3222046"
+    }
+   ],
+   "story": {
+    "id": "carnegie-telegraph",
+    "name_zh": "安德鲁·卡内基",
+    "name_en": "Andrew Carnegie",
+    "era": "1850s · 美国匹兹堡",
+    "title_zh": "从每周一美元二毛，到钢铁大王",
+    "title_en": "From a Dollar Twenty a Week to Steel",
+    "body_zh": "卡内基十三岁移民美国，第一份工每周挣一美元二毛。当电报信童时，他背下全城商户的名字和脸。二十几岁把全部身家压进钢铁，建成世界最大钢铁厂。晚年捐出九成财产。",
+    "body_en": "Andrew Carnegie arrived in America from Scotland at thirteen. His first job paid one dollar and twenty cents a week. As a messenger boy, he memorized every business in town. In his thirties he bet everything on steel, built the largest steel company in the world, then gave away ninety percent of it.",
+    "lines": [
+     {
+      "k": "narr",
+      "who": "Narrator",
+      "g": "N",
+      "en": "Pittsburgh, eighteen fifty. A thirteen year old Scottish immigrant starts his first job. It pays one dollar and twenty cents a week.",
+      "zh": "匹兹堡，1850 年。一个十三岁的苏格兰移民开始第一份工作，周薪一美元二毛。"
+     },
+     {
+      "k": "dial",
+      "who": "Foreman",
+      "g": "M2",
+      "en": "Boy, the telegraph office needs a messenger. Can you learn the streets?",
+      "zh": "小子，电报局要个信童。你能把街巷记熟吗？"
+     },
+     {
+      "k": "dial",
+      "who": "Carnegie",
+      "g": "M",
+      "en": "I will learn more than the streets, sir. I will learn every business in town, and every face behind the door.",
+      "zh": "先生，我记的不只是街巷。我要记住全城每一家商户，和每扇门后面的每张脸。"
+     },
+     {
+      "k": "narr",
+      "who": "Narrator",
+      "g": "N",
+      "en": "While other boys played, he drilled himself on the telegraph key, and became the fastest ear in the city.",
+      "zh": "别的孩子去玩了，他对着电报机日夜苦练，成了全城收发电报最快的人。"
+     },
+     {
+      "k": "dial",
+      "who": "Carnegie",
+      "g": "M",
+      "en": "Save it, invest it early, and when you find your industry, bet everything on it.",
+      "zh": "把钱存下来，早一点投出去。找到属于自己的行业时，就把全部身家押上去。"
+     },
+     {
+      "k": "narr",
+      "who": "Narrator",
+      "g": "N",
+      "en": "He built the largest steel company in the world. Then he gave ninety percent of it away, with one line for the history books. Dying rich is a disgrace.",
+      "zh": "他建成了世界最大的钢铁公司，然后捐出了九成财产，只留给历史一句话：带着巨富死去，是一种耻辱。"
+     }
+    ]
+   },
+   "joke": {
+    "id": "rothschild-early",
+    "tag_zh": "金融世家心得",
+    "tag_en": "Banking Family Secret",
+    "title_zh": "我是靠卖得太早赚的钱",
+    "title_en": "I Made My Fortune by Selling Too Early",
+    "body_zh": "罗斯柴尔德家族的男爵说过一句反直觉的话：我是靠卖得太早，才赚到钱的。人人都怕卖早了少赚，可他偏偏说卖早是美德。背后的道理是：没人能卖在最高点，总想赚最后一分钱的人，往往连本带利还回去。留给读者一个问题：你手里的盈利，是因为贪心多等了几天，还是因为纪律提前落袋？",
+    "body_en": "Baron Rothschild said something that sounds backwards. I made my fortune by selling too early. Everyone fears selling too soon and missing the top. He called selling early a virtue. The logic is simple. Nobody sells at the exact peak. People who chase the last penny usually return everything, and more. So here is a question worth thinking about. Your last winning trade. Did you hold longer out of greed, or exit early out of discipline?"
+   },
+   "story_audio": {
+    "file": "story.mp3",
+    "segments": [
+     {
+      "start": 0.25,
+      "dur": 11.019,
+      "k": "narr",
+      "who": "Narrator",
+      "g": "N"
+     },
+     {
+      "start": 11.819,
+      "dur": 5.385,
+      "k": "dial",
+      "who": "Foreman",
+      "g": "M2"
+     },
+     {
+      "start": 17.755,
+      "dur": 6.821,
+      "k": "dial",
+      "who": "Carnegie",
+      "g": "M"
+     },
+     {
+      "start": 25.126,
+      "dur": 7.843,
+      "k": "narr",
+      "who": "Narrator",
+      "g": "N"
+     },
+     {
+      "start": 33.519,
+      "dur": 5.397,
+      "k": "dial",
+      "who": "Carnegie",
+      "g": "M"
+     },
+     {
+      "start": 39.466,
+      "dur": 12.449,
+      "k": "narr",
+      "who": "Narrator",
+      "g": "N"
+     }
+    ]
+   },
+   "audio_ready": true,
+   "voice_plan": "intro-michael+items-michael-heart-alt-v2",
+   "audio_hashes": {
+    "intro.mp3": "5a43c521d97b",
+    "item-00.mp3": "0acb9418255b",
+    "item-01.mp3": "2ce3bc61be20",
+    "item-02.mp3": "f50453b8f74c",
+    "item-03.mp3": "8184b2475926",
+    "item-04.mp3": "83056104a429",
+    "item-05.mp3": "2e4702b718af",
+    "item-06.mp3": "d6517b41614d",
+    "item-07.mp3": "7d5a40d7000a",
+    "item-08.mp3": "02a4d57022d2",
+    "item-09.mp3": "e29e71aca5df",
+    "item-10.mp3": "92957bd856c7",
+    "item-11.mp3": "7db6e9edfcd7",
+    "item-12.mp3": "fbbcd02c0d20",
+    "item-13.mp3": "ae6f24b054f7",
+    "item-14.mp3": "dc19e744800b",
+    "item-15.mp3": "b0ec0aa498ad",
+    "item-16.mp3": "0fd03c458176",
+    "item-17.mp3": "723ce019b6d6",
+    "story.mp3": "43361d53e05b",
+    "joke.mp3": "45ac90111c46"
+   },
+   "story_plan": "storycast-v1(N-fable,M-adam,M2-michael,F-bella,F2-nicole,F3-heart)",
+   "broadcast": {
+    "file": "broadcast.mp3",
+    "segments": [
+     {
+      "file": "intro.mp3",
+      "start": 0.0,
+      "dur": 8.502
+     },
+     {
+      "file": "item-00.mp3",
+      "start": 9.402,
+      "dur": 20.439
+     },
+     {
+      "file": "item-01.mp3",
+      "start": 30.741,
+      "dur": 39.889
+     },
+     {
+      "file": "item-02.mp3",
+      "start": 71.529,
+      "dur": 87.271
+     },
+     {
+      "file": "item-03.mp3",
+      "start": 159.7,
+      "dur": 66.688
+     },
+     {
+      "file": "item-04.mp3",
+      "start": 227.288,
+      "dur": 60.413
+     },
+     {
+      "file": "item-05.mp3",
+      "start": 288.601,
+      "dur": 66.748
+     },
+     {
+      "file": "item-06.mp3",
+      "start": 356.249,
+      "dur": 46.839
+     },
+     {
+      "file": "item-07.mp3",
+      "start": 403.989,
+      "dur": 64.538
+     },
+     {
+      "file": "item-08.mp3",
+      "start": 469.427,
+      "dur": 64.098
+     },
+     {
+      "file": "item-09.mp3",
+      "start": 534.425,
+      "dur": 61.448
+     },
+     {
+      "file": "item-10.mp3",
+      "start": 596.773,
+      "dur": 46.877
+     },
+     {
+      "file": "item-11.mp3",
+      "start": 644.549,
+      "dur": 76.775
+     },
+     {
+      "file": "item-12.mp3",
+      "start": 722.225,
+      "dur": 49.078
+     },
+     {
+      "file": "item-13.mp3",
+      "start": 772.203,
+      "dur": 25.651
+     },
+     {
+      "file": "item-14.mp3",
+      "start": 798.753,
+      "dur": 62.947
+     },
+     {
+      "file": "item-15.mp3",
+      "start": 862.6,
+      "dur": 63.221
+     },
+     {
+      "file": "item-16.mp3",
+      "start": 926.721,
+      "dur": 56.76
+     },
+     {
+      "file": "item-17.mp3",
+      "start": 984.381,
+      "dur": 57.471
+     }
+    ]
+   }
+  },
   {
    "date": "2026-12-28",
    "weekday_en": "Monday",
@@ -3313,562 +3869,6 @@ window.__BRIEF__ = {
       "file": "item-17.mp3",
       "start": 840.412,
       "dur": 28.5
-     }
-    ]
-   }
-  },
-  {
-   "date": "2026-12-22",
-   "weekday_en": "Tuesday",
-   "weekday_zh": "周二",
-   "generated_at": "2026-12-22 11:38",
-   "lead_en": "",
-   "lead_zh": "",
-   "indices": [
-    {
-     "name_zh": "上证指数",
-     "name_en": "SSE Composite",
-     "market": "CN",
-     "value": 3607.21,
-     "chg_pct": -0.47
-    },
-    {
-     "name_zh": "深证成指",
-     "name_en": "SZSE Component",
-     "market": "CN",
-     "value": 10702.73,
-     "chg_pct": -1.2
-    },
-    {
-     "name_zh": "创业板指",
-     "name_en": "ChiNext",
-     "market": "CN",
-     "value": 2320.79,
-     "chg_pct": -1.88
-    },
-    {
-     "name_zh": "科创50",
-     "name_en": "STAR 50",
-     "market": "CN",
-     "value": 1305.61,
-     "chg_pct": -1.83
-    },
-    {
-     "name_zh": "恒生指数",
-     "name_en": "Hang Seng",
-     "market": "HK",
-     "value": 22285.54,
-     "chg_pct": 0.32
-    },
-    {
-     "name_zh": "道琼斯",
-     "name_en": "Dow Jones",
-     "market": "US",
-     "value": 49799.83,
-     "chg_pct": 0.45
-    },
-    {
-     "name_zh": "纳斯达克",
-     "name_en": "Nasdaq",
-     "market": "US",
-     "value": 25017.28,
-     "chg_pct": 0.52
-    },
-    {
-     "name_zh": "标普500",
-     "name_en": "S&P 500",
-     "market": "US",
-     "value": 7349.16,
-     "chg_pct": 0.66
-    }
-   ],
-   "items": [
-    {
-     "ts": 1797901036,
-     "source": "华尔街见闻",
-     "title_zh": "中信证券：预计美联储2027年1月将再次加息25bps",
-     "body_zh": "中信证券研报指出，尽管油价已从高位回落，海外流动性环境却未能随之有效放松。市场及官员的主要担忧在于美国核心通胀持续显现粘性，且通胀扩散范围较广，估算核心通胀中枢还需较目前下降0.5ppts左右才可与美联储2%物价目标相匹配。油价冲击和AI链涨价目前共对核心PCE通胀率贡献约0.6~0.7ppts，两者影响料在2027年减弱，关税在2027年的增量贡献或不足0.2ppts。",
-     "url": "https://wallstreetcn.com/livenews/3218742",
-     "category": "us_market",
-     "category_zh": "美股",
-     "category_en": "US Markets",
-     "time": "08:57",
-     "title_en": "CITIC Securities: The Federal Reserve is expected to raise interest rates by another 25 bps in January 2027.",
-     "body_en": "A research report by CITIC Securities points out that although oil prices have fallen from their highs, the overseas liquidity environment has not effectively eased accordingly. The main concern of the market and officials is that U.S. core inflation continues to show stickiness, and inflation is spreading over a wide range. It is estimated that the core inflation midpoint still needs to fall by about 0.5 percentage points from its current level to align with the Federal Reserve's 2% price target. The oil price shock and the price increase in the AI chain currently contribute about 0.6–0.7 percentage points to the core PCE inflation rate. The impact of both is expected to weaken in 2027, and the incremental contribution of tariffs in 2027 may be less than 0.2 percentage points.",
-     "id": "wscn-3218742"
-    },
-    {
-     "ts": 1797907937,
-     "source": "新浪财经",
-     "title_zh": "韩国大幅上调经济增长预期 预计芯片热潮将继续提振国内需求",
-     "body_zh": "韩国大幅上调明年经济增长预期，押注推动出口创历史新高的半导体热潮将继续推动出货、投资和国内需求。 韩国财政部最新发布经济展望报告称...",
-     "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkeypka1873439.shtml",
-     "category": "macro",
-     "category_zh": "宏观",
-     "category_en": "Macro",
-     "time": "10:52",
-     "title_en": "South Korea significantly raises its economic growth forecast, expecting the chip boom to continue boosting domestic demand.",
-     "body_en": "South Korea has significantly raised its economic growth forecast for next year, betting that the semiconductor boom, which has driven exports to record highs, will continue to boost shipments, investment, and domestic demand. South Korea's Ministry of Finance recently released an economic outlook report stating...",
-     "id": "sina-comos:nkeypka1873439"
-    },
-    {
-     "ts": 1797899431,
-     "source": "华尔街见闻",
-     "title_zh": "美国国会两院通过芯片出口管控法案，将提交特朗普签署",
-     "body_zh": "美国国会两党一致通过史上最严半导体出口管制法案，将先进芯片出口审批权收归国会，要求企业追踪芯片流向，并迫使荷兰、日本等盟友同步收紧对ASML等制造设备的管制，否则将面临单边限制。荷兰与欧盟公开反对，法案现已送交白宫，等待特朗普签署。",
-     "url": "https://wallstreetcn.com/livenews/3218739",
-     "category": "us_market",
-     "category_zh": "美股",
-     "category_en": "US Markets",
-     "time": "08:30",
-     "title_en": "Both houses of the U.S. Congress have passed the Chip Export Control Act, which will be submitted to President Trump for signature.",
-     "body_en": "The U.S. Congress, with bipartisan consensus, has passed the strictest semiconductor export control bill in history. It transfers the authority to approve exports of advanced chips to Congress, requires companies to track the flow of chips, and compels allies such as the Netherlands and Japan to simultaneously tighten controls on manufacturing equipment like ASML. Failure to comply will result in unilateral restrictions. The Netherlands and the EU have publicly opposed the bill, which has now been sent to the White House for Trump's signature.",
-     "id": "wscn-3218739"
-    },
-    {
-     "ts": 1797910421,
-     "source": "华尔街见闻",
-     "title_zh": "银行间市场回购定盘利率",
-     "body_zh": "FR001报1.2800%，较上日涨7.00个基点； FR007报1.3100%，较上日涨3.00个基点； FR014报1.4150%，较上日涨0.50个基点。",
-     "url": "https://wallstreetcn.com/livenews/3218807",
-     "category": "bond",
-     "category_zh": "债券",
-     "category_en": "Bonds",
-     "time": "11:33",
-     "title_en": "Interbank Market Share Buyback Fixing Rate.",
-     "body_en": "FR001 was at 1.2800%, up 7.00 basis points from the previous day; FR007 was at 1.3100%, up 3.00 basis points from the previous day; FR014 was at 1.4150%, up 0.50 basis points from the previous day.",
-     "id": "wscn-3218807"
-    },
-    {
-     "ts": 1797910362,
-     "source": "华尔街见闻",
-     "title_zh": "银银间市场回购定盘利率",
-     "body_zh": "FDR001报1.2600%，较上日涨4.00个基点； FDR007报1.2900%，较上日涨4.00个基点； FDR014报1.3600%，较上日涨2.00个基点。",
-     "url": "https://wallstreetcn.com/livenews/3218806",
-     "category": "bond",
-     "category_zh": "债券",
-     "category_en": "Bonds",
-     "time": "11:32",
-     "title_en": "Interbank market share buyback fixed rate.",
-     "body_en": "FDR001 was at 1.2600%, up 4.00 basis points from the previous day; FDR007 was at 1.2900%, up 4.00 basis points from the previous day; FDR014 was at 1.3600%, up 2.00 basis points from the previous day.",
-     "id": "wscn-3218806"
-    },
-    {
-     "ts": 1797908302,
-     "source": "新浪财经",
-     "title_zh": "力勤资源盘中涨近5% 近日控股股东完成增持H股",
-     "body_zh": "力勤资源（02245）盘中涨近5%，截至发稿，股价上涨2.87%，现报17.90港元，成交额1938.25万港元。 力勤资源公布，近日，公司收到控股股东力勤投资出具的《关于增持力勤资源H...",
-     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-22/doc-inkeypka0947737.shtml",
-     "category": "macro",
-     "category_zh": "宏观",
-     "category_en": "Macro",
-     "time": "10:58",
-     "title_en": "Liqin Resources rose nearly 5% intraday. Recently, the controlling shareholder completed the increase of its H-share holdings.",
-     "body_en": "Chinalco Yunnan Copper Resources (02245) rose nearly 5% intraday. As of press time, the share price had risen by 2.87% to HK$17.90, with a trading volume of HK$19.3825 million. LQN Resources announced that recently, the company received the \"Notice Regarding the Increase in Holdings of LQN Resources H Shares\" issued by its controlling shareholder, LQN Investment...",
-     "id": "sina-comos:nkeypka0947737"
-    },
-    {
-     "ts": 1797890167,
-     "source": "华尔街见闻",
-     "title_zh": "周一（12月21日）纽约尾盘，现货黄金跌1.06%，报3619.04美元/盎",
-     "body_zh": "周一（12月21日）纽约尾盘，现货黄金跌1.06%，报3619.04美元/盎司，整体持续走低、北京时间09:00曾涨至3690.15美元刷新日高。 现货白银跌1.91%，报42.0580美元/盎司。 COMEX铜期货涨0.84%，报5.4960美元/磅。",
-     "url": "https://wallstreetcn.com/livenews/3218709",
-     "category": "us_market",
-     "category_zh": "美股",
-     "category_en": "US Markets",
-     "time": "05:56",
-     "title_en": "At the close of trading in New York on Monday (December 21), spot gold fell by 1.06% to $3,619.04/oz.",
-     "body_en": "At the close of trading in New York on Monday (December 21), spot gold fell by 1.06% to $3,619.04/oz, continuing its overall downward trend. It had risen to $3,690.15, reaching a new intraday high, at 09:00 Beijing time. Spot silver fell by 1.91% to $42.0580/oz. COMEX copper futures rose 0.84% to $5.4960/lb.",
-     "id": "wscn-3218709"
-    },
-    {
-     "ts": 1797910240,
-     "source": "华尔街见闻",
-     "title_zh": "12月22日午间收评：创业板指半日跌1.88%，网络安全、量子科技概念集体调整",
-     "body_zh": "1、市场早间震荡调整，创业板指一度跌超2%。海南自贸概念逆势走强，海汽集团、凯撒旅业涨停。食品等消费股表现活跃，来伊份、安记食品、良品铺子涨停。下跌方面，网络安全、量子科技概念集体调整，格尔软件、电科数字、神州信息等跌停；华为算力概念走弱，浙大网新、华胜天成跌停。个股跌多涨少，沪深京三市超4200股飘绿，上午半天成交8741亿。午间收盘沪指跌0.47%，深成指跌1.2%，创业板跌1.88%。",
-     "url": "https://wallstreetcn.com/livenews/3218803",
-     "category": "macro",
-     "category_zh": "宏观",
-     "category_en": "Macro",
-     "time": "11:30",
-     "title_en": "Midday Review for December 22: The ChiNext Index fell by 1.88% in the morning session, with collective adjustments in cybersecurity and quantum technology stocks.",
-     "body_en": "1. The market experienced fluctuations and adjustments in the morning, with the ChiNext Index falling by more than 2% at one point. The Hainan Free Trade Zone concept strengthened against the trend, with Hainan Haiqi Co., Ltd. and Caissa Premier Travel Service Co., Ltd. hitting the daily limit. Consumer stocks such as food performed strongly, with Laiyifen, Anqi Food, and Bestore hitting their daily limit up. In terms of declines, cybersecurity and quantum technology stocks experienced a collective correction, with Grgb Software, China Electronics Digital, and Digital China hitting the daily limit down. Huawei's computing power stocks weakened, with Zheda Netxun and Pactera Technology hitting the daily limit down. More individual stocks fell than rose, with over 4,200 stocks in the Shanghai, Shenzhen, and Beijing markets trading in the red. The trading volume for the morning session reached 874.1 billion yuan. At the midday close, the the Shanghai Composite Index fell by 0.47%, the Shenzhen Component Index fell by 1.2%, and the ChiNext Index fell by 1.88%.",
-     "id": "wscn-3218803"
-    },
-    {
-     "ts": 1797908141,
-     "source": "新浪财经",
-     "title_zh": "敏实集团早盘涨近8% 公司机器人业务已与国内龙头展开深度合作",
-     "body_zh": "敏实集团（00425）早盘涨近8%，截至发稿，股价上涨7.62%，现报25.98港元，成交额9489.02万港元。 浙商证券发布研报称，敏实集团在AI时代来临后亦开始拓展机器人、液冷...",
-     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-22/doc-inkeypka0945858.shtml",
-     "category": "macro",
-     "category_zh": "宏观",
-     "category_en": "Macro",
-     "time": "10:55",
-     "title_en": "Minth Group rose nearly 8% in early trading. The company's robotics business has entered into in-depth cooperation with domestic leaders.",
-     "body_en": "Minth Group (00425) rose nearly 8% in the morning session. As of press time, the share price had risen by 7.62% to HK$25.98, with a trading volume of HK$94.8902 million. Zheshang Securities released a research report stating that, with the advent of the AI era, Minth Group has also begun to expand into robotics, liquid cooling...",
-     "id": "sina-comos:nkeypka0945858"
-    },
-    {
-     "ts": 1797908417,
-     "source": "华尔街见闻",
-     "title_zh": "整点回顾",
-     "body_zh": "市场早间震荡调整，创业板指、科创50均跌超1%，网络安全、量子科技、影视传媒、算力硬件等方向跌幅居前，个股跌多涨少，沪深京三市超3600股飘绿，开盘一个半小时成交7450亿，较上日此时缩量超100亿。",
-     "url": "https://wallstreetcn.com/livenews/3218792",
-     "category": "a_share",
-     "category_zh": "A股",
-     "category_en": "A-Shares",
-     "time": "11:00",
-     "title_en": "The Whole Point Review.",
-     "body_en": "The market experienced fluctuations and adjustments in the morning. The ChiNext Index and the STAR 50 Index both fell by over 1%. Sectors such as cybersecurity, quantum technology, film and television media, and computing power hardware led the declines. More individual stocks fell than rose, with over 3,600 stocks in the Shanghai, Shenzhen, and Beijing markets trading in the red. In the first hour and a half after the market opened, trading volume reached 745 billion yuan, which was over 10 billion yuan lower than at the same time the previous day.",
-     "id": "wscn-3218792"
-    },
-    {
-     "ts": 1797906821,
-     "source": "华尔街见闻",
-     "title_zh": "上海钢联发布数据显示，今日MMLC电池级碳酸锂（早盘）中间价报91900元/",
-     "body_zh": "上海钢联发布数据显示，今日MMLC电池级碳酸锂（早盘）中间价报91900元/吨，较上日16:30价格上涨500元/吨。",
-     "url": "https://wallstreetcn.com/livenews/3218786",
-     "category": "a_share",
-     "category_zh": "A股",
-     "category_en": "A-Shares",
-     "time": "10:33",
-     "title_en": "According to data released by SMM, the mid-price of MMLC battery-grade lithium carbonate (morning session) was RMB 91,900/ton today.",
-     "body_en": "According to data released by SMM, the mid-session price of battery-grade lithium carbonate (morning session) was RMB 91,900/ton today, up RMB 500/ton from the price at 4:30 p.m. the previous day.",
-     "id": "wscn-3218786"
-    },
-    {
-     "ts": 1797906577,
-     "source": "华尔街见闻",
-     "title_zh": "可控核聚变概念异动拉升，融发核电直线涨停，哈焊华通、常辅股份、海陆重工、兰石",
-     "body_zh": "可控核聚变概念异动拉升，融发核电直线涨停，哈焊华通、常辅股份、海陆重工、兰石重装、中核科技跟涨。",
-     "url": "https://wallstreetcn.com/livenews/3218781",
-     "category": "a_share",
-     "category_zh": "A股",
-     "category_en": "A-Shares",
-     "time": "10:29",
-     "title_en": "The concept of controlled nuclear fusion has seen unusual activity, with Rongfa Nuclear Power hitting the daily limit, and Haohan Welding, Changfu, Hailu Heavy Industry, and Lanshi experiencing significant gains.",
-     "body_en": "The concept of controlled nuclear fusion has seen a surge in activity, with Rongfa Nuclear Power hitting the daily limit, and Hawell, Changfu, HLU Heavy Industry, Lanstone, and China Nuclear Power Technology following suit.",
-     "id": "wscn-3218781"
-    },
-    {
-     "ts": 1797905743,
-     "source": "华尔街见闻",
-     "title_zh": "稀土永磁概念异动拉升，英洛华触及涨停，九菱科技、金力永磁、中科磁业、宁波韵升",
-     "body_zh": "稀土永磁概念异动拉升，英洛华触及涨停，九菱科技、金力永磁、中科磁业、宁波韵升、正海磁材等跟涨。",
-     "url": "https://wallstreetcn.com/livenews/3218779",
-     "category": "a_share",
-     "category_zh": "A股",
-     "category_en": "A-Shares",
-     "time": "10:15",
-     "title_en": "Rare earth permanent magnet concept stocks surge, YMRE hits daily limit up, Jiuling Technology, JL Mag, Zhongke Magnetics, Ningbo Yunsheng.",
-     "body_en": "The rare earth permanent magnet concept saw unusual activity and a rise, with YInLuoHua hitting the daily limit, and JiuLing Technology, JinLi Permanent Magnet, ZhongKe Magnetics, Ningbo YunSheng, and ZhengHai Magnetics also rising.",
-     "id": "wscn-3218779"
-    },
-    {
-     "ts": 1797863236,
-     "source": "华尔街见闻",
-     "title_zh": "单吨最高上调1万元，第三代制冷剂年末再掀提价潮",
-     "body_zh": "国内制冷剂龙头巨化股份近日集中上调第三代制冷剂（HFCs）报价。 据生意社数据，用于混配空调制冷剂的氟制冷剂R125内贸报价上调10000元/吨至70000元/吨，为本轮涨幅最大品种；新能源汽车常用的氟制冷剂R134a内贸报价上调3000元/吨至68000元/吨；空调常用的氟制冷剂R32内贸报价上调2500元/吨至68000元/吨。",
-     "url": "https://wallstreetcn.com/livenews/3218567",
-     "category": "commodity",
-     "category_zh": "商品",
-     "category_en": "Commodities",
-     "time": "22:27",
-     "title_en": "The price of third-generation refrigerants surged again at the end of the year, with the highest increase reaching RMB 10,000 per ton.",
-     "body_en": "Recently, China's leading refrigerant manufacturer, Juhua Group Corporation, has significantly raised its prices for third-generation refrigerants (HFCs). According to data from ChemNet, the domestic trade price of fluorinated refrigerant R125, which is used for blending air conditioning refrigerants, increased by 10,000 yuan/ton to 70,000 yuan/ton, marking the largest increase in this round. The domestic trade price of fluorinated refrigerant R134a, commonly used in new energy vehicles, increased by 3,000 yuan/ton to 68,000 yuan/ton. The domestic trade price of fluorinated refrigerant R32, commonly used in air conditioners, increased by 2,500 yuan/ton to 68,000 yuan/ton.",
-     "id": "wscn-3218567"
-    },
-    {
-     "ts": 1797905242,
-     "source": "华尔街见闻",
-     "title_zh": "重型机械股持续活跃，中国重汽、三一国际齐创阶段新高",
-     "body_zh": "港股重型机械股持续活跃，其中，中国重汽再涨近5%刷新阶段新高，三一国际涨4%同样创阶段高位，中联重科涨2%，中国龙工涨1.6%，森松国际涨超1%。 消息面上，招银国际在12月18日至21日济南举行的2027合作伙伴大会后发布研报，将中国重汽目标价上调至 50港元，维持“买入”评级。核心依据是：公司2026年重卡总销量同比增长 19%，创历史新高；2027年目标为国内重卡销量增长约 7%、出口增长约 9%。",
-     "url": "https://wallstreetcn.com/livenews/3218776",
-     "category": "hk_market",
-     "category_zh": "港股",
-     "category_en": "HK Markets",
-     "time": "10:07",
-     "title_en": "Heavy machinery stocks remain active, with Sinotruk and Sany International both reaching new highs for the period.",
-     "body_en": "Hong Kong-listed heavy machinery stocks continued to perform strongly. Among them, Sinotruk rose nearly 5% again, reaching a new high for the period. Sany International rose 4%, also hitting a high for the period. Zoomlion Heavy Industry Science & Technology rose 2%, Lonking Holdings rose 1.6%, and Sunsoar International rose over 1%. In terms of news, CMB International released a research report after the 2027 Partner Conference held in Jinan from December 18 to 21, raising Sinotruk's target price to HK$50 and maintaining its \"Buy\" rating. The core rationale is as follows: The company's total heavy-duty truck sales in 2026 are up 19% year-on-year, reaching a historical high. The target for 2027 is an approximately 7% increase in domestic heavy-duty truck sales and an approximately 9% increase in exports.",
-     "id": "wscn-3218776"
-    },
-    {
-     "ts": 1797875469,
-     "source": "华尔街见闻",
-     "title_zh": "LME期铜收涨46美元，报12002美元/吨",
-     "body_zh": "LME期铝收跌34美元，报2696美元/吨。 LME期锌收跌21美元，报3534美元/吨。 LME期铅收涨7美元，报1877美元/吨。 LME期镍收跌15美元，报14996美元/吨。 LME期锡收涨808美元，报41820美元/吨。 LME期钴收平，报49585美元/吨。",
-     "url": "https://wallstreetcn.com/livenews/3218633",
-     "category": "commodity",
-     "category_zh": "商品",
-     "category_en": "Commodities",
-     "time": "01:51",
-     "title_en": "LME Copper Futures Close Up $46 at $12,002/Metric Ton.",
-     "body_en": "LME aluminum futures closed down $34 at $2,696/ton. LME zinc futures closed down $21 at $3,534/ton. LME lead futures closed up $7 at $1,877/ton. LME nickel futures closed down $15 at $14,996/ton. LME tin futures closed up $808 at $41,820/ton. LME cobalt futures closed flat at US$49,585/ton.",
-     "id": "wscn-3218633"
-    },
-    {
-     "ts": 1797873462,
-     "source": "华尔街见闻",
-     "title_zh": "国际铜夜盘收跌0.01%，沪铜收平，沪铝收跌0.16%，沪锌收跌0.23%，",
-     "body_zh": "国际铜夜盘收跌0.01%，沪铜收平，沪铝收跌0.16%，沪锌收跌0.23%，沪铅收涨0.84%，沪镍收跌0.48%，沪锡收涨0.45%。 氧化铝夜盘收涨0.79%，铝合金收跌0.05%。 不锈钢夜盘收跌0.29%。",
-     "url": "https://wallstreetcn.com/livenews/3218624",
-     "category": "commodity",
-     "category_zh": "商品",
-     "category_en": "Commodities",
-     "time": "01:17",
-     "title_en": "International copper closed down 0.01% in the night session, Shanghai copper closed flat, Shanghai aluminum closed down 0.16%, and Shanghai zinc closed down 0.23%.",
-     "body_en": "The London Metal Exchange (LME) copper night session closed down 0.01%, Shanghai Copper closed flat, Shanghai Aluminum closed down 0.16%, Shanghai Zinc closed down 0.23%, Shanghai Lead closed up 0.84%, Shanghai Nickel closed down 0.48%, and Shanghai Tin closed up 0.45%. The night session for alumina closed up 0.79%, while aluminum alloy closed down 0.05%. Stainless steel night session closed down 0.29%.",
-     "id": "wscn-3218624"
-    },
-    {
-     "ts": 1797897782,
-     "source": "华尔街见闻",
-     "title_zh": "事关肿瘤治疗，CAR-T医疗服务费用纳入医保支付",
-     "body_zh": "国家医保局今天印发通知，要求理顺嵌合抗原受体T细胞治疗，也就是“CAR-T细胞治疗”相关医疗服务收费渠道，推动新技术、新产品加快临床应用。CAR-T目前主要获批用于治疗血液系统肿瘤。通知明确，合理制定医疗服务价格水平。“细胞治疗评估和方案制定费（CAR-T）”“自体T细胞回输治疗费（常规）”“自体T细胞回输治疗费（特殊）”“血液样本冷冻存储费（CAR-T）”价格项目实行政府指导价。",
-     "url": "https://wallstreetcn.com/livenews/3218736",
-     "category": "hk_market",
-     "category_zh": "港股",
-     "category_en": "HK Markets",
-     "time": "08:03",
-     "title_en": "Regarding cancer treatment, the cost of CAR-T medical services is covered by health insurance.",
-     "body_en": "Today, the National Healthcare Security Administration issued a notice requiring the streamlining of the fee structure for medical services related to chimeric antigen receptor T-cell therapy, also known as \"CAR-T cell therapy,\" to promote the accelerated clinical application of new technologies and products. CAR-T is currently primarily approved for the treatment of hematologic malignancies. The notice clearly states that the price levels for medical services should be set reasonably. Government-guided prices are applied to the following price items: \"Cell Therapy Assessment and Protocol Development Fee (CAR-T),\" \"Autologous T-Cell Reinfusion Therapy Fee (Standard),\" \"Autologous T-Cell Reinfusion Therapy Fee (Special),\" and \"Blood Sample Cryopreservation Fee (CAR-T).\"",
-     "id": "wscn-3218736"
-    }
-   ],
-   "story": {
-    "id": "rockefeller-drop",
-    "name_zh": "约翰·洛克菲勒",
-    "name_en": "John D. Rockefeller",
-    "era": "1870s · 美国俄亥俄",
-    "title_zh": "省下一滴焊料的人，成了首富",
-    "title_en": "The Man Who Saved One Drop of Solder",
-    "body_zh": "洛克菲勒参观自家炼油厂，问工人焊一个油桶用几滴焊料。答：四十滴。他让人试试三十八滴，一滴不漏。就为这两滴，工厂每年省下大笔钱。他说：巨大的财富，就是对小事的巨大认真。",
-    "body_en": "Young Rockefeller once watched workers seal oil barrels. He asked how many drops of solder each barrel took. Forty, they said. He asked them to try thirty-eight. Not a single barrel leaked. His ledgers went to three decimal places. Great wealth comes from great attention to small things.",
-    "lines": [
-     {
-      "k": "narr",
-      "who": "Narrator",
-      "g": "N",
-      "en": "Ohio, eighteen seventy. A quiet man in a dark suit is watching workers seal oil barrels, one by one.",
-      "zh": "俄亥俄，1870 年。一个穿黑西装的安静男人，正看着工人们一个一个焊接油桶。"
-     },
-     {
-      "k": "dial",
-      "who": "Rockefeller",
-      "g": "M",
-      "en": "How many drops of solder does one barrel take?",
-      "zh": "焊一个桶，要用几滴焊料？"
-     },
-     {
-      "k": "dial",
-      "who": "Worker",
-      "g": "M2",
-      "en": "Forty drops, sir. Same as always.",
-      "zh": "四十滴，先生。一直都是四十滴。"
-     },
-     {
-      "k": "dial",
-      "who": "Rockefeller",
-      "g": "M",
-      "en": "Try thirty-eight.",
-      "zh": "试试三十八滴。"
-     },
-     {
-      "k": "narr",
-      "who": "Narrator",
-      "g": "N",
-      "en": "They tried. Not a single barrel leaked. Those two drops saved the plant real money, every single year.",
-      "zh": "工人们试了。一滴都没漏。就这两滴，每年给工厂省下真金白银。"
-     },
-     {
-      "k": "dial",
-      "who": "Rockefeller",
-      "g": "M",
-      "en": "Great wealth comes from great attention to small things. Saved one drop at a time.",
-      "zh": "巨大的财富，就是对小事的巨大认真，一滴一滴攒出来的。"
-     }
-    ]
-   },
-   "joke": {
-    "id": "shoeshine-boy",
-    "tag_zh": "1929年的擦鞋童",
-    "tag_en": "The Shoeshine Boy, 1929",
-    "title_zh": "擦鞋童都在荐股的那天，他清仓离场",
-    "title_en": "When the Shoeshine Boy Gave Stock Tips",
-    "body_zh": "一九二九年，约瑟夫·肯尼迪让擦鞋童擦鞋，小孩却热心地给他推荐起股票来。他回到办公室立刻清仓。他的逻辑是：连擦鞋童都在荐股，说明最后一批买家已经进场，接下来只有卖盘了。没过多久，大崩盘来了。这个观察后来被称为擦鞋童理论：当所有人都在谈论某样东西时，往往意味着它已经不便宜了。",
-    "body_en": "New York, nineteen twenty-nine. Joseph Kennedy got his shoes polished, and the shoeshine boy happily gave him stock tips. Kennedy walked back to his office and sold everything. His logic was sharp. If the shoeshine boy is giving stock tips, the last buyers have already arrived. Who is left to buy? Soon after, the market crashed. People still call it the shoeshine boy theory. When everybody talks about something, it is usually no longer cheap."
-   },
-   "story_audio": {
-    "file": "story.mp3",
-    "segments": [
-     {
-      "start": 0.25,
-      "dur": 10.043,
-      "k": "narr",
-      "who": "Narrator",
-      "g": "N"
-     },
-     {
-      "start": 10.843,
-      "dur": 2.603,
-      "k": "dial",
-      "who": "Rockefeller",
-      "g": "M"
-     },
-     {
-      "start": 13.996,
-      "dur": 4.041,
-      "k": "dial",
-      "who": "Worker",
-      "g": "M2"
-     },
-     {
-      "start": 18.587,
-      "dur": 1.195,
-      "k": "dial",
-      "who": "Rockefeller",
-      "g": "M"
-     },
-     {
-      "start": 20.333,
-      "dur": 9.889,
-      "k": "narr",
-      "who": "Narrator",
-      "g": "N"
-     },
-     {
-      "start": 30.771,
-      "dur": 5.123,
-      "k": "dial",
-      "who": "Rockefeller",
-      "g": "M"
-     }
-    ]
-   },
-   "audio_ready": true,
-   "voice_plan": "intro-michael+items-michael-heart-alt-v2",
-   "audio_hashes": {
-    "intro.mp3": "f4e786c8c7ef",
-    "item-00.mp3": "cbb389690d58",
-    "item-01.mp3": "8bd84dacfc4a",
-    "item-02.mp3": "712ee70375a2",
-    "item-03.mp3": "a4337d90d9d2",
-    "item-04.mp3": "a17b0ff244e8",
-    "item-05.mp3": "b93cf931d33e",
-    "item-06.mp3": "b70a8f61aa28",
-    "item-07.mp3": "5f34b3514fbf",
-    "item-08.mp3": "5d2d1cb7237a",
-    "item-09.mp3": "c061730de881",
-    "item-10.mp3": "5e2544420e46",
-    "item-11.mp3": "2c4c6426a0c2",
-    "item-12.mp3": "e7d3d98257e1",
-    "item-13.mp3": "9566787f93db",
-    "item-14.mp3": "7b7ed3305d8a",
-    "item-15.mp3": "3802d8c6f82e",
-    "item-16.mp3": "96803b9926cc",
-    "item-17.mp3": "8477d9c30c41",
-    "story.mp3": "84bcba604ad8",
-    "joke.mp3": "e017c25b2b4f"
-   },
-   "story_plan": "storycast-v1(N-fable,M-adam,M2-michael,F-bella,F2-nicole,F3-heart)",
-   "broadcast": {
-    "file": "broadcast.mp3",
-    "segments": [
-     {
-      "file": "intro.mp3",
-      "start": 0.0,
-      "dur": 8.31
-     },
-     {
-      "file": "item-00.mp3",
-      "start": 9.21,
-      "dur": 71.925
-     },
-     {
-      "file": "item-01.mp3",
-      "start": 82.035,
-      "dur": 28.482
-     },
-     {
-      "file": "item-02.mp3",
-      "start": 111.417,
-      "dur": 48.635
-     },
-     {
-      "file": "item-03.mp3",
-      "start": 160.952,
-      "dur": 28.239
-     },
-     {
-      "file": "item-04.mp3",
-      "start": 190.091,
-      "dur": 31.695
-     },
-     {
-      "file": "item-05.mp3",
-      "start": 222.685,
-      "dur": 41.399
-     },
-     {
-      "file": "item-06.mp3",
-      "start": 264.985,
-      "dur": 54.582
-     },
-     {
-      "file": "item-07.mp3",
-      "start": 320.467,
-      "dur": 90.289
-     },
-     {
-      "file": "item-08.mp3",
-      "start": 411.656,
-      "dur": 43.213
-     },
-     {
-      "file": "item-09.mp3",
-      "start": 455.769,
-      "dur": 40.135
-     },
-     {
-      "file": "item-10.mp3",
-      "start": 496.803,
-      "dur": 32.961
-     },
-     {
-      "file": "item-11.mp3",
-      "start": 530.664,
-      "dur": 29.985
-     },
-     {
-      "file": "item-12.mp3",
-      "start": 561.549,
-      "dur": 30.135
-     },
-     {
-      "file": "item-13.mp3",
-      "start": 592.584,
-      "dur": 68.153
-     },
-     {
-      "file": "item-14.mp3",
-      "start": 661.637,
-      "dur": 77.976
-     },
-     {
-      "file": "item-15.mp3",
-      "start": 740.513,
-      "dur": 46.438
-     },
-     {
-      "file": "item-16.mp3",
-      "start": 787.851,
-      "dur": 57.815
-     },
-     {
-      "file": "item-17.mp3",
-      "start": 846.565,
-      "dur": 58.585
      }
     ]
    }
